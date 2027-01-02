@@ -1,0 +1,15 @@
+{
+  "task_id": "WR-AUTH-T2-003",
+  "skill": "writing",
+  "module": "academic",
+  "part": "task-2",
+  "title": "Academic Writing Task 2 — Four-Day Working Week",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+  "recommended_minutes": 40,
+  "minimum_words": 250,
+  "prompt": "In some countries, employers are considering a four-day working week while keeping employees' salaries unchanged.\n\nWhat are the possible advantages and disadvantages of this change?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+  "target_vocabulary_topics": ["work_and_careers", "society_and_global_issues"],
+  "evaluation_criteria": ["Task Response: Covers both advantages and disadvantages with relevant development.", "Coherence and Cohesion: Uses balanced organisation and clear comparison.", "Lexical Resource: Uses precise language for productivity, workload and wellbeing.", "Grammatical Range and Accuracy: Controls hypothetical and conditional structures."]
+}

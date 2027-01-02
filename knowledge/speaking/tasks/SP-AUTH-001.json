@@ -1,6 +1,8 @@
 {
   "speaking_set_id": "SP-AUTH-001",
   "skill": "speaking",
+  "module": "academic",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
   "title": "Speaking Practice Set 1 — Study, Practical Skills, and Lifelong Learning",
   "publication_permission": "authorized_original",
   "origin_type": "tutor_created",
@@ -36,5 +38,11 @@
       "How might rapid technological change alter the balance between theoretical knowledge and hands-on skills over the next decade?"
     ]
   },
-  "feedback_boundaries": "Provide criterion-grounded feedback on Fluency/Coherence (discourse organization), Lexical Resource, and Grammatical Range/Accuracy. Do NOT evaluate pronunciation from text alone."
+  "feedback_boundaries": "Provide criterion-grounded feedback on Fluency/Coherence (discourse organization), Lexical Resource, and Grammatical Range/Accuracy. Do NOT evaluate pronunciation from text alone.",
+  "tts_training": {
+    "asset_role": "training_only",
+    "pronunciation_scoring_allowed": false,
+    "status": "available",
+    "asset_path": "knowledge/speaking/audio_training/SP-AUTH-001.mp3"
+  }
 }

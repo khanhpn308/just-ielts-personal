@@ -1,2 +1,3 @@
-# Writing — route
-No atomic Writing-specific principle in this tree. MUST select rubric, applicable supplementary principles/strategies via [machine index](../../indexes/principles_index.json) and [skills index](../../indexes/skills_index.json). Match Task/type. [Task 1](task-1/README.md) / [Task 2](task-2/README.md).
+# Writing guidance
+
+Use the [Writing checklist](../../knowledge/writing/rubrics/writing-band-checklists.md) and the exact prompt. The [assessment policy](../../rules/ielts-academic-assessment.md) governs feedback. Choose [Task 1](task-1/README.md) or [Task 2](task-2/README.md).

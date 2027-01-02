@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">University courtyard in 2010 and proposed redevelopment</title>
+  <desc id="desc">North is at the top of both plans. In 2010 a rectangular central lawn has benches to its north, footpaths along the west and south, a fountain in the south-west and entrances on the east and south. The proposal shows a planted garden with a circular path, benches around it, a covered study terrace to the north and bicycle parking in the south-west. A wider east entrance connects to the path. The south entrance remains.</desc>
+  <rect width="1200" height="620" fill="#ffffff"/>
+  <g font-family="Arial, sans-serif" font-size="21" text-anchor="middle" fill="#17324d">
+    <g font-size="27" font-weight="bold">
+      <text x="300" y="52">2010</text>
+      <text x="900" y="52">Proposed redevelopment</text>
+    </g>
+    <text x="600" y="27" font-size="20" font-weight="bold">N</text>
+    <path d="M600 34 L590 58 L600 53 L610 58 Z" fill="#17324d"/>
+    <path d="M600 51 V71" stroke="#17324d" stroke-width="3"/>
+    <g transform="translate(40 84)">
+    <rect width="520" height="406" fill="#fafbf7"/>
+    <path d="M224 406 H0 V0 H520 V193 M520 235 V406 H296" stroke="#36556b" stroke-width="3" fill="none"/>
+    <path d="M24 15 V382 H505" fill="none" stroke="#9a8767" stroke-width="24" stroke-linejoin="round"/>
+    <path d="M24 15 V382 H505" fill="none" stroke="#f3e4c7" stroke-width="20" stroke-linejoin="round"/>
+    <g transform="translate(104 35) rotate(0)"><rect x="-23" y="-7" width="46" height="14" rx="3" fill="#8b5529"/><path d="M-19 0 H19" stroke="#ffe1b5" stroke-width="2"/></g>
+    <g transform="translate(182 35) rotate(0)"><rect x="-23" y="-7" width="46" height="14" rx="3" fill="#8b5529"/><path d="M-19 0 H19" stroke="#ffe1b5" stroke-width="2"/></g>
+    <g transform="translate(260 35) rotate(0)"><rect x="-23" y="-7" width="46" height="14" rx="3" fill="#8b5529"/><path d="M-19 0 H19" stroke="#ffe1b5" stroke-width="2"/></g>
+    <g transform="translate(338 35) rotate(0)"><rect x="-23" y="-7" width="46" height="14" rx="3" fill="#8b5529"/><path d="M-19 0 H19" stroke="#ffe1b5" stroke-width="2"/></g>
+    <g transform="translate(416 35) rotate(0)"><rect x="-23" y="-7" width="46" height="14" rx="3" fill="#8b5529"/><path d="M-19 0 H19" stroke="#ffe1b5" stroke-width="2"/></g>
+    <rect x="142" y="111" width="236" height="164" fill="#d8ead6" stroke="#487458" stroke-width="2"/>
+    <circle cx="87" cy="302" r="30" fill="#b3dcec" stroke="#417b9a" stroke-width="3"/>
+    <circle cx="87" cy="302" r="11" fill="none" stroke="#417b9a" stroke-width="3"/>
+    <text x="260" y="201" font-weight="bold">Lawn</text>
+    <text x="87" y="358" font-size="19">Fountain</text>
+    <text x="448" y="209">East</text>
+    <text x="448" y="233">entrance</text>
+    <text x="260" y="444">South entrance</text>
+    </g>
+    <g transform="translate(640 84)">
+    <rect width="520" height="406" fill="#fafbf7"/>
+    <path d="M224 406 H0 V0 H520 V172 M520 256 V406 H296" stroke="#36556b" stroke-width="3" fill="none"/>
+    <rect x="94" y="15" width="332" height="53" rx="3" fill="#dce8f4" stroke="#527492" stroke-width="2"/>
+    <rect x="17" y="296" width="118" height="91" rx="3" fill="#dce8f4" stroke="#527492" stroke-width="2"/>
+    <circle cx="260" cy="214" r="112" fill="#f3e4c7" stroke="#9a8767" stroke-width="2"/>
+    <path d="M364 172 H520 V256 H364" fill="#f3e4c7"/>
+    <path d="M364 172 H520 M364 256 H520" fill="none" stroke="#9a8767" stroke-width="2"/>
+    <circle cx="260" cy="214" r="90" fill="#d8ead6" stroke="#487458" stroke-width="2"/>
+    <g fill="#80ac77">
+      <circle cx="231" cy="164" r="10"/><circle cx="260" cy="154" r="12"/><circle cx="289" cy="164" r="10"/>
+      <circle cx="231" cy="264" r="10"/><circle cx="260" cy="274" r="12"/><circle cx="289" cy="264" r="10"/>
+    </g>
+    <g transform="translate(160 113) rotate(-45)"><rect x="-23" y="-7" width="46" height="14" rx="3" fill="#8b5529"/><path d="M-19 0 H19" stroke="#ffe1b5" stroke-width="2"/></g>
+    <g transform="translate(360 113) rotate(45)"><rect x="-23" y="-7" width="46" height="14" rx="3" fill="#8b5529"/><path d="M-19 0 H19" stroke="#ffe1b5" stroke-width="2"/></g>
+    <g transform="translate(160 315) rotate(45)"><rect x="-23" y="-7" width="46" height="14" rx="3" fill="#8b5529"/><path d="M-19 0 H19" stroke="#ffe1b5" stroke-width="2"/></g>
+    <g transform="translate(360 315) rotate(-45)"><rect x="-23" y="-7" width="46" height="14" rx="3" fill="#8b5529"/><path d="M-19 0 H19" stroke="#ffe1b5" stroke-width="2"/></g>
+    <text x="260" y="49" font-weight="bold">Covered study terrace</text>
+    <text x="260" y="210" font-weight="bold">Planted</text>
+    <text x="260" y="235" font-weight="bold">garden</text>
+    <text x="445" y="209">East</text>
+    <text x="445" y="233">entrance</text>
+    <text x="76" y="337" font-size="19">Bicycle</text>
+    <text x="76" y="360" font-size="19">parking</text>
+    <text x="260" y="444">South entrance</text>
+    </g>
+    <path d="M40 548 H1160" stroke="#c3cfd7" stroke-width="2"/>
+    <rect x="355" y="573" width="49" height="20" fill="#f3e4c7" stroke="#9a8767" stroke-width="2"/>
+    <text x="476" y="590">Footpath</text>
+    <g transform="translate(687 583) rotate(0)"><rect x="-23" y="-7" width="46" height="14" rx="3" fill="#8b5529"/><path d="M-19 0 H19" stroke="#ffe1b5" stroke-width="2"/></g>
+    <text x="784" y="590">Bench</text>
+  </g>
+</svg>

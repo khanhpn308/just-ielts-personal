@@ -1,0 +1,71 @@
+{
+  "question_set_id": "QSET-AUTH-RD02",
+  "passage_id": "PASSAGE-AUTH-RD02",
+  "skill": "reading",
+  "track": "academic",
+  "title": "When Cities Give Water Room — Practice Questions",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "authorship_note": "Original practice questions. This set follows official IELTS Academic Reading task conventions but is not an official IELTS test.",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading",
+  "hidden_key": true,
+  "recommended_principles": [
+    "RD-CORE-001",
+    "RD-TFNG-001",
+    "RD-MI-001",
+    "RD-MI-002",
+    "RD-MI-003",
+    "RD-MI-004",
+    "RD-MI-005"
+  ],
+  "recommended_minutes": 20,
+  "question_range": "1-14",
+  "groups": [
+    {
+      "group_id": "QG-AUTH-RD02-G01",
+      "question_type": "matching-headings",
+      "instructions": "Questions 1–5: Reading Passage 1 has seven paragraphs, A–G. Choose the correct heading for paragraphs A–E from the list of headings below. Write the correct number, i–vii, in boxes 1–5. NB: There are more headings than paragraphs, so you will not use all of them. No heading may be used more than once.",
+      "headings": [
+        {"id": "i", "text": "Why the older solution seemed sensible"},
+        {"id": "ii", "text": "A design idea taken from natural systems"},
+        {"id": "iii", "text": "A project that had to be redesigned"},
+        {"id": "iv", "text": "Why early success can be misleading"},
+        {"id": "v", "text": "Negotiating access to a restored landscape"},
+        {"id": "vi", "text": "A technology that removes all flood risk"},
+        {"id": "vii", "text": "A financial model for city parks"}
+      ],
+      "questions": [
+        {"question_id": "Q-AUTH-RD02-001", "number": 1, "paragraph": "A", "prompt": "Choose the correct heading for paragraph A."},
+        {"question_id": "Q-AUTH-RD02-002", "number": 2, "paragraph": "B", "prompt": "Choose the correct heading for paragraph B."},
+        {"question_id": "Q-AUTH-RD02-003", "number": 3, "paragraph": "C", "prompt": "Choose the correct heading for paragraph C."},
+        {"question_id": "Q-AUTH-RD02-004", "number": 4, "paragraph": "D", "prompt": "Choose the correct heading for paragraph D."},
+        {"question_id": "Q-AUTH-RD02-005", "number": 5, "paragraph": "E", "prompt": "Choose the correct heading for paragraph E."}
+      ]
+    },
+    {
+      "group_id": "QG-AUTH-RD02-G02",
+      "question_type": "true-false-not-given",
+      "instructions": "Questions 6–9: Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "questions": [
+        {"question_id": "Q-AUTH-RD02-006", "number": 6, "prompt": "Early urban drainage projects were primarily intended to create wildlife habitat."},
+        {"question_id": "Q-AUTH-RD02-007", "number": 7, "prompt": "Plants in an urban wetland can reduce the speed of moving water."},
+        {"question_id": "Q-AUTH-RD02-008", "number": 8, "prompt": "The Mereford project made every other flood-control structure unnecessary."},
+        {"question_id": "Q-AUTH-RD02-009", "number": 9, "prompt": "Residents agreed unanimously that access to the wetland should be prohibited."}
+      ]
+    },
+    {
+      "group_id": "QG-AUTH-RD02-G03",
+      "question_type": "summary-completion",
+      "instructions": "Questions 10–14: Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "summary": "Researchers found that a wetland's flood benefit depends on its position in the wider ______ system. Slower flow allows ______ to settle, while shallow depressions store storm water. At Mereford, a narrow ______ connected two wet areas. In selected zones, managers reduced ______ and removed an invasive ______.",
+      "questions": [
+        {"question_id": "Q-AUTH-RD02-010", "number": 10, "prompt": "wider ______ system"},
+        {"question_id": "Q-AUTH-RD02-011", "number": 11, "prompt": "can trap ______"},
+        {"question_id": "Q-AUTH-RD02-012", "number": 12, "prompt": "a narrow ______ connected two wet areas"},
+        {"question_id": "Q-AUTH-RD02-013", "number": 13, "prompt": "managers reduced ______"},
+        {"question_id": "Q-AUTH-RD02-014", "number": 14, "prompt": "removed an invasive ______"}
+      ],
+      "word_limit": "NO MORE THAN TWO WORDS"
+    }
+  ]
+}

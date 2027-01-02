@@ -1,0 +1,31 @@
+{
+  "listening_unit_id": "LS-AUTH-002",
+  "skill": "listening",
+  "track": "academic",
+  "part": 4,
+  "title": "The Campus Repair Lab",
+  "subtitle": "A hypothetical case study in circular-economy education",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "audio_status": "not_available",
+  "audio_url": null,
+  "audio_sha256": null,
+  "audio_duration_seconds": null,
+  "transcript_id": "TRANSCRIPT-LS-AUTH-002",
+  "transcript_available": true,
+  "assessment_mode": "transcript_only",
+  "scoring_status": "not_scoreable_as_listening",
+  "question_count": 10,
+  "word_limit_default": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+  "speaker_profile": {
+    "role": "university lecturer",
+    "accent": "not_applicable_without_audio"
+  },
+  "recommended_principles": [
+    "LS-AUTH-001"
+  ],
+  "format_reference": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-listening",
+  "disclosure_vi": "Đây là bài Part 4 tự biên soạn theo cấu trúc IELTS Academic. Hiện chưa có audio nên chỉ dùng để dự đoán đáp án, phân tích transcript và luyện từ vựng học thuật. Không dùng kết quả để suy ra điểm Listening.",
+  "official_answer_authority": false,
+  "band_conversion_authorized": false
+}

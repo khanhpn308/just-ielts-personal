@@ -1,0 +1,25 @@
+{
+  "task_id": "WR-AUTH-T1-004",
+  "skill": "writing",
+  "module": "academic",
+  "part": "task-1",
+  "title": "Academic Writing Task 1 — University Courtyard Redevelopment",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+  "recommended_minutes": 20,
+  "minimum_words": 150,
+  "prompt": "The plans below show the layout of a university courtyard in 2010 and the proposed layout after redevelopment.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+  "map": {
+    "asset_path": "knowledge/writing/assets/WR-AUTH-T1-004-courtyard-plans.svg",
+    "asset_type": "original_rendered_svg",
+    "alt_text": "Two north-up courtyard plans showing the 2010 layout and the proposed redevelopment."
+  },
+  "map_data": {
+    "orientation": "North is at the top of both plans.",
+    "existing_2010": ["A rectangular lawn in the centre", "A footpath along the western and southern edges", "Two entrances on the east and south sides", "A row of benches beside the northern edge", "A small fountain in the south-west corner"],
+    "proposed_redevelopment": ["The central lawn becomes a planted garden with a circular path", "A covered study terrace is added along the northern edge", "The eastern entrance is widened and connected to the circular path", "The southern entrance remains", "The fountain is removed and a bicycle parking area is added in the south-west corner", "Benches are distributed around the garden"]
+  },
+  "target_vocabulary_topics": ["housing_and_urbanisation", "education_and_learning"],
+  "evaluation_criteria": ["Task Achievement: Reports the principal spatial changes and preserves orientation accurately.", "Coherence and Cohesion: Organises the description by area or change type.", "Lexical Resource: Uses precise location and change language.", "Grammatical Range and Accuracy: Controls passive voice, prepositions and spatial clauses."]
+}

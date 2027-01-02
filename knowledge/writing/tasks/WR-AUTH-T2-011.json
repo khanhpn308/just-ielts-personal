@@ -1,0 +1,23 @@
+{
+  "task_id": "WR-AUTH-T2-011",
+  "skill": "writing",
+  "module": "academic",
+  "part": "task-2",
+  "title": "Academic Writing Task 2 — Urban Migration",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+  "recommended_minutes": 40,
+  "minimum_words": 250,
+  "prompt": "In many countries, more people are moving from rural areas to cities. What are the reasons for this trend, and what effects can it have on individuals and communities?",
+  "target_vocabulary_topics": [
+    "housing_and_urbanisation",
+    "work_and_careers"
+  ],
+  "evaluation_criteria": [
+    "Task Response: Covers reasons and effects with relevant development.",
+    "Coherence and Cohesion: Links individual and community effects logically.",
+    "Lexical Resource: Uses accurate language for migration, services and employment.",
+    "Grammatical Range and Accuracy: Controls complex cause-and-effect sentences."
+  ]
+}

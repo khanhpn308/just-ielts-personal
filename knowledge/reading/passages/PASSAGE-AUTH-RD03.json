@@ -1,0 +1,43 @@
+{
+  "passage_id": "PASSAGE-AUTH-RD03",
+  "skill": "reading",
+  "track": "academic",
+  "title": "The Living Archive of Seeds",
+  "subtitle": "Why preserving crop diversity requires more than a freezer",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "authorship_note": "Original practice passage written for JUST IELTS. Northvale is a fictional composite case, not a report of a real institution.",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading",
+  "source_references": [],
+  "word_count": 966,
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "For most of modern agricultural history, progress was measured by the number of tonnes harvested from a hectare. This emphasis helped farmers and plant breeders supply expanding populations, but it also encouraged the replacement of many locally adapted crops with a smaller set of high-yielding varieties. When a region relies on a narrow genetic base, a disease or a shift in temperature can affect a large area at the same time. Seed banks emerged partly as an insurance policy against this loss. They collect samples of cultivated plants and their wild relatives, dry them to a controlled moisture level and store them at low temperatures. The frozen archive protects material that might otherwise disappear from fields, yet storage alone does not guarantee that a seed will remain useful."
+    },
+    {
+      "label": "B",
+      "text": "A seed is a living organism in a resting state, not a biological photograph. Even when its metabolism is extremely slow, chemical reactions continue inside it. Excess moisture speeds deterioration, while temperatures that fluctuate during repeated equipment failures can shorten the period for which a sample remains viable. For this reason, curators test a small portion of each accession at planned intervals. If germination falls below an agreed threshold, they grow plants from the remaining material, allow those plants to set seed and return a fresh sample to storage. This process, known as regeneration, is more complicated than simply placing a packet in a refrigerator. It can alter the genetic balance of a sample if only the most vigorous plants produce the next generation."
+    },
+    {
+      "label": "C",
+      "text": "The choice of what to collect is also a political and practical decision. A bank that accepts only varieties already represented in international catalogues may appear efficient, but it can miss crops maintained by small farming communities. Those crops may possess resistance to local pests or tolerate soils that commercial varieties cannot use. Collectors therefore record more than a plant's name. They note where it was grown, how farmers selected seed, which foods were prepared from it and whether the crop had a cultural role. Such information helps a later researcher decide which sample to request and gives the community a place in the history of the material. It also prevents a collection from becoming a warehouse detached from the people who developed it."
+    },
+    {
+      "label": "D",
+      "text": "The fictional Northvale Seed Archive was redesigned after an internal review found that its catalogue was rich but difficult to search. The archive had stored 18,400 accessions, yet many records used inconsistent spellings for the same village and did not distinguish between a farmer's name for a crop and its scientific classification. The redesign team introduced a shared location code, linked local names to a controlled vocabulary and added a field for the reason each sample had been collected. These changes did not increase the number of seeds in the freezers. They increased the chance that a researcher could identify the right material before requesting it. The team also created a quarantine room so that newly arrived samples could be checked for pests before entering the main collection."
+    },
+    {
+      "label": "E",
+      "text": "The archive then changed its testing schedule. Previously, every accession was examined at the same interval, even when earlier results showed that different species aged at different rates. Under the revised system, samples with a short expected storage life were tested more frequently, while long-lived samples were checked less often but never ignored. In a three-year trial, the proportion of samples with an up-to-date viability result rose from 62 to 91 percent. The figure did not mean that 91 percent of all seeds would germinate in a field. It meant that curators had current evidence about the condition of 91 percent of the tested collection. The distinction mattered because a catalogue can look complete while hiding uncertainty about the material itself."
+    },
+    {
+      "label": "F",
+      "text": "Northvale's most contentious change involved access. Some researchers wanted every sample to be available through a rapid online request, whereas community representatives feared that genetic material could be removed from its social context or used without recognition. The archive responded by publishing a public description of each accession while requiring a fuller application for samples linked to sensitive cultural information. A review group including farmers, curators and researchers considered those applications. The arrangement slowed some requests, but it also made the rules visible. Northvale did not claim that consultation eliminated disagreement. Its aim was to make decisions traceable and to ensure that the people who had maintained a crop were not treated as invisible suppliers."
+    },
+    {
+      "label": "G",
+      "text": "Seed banks are sometimes described as museums for agriculture, but the comparison is incomplete. A museum can preserve an object without expecting it to reproduce. A seed archive must keep material viable, document its origin, regenerate it carefully and make it available under rules that are scientifically useful and socially defensible. Its success is therefore measured through several forms of work: reliable storage, accurate records, germination evidence, responsible access and links with the communities that continue to grow diverse crops. Because stored samples are eventually meant to return to farms or breeding programmes, the archive must preserve enough practical information for another generation of users to interpret the records, reproduce the material and judge whether it remains suitable for a particular purpose. Maintaining this information requires trained staff, stable funding and procedures for updating records when communities change the way they grow or exchange seed. It also requires patience, because the value of a collection may become visible only after a drought, a new disease or a breeding project exposes a need that was not apparent when the sample first arrived. The archive's long-term contribution is a relationship between stored material, documented knowledge and future decisions. These links require constant care because future users may face conditions that cannot be predicted today. The freezer is important, but it is only one part of a living archive."
+    }
+  ]
+}

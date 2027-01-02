@@ -1,0 +1,19 @@
+{
+  "task_id": "WR-AUTH-T1-002",
+  "skill": "writing",
+  "module": "academic",
+  "part": "task-1",
+  "title": "Academic Writing Task 1 — Daily Bus Use in Three Districts",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+  "recommended_minutes": 20,
+  "minimum_words": 150,
+  "prompt": "The table below shows the average number of daily bus journeys per 1,000 residents in three urban districts in 2012, 2017 and 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+  "data_table": {
+    "columns": ["District", "2012", "2017", "2022"],
+    "rows": [["Central", 420, 510, 575], ["Riverside", 305, 330, 392], ["Hillside", 250, 245, 278]]
+  },
+  "target_vocabulary_topics": ["transport_and_travel", "academic_language"],
+  "evaluation_criteria": ["Task Achievement: Accurate overview of overall movement and district differences with selected comparisons.", "Coherence and Cohesion: Groups the three districts logically and uses connected paragraphs.", "Lexical Resource: Uses accurate language for quantities, change and comparison.", "Grammatical Range and Accuracy: Controls time reference, comparatives and complex sentences."]
+}

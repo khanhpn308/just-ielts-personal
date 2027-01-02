@@ -2,9 +2,13 @@
   "question_set_id": "QSET-AUTH-RD01",
   "passage_id": "PASSAGE-AUTH-RD01",
   "skill": "reading",
+  "track": "academic",
+  "module": "academic",
   "title": "Urban Microclimates and the Sponge-City Paradigm — Practice Questions",
   "publication_permission": "authorized_original",
   "origin_type": "tutor_created",
+  "authorship_note": "Original practice questions following IELTS Academic Reading task conventions. This is not an official IELTS test.",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading",
   "hidden_key": true,
   "recommended_principles": [
     "RD-CORE-001",

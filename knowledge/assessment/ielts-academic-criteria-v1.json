@@ -1,0 +1,28 @@
+{
+  "schema": "ielts-academic-criteria-v1",
+  "module": "academic",
+  "official": false,
+  "purpose": "Criterion names and paraphrased descriptors for evidence-based feedback",
+  "source_refs": [
+    "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf",
+    "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-speaking-band-descriptors.pdf"
+  ],
+  "criteria": {
+    "writing_task_1": ["task_achievement", "coherence_cohesion", "lexical_resource", "grammar"],
+    "writing_task_2": ["task_response", "coherence_cohesion", "lexical_resource", "grammar"],
+    "speaking": ["fluency_coherence", "lexical_resource", "grammar", "pronunciation"]
+  },
+  "bands": {
+    "0": "No assessable response or no attempt",
+    "1": "Minimal isolated performance with communication largely unavailable",
+    "2": "Fragmentary performance with very limited control",
+    "3": "Frequently breaks down and addresses little of the task",
+    "4": "Important requirements are missing and control breaks down often",
+    "5": "Partly addresses the task with limited development and noticeable errors",
+    "6": "Addresses the main requirements with generally clear communication",
+    "7": "Relevant ideas are developed with effective organisation and a useful range",
+    "8": "Well developed, flexible and mostly accurate performance with occasional lapses",
+    "9": "Fully developed, precise, flexible and consistently controlled performance"
+  },
+  "notice": "Use these anchors to locate a descriptor. They cannot assign a criterion score or unlock Writing or Speaking bands. Independent human calibration is pending."
+}

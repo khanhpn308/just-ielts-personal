@@ -122,6 +122,22 @@ class Q02QualificationTests(unittest.TestCase):
         self.assertTrue(any(path == "knowledge/writing/rubrics/writing-band-checklists.md"
                             for path in route["instructions"]))
 
+    def test_extended_original_writing_and_speaking_catalog_routes(self):
+        for task_id in tuple(f"WR-AUTH-T1-{index:03d}" for index in range(2, 11)) + tuple(
+                f"WR-AUTH-T2-{index:03d}" for index in range(2, 12)):
+            part = "task-1" if "T1" in task_id else "task-2"
+            path = f"knowledge/writing/tasks/{task_id}.json"
+            selected = resolve_prompt("writing", part=part, task_id=task_id,
+                                      source_ref=source(path, task_id))
+            self.assertEqual((selected["task_id"], selected["part"]), (task_id, part))
+            self.assertTrue(selected["prompt_content"])
+        for task_id in tuple(f"SP-AUTH-{index:03d}" for index in range(2, 11)):
+            path = f"knowledge/speaking/tasks/{task_id}.json"
+            selected = resolve_prompt("speaking", part="part-2", task_id=task_id,
+                                      source_ref=source(path, task_id))
+            self.assertEqual((selected["task_id"], selected["part"]), (task_id, "part-2"))
+            self.assertIn("cue_card_title", selected["prompt_content"])
+
     def test_authored_reading_is_qualitative_only_and_model_band_is_rejected(self):
         entry = ASSESSMENT_CATALOG["QSET-AUTH-RD01"]
         self.assertEqual(entry["grading_scope"], "QUALITATIVE_SELF_CHECK_ONLY")

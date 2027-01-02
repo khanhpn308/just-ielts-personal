@@ -1,0 +1,43 @@
+{
+  "passage_id": "PASSAGE-AUTH-RD02",
+  "skill": "reading",
+  "track": "academic",
+  "title": "When Cities Give Water Room",
+  "subtitle": "What urban wetland restoration can and cannot achieve",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "authorship_note": "Original practice passage written for JUST IELTS. Mereford is an explicitly fictional composite case, not a report of a real project.",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading",
+  "source_references": [],
+  "word_count": 802,
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "For much of the twentieth century, urban flood control was treated as a problem of speed. Engineers straightened streams, buried small waterways and built concrete channels so that rainwater could leave a neighbourhood quickly. This approach was not irrational. Land near city centres was expensive, roads and buildings had to be protected, and a visible channel appeared to offer a simple line between a storm and a river. The limits of the approach were less visible. By removing shallow floodplains and separating water from soil, cities lost places where rainfall could spread, slow down and soak into the ground. Ecological value was rarely included in the calculation, while the cost of sending a larger volume of water downstream often appeared somewhere else in the system."
+    },
+    {
+      "label": "B",
+      "text": "An urban wetland is sometimes described as a park with water in it, but that description misses its engineering role. A shallow depression can hold storm water temporarily, and stems and roots can reduce the speed of moving water. As the flow slows, some sediment settles rather than travelling directly into a downstream channel. The process is useful only when the wetland is placed in a suitable position within the wider drainage system. A pond built beside a flood-prone district may have little effect if a separate pipe sends most of the incoming water around it. Restoration therefore begins with mapping water movement, soil conditions and available space. Adding a wetland is not automatically equivalent to reducing a flood peak."
+    },
+    {
+      "label": "C",
+      "text": "The fictional town of Mereford illustrates why design changes may be necessary after construction begins. Its first proposal used a deep concrete basin beside a road, chosen because the site was compact and easy to fence. The basin held water, yet the surrounding drainage network delivered it in a short, intense burst. For the second phase, the planning team connected two wet areas with a shallow channel and replaced part of the hard edge with planted steps. The revised layout did not promise to eliminate flooding. Instead, it created more points at which water could pause before reaching the river. In this passage's composite example, the relevant improvement is a longer interval before peak flow, rather than a claim that the town became flood-proof."
+    },
+    {
+      "label": "D",
+      "text": "Ecological monitoring produced a similarly qualified picture. Birds and insects appeared soon after water and vegetation returned, but the number of species did not rise evenly across the site. A dry season reduced the amount of open water, and a fast-growing invasive reed spread across one margin, shading out shorter plants. These changes did not mean that restoration had failed. They showed that a wetland was a living system whose condition could shift with weather, water quality and management. The project team therefore treated restoration as an adaptive process. It measured what changed, adjusted planting and removed invasive growth when necessary, rather than declaring the work complete when the first planting was finished."
+    },
+    {
+      "label": "E",
+      "text": "The social design of a restored wetland can be as difficult as its hydraulic design. Residents often ask for a path close to the water, attractive views and unrestricted access for dogs. Wildlife managers may need quieter edges during nesting periods, and muddy ground may be unsafe after heavy rain. At Mereford, the compromise was not to close the whole area. A path was routed around the most sensitive margin, signs explained seasonal restrictions and mowing was reduced in selected zones. The arrangement acknowledged that public access could build support for the project, while unlimited access could remove the refuge that made the restoration valuable."
+    },
+    {
+      "label": "F",
+      "text": "Across these decisions, three design ideas recur: slow, shallow and connected. Slow water gives sediment time to settle and reduces the force arriving at a downstream structure. Shallow water supports a wider transition between wet and dry ground, which can provide several habitats within a small area. Connected wetlands can share pressure during a storm, provided that their channels and overflow routes are maintained. These ideas do not form a universal blueprint. Clay soil, contaminated land, steep ground or a shortage of space may rule out one option. Designers must adapt the arrangement to local constraints rather than treating a wetland as a standard object that can be placed anywhere."
+    },
+    {
+      "label": "G",
+      "text": "For this reason, wetland restoration should be evaluated with several measures at once. Engineers can record peak flow, the time water remains on site and the number of occasions when an overflow route is used. Ecologists can track habitat condition and the return of species, while residents can report whether paths, signs and seasonal closures are understandable. Maintenance costs also matter because channels fill with sediment and plants require management. A wetland cannot replace every pipe, reservoir or levee. Its value lies in adding capacity and flexibility to a wider system, while also creating ecological and social benefits that concrete infrastructure alone may not provide."
+    }
+  ]
+}

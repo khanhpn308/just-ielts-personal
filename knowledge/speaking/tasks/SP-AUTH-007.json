@@ -1,0 +1,49 @@
+{
+  "speaking_set_id": "SP-AUTH-007",
+  "skill": "speaking",
+  "module": "academic",
+  "title": "Speaking Practice Set 007 — Work, Skills and Career Choices",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+  "part_1": {
+    "topic": "Work, Skills and Career Choices",
+    "questions": [
+      "What kind of work would you like to try in the future?",
+      "Which skill is useful in almost every job?",
+      "Do you prefer working alone or with other people?",
+      "Have your career plans changed recently?"
+    ]
+  },
+  "part_2": {
+    "cue_card_title": "Describe a skill that you would like to develop for your future work.",
+    "prompts": [
+      "what the skill is",
+      "why it interests you",
+      "how you could develop it",
+      "and explain how it could help your career"
+    ],
+    "prep_minutes": 1,
+    "speaking_minutes": 2
+  },
+  "part_3": {
+    "topic": "Work, Skills and Career Choices and Social Change",
+    "questions": [
+      "Why do employers value transferable skills?",
+      "Should employers provide more training for existing staff?",
+      "How might careers change as technology develops?",
+      "What makes a workplace supportive for new employees?"
+    ]
+  },
+  "feedback_boundaries": "A full numeric band estimate requires human-recorded accessible audio from all three parts. TTS training audio is for shadowing and timing only. Text-only work receives qualitative evidence for organisation, vocabulary and grammar.",
+  "target_vocabulary_topics": [
+    "work_and_careers",
+    "education_and_learning"
+  ],
+  "tts_training": {
+    "asset_role": "training_only",
+    "pronunciation_scoring_allowed": false,
+    "status": "available",
+    "asset_path": "knowledge/speaking/audio_training/SP-AUTH-007.mp3"
+  }
+}

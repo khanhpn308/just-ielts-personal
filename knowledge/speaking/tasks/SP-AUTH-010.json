@@ -1,0 +1,49 @@
+{
+  "speaking_set_id": "SP-AUTH-010",
+  "skill": "speaking",
+  "module": "academic",
+  "title": "Speaking Practice Set 010 — Health, Sport and Public Services",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+  "part_1": {
+    "topic": "Health, Sport and Public Services",
+    "questions": [
+      "Do you do any regular physical activity?",
+      "What makes a public place comfortable to use?",
+      "Are health services easy to access in your area?",
+      "What activity would you like to take up?"
+    ]
+  },
+  "part_2": {
+    "cue_card_title": "Describe a public place that helps people stay healthy.",
+    "prompts": [
+      "what the place is",
+      "where it is located",
+      "what people do there",
+      "and explain why it is useful for the community"
+    ],
+    "prep_minutes": 1,
+    "speaking_minutes": 2
+  },
+  "part_3": {
+    "topic": "Health, Sport and Public Services and Social Change",
+    "questions": [
+      "What prevents some people from living a healthy lifestyle?",
+      "Should cities provide more free sports facilities?",
+      "How can public health campaigns reach different age groups?",
+      "What role should schools play in preventing health problems?"
+    ]
+  },
+  "feedback_boundaries": "A full numeric band estimate requires human-recorded accessible audio from all three parts. TTS training audio is for shadowing and timing only. Text-only work receives qualitative evidence for organisation, vocabulary and grammar.",
+  "target_vocabulary_topics": [
+    "health_and_fitness",
+    "people_and_society"
+  ],
+  "tts_training": {
+    "asset_role": "training_only",
+    "pronunciation_scoring_allowed": false,
+    "status": "available",
+    "asset_path": "knowledge/speaking/audio_training/SP-AUTH-010.mp3"
+  }
+}

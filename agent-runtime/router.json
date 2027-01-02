@@ -91,7 +91,8 @@
     },
     "PRACTICE_READING": {
       "examples": [
-        "Luyện Reading"
+        "Luyện Reading",
+        "Practice Reading"
       ],
       "contract": "study",
       "material": "reading",
@@ -108,7 +109,8 @@
     "PRACTICE_WRITING": {
       "examples": [
         "Luyện Writing",
-        "Cho tôi đề Writing"
+        "Cho tôi đề Writing",
+        "Practice Writing"
       ],
       "contract": "study",
       "material": "writing",
@@ -117,7 +119,8 @@
     "PRACTICE_SPEAKING": {
       "examples": [
         "Luyện Speaking",
-        "Cho tôi một đề Speaking"
+        "Cho tôi một đề Speaking",
+        "Practice Speaking"
       ],
       "contract": "study",
       "material": "speaking",
@@ -127,11 +130,31 @@
       "examples": [
         "Nộp bài",
         "Chấm bài Writing",
-        "Chấm bài Speaking"
+        "Chấm bài Speaking",
+        "Chấm bài Reading",
+        "Chấm bài",
+        "Chữa bài",
+        "Nhận xét bài",
+        "Góp ý bài",
+        "Chấm Writing",
+        "Chấm Speaking",
+        "Chấm Reading",
+        "Chấm điểm Writing",
+        "Chấm điểm Speaking",
+        "Chấm điểm Reading",
+        "Submit answers",
+        "Review my essay",
+        "Give me feedback",
+        "Chỉ chấm điểm thô",
+        "Chỉ tính điểm thô",
+        "Chỉ cho điểm thô",
+        "Chấm điểm thô",
+        "Chỉ báo số câu đúng",
+        "Chỉ tính số câu đúng"
       ],
       "contract": "assess",
-      "evidence": "actual submission and original scope",
-      "result": "rubric feedback and observations in chat"
+      "evidence": "actual submission and original scope. Before any key require all unique submitted IDs and a matching nonblank answer map, verified against the pinned prompt and Reading catalog.",
+      "result": "feedback using the skill checklist or matching key after scope validation. No inferred request for a band"
     },
     "REVIEW_DUE": {
       "examples": [
@@ -251,6 +274,110 @@
         "rules/evidence-first-feedback.md"
       ],
       "result": "bounded diagnosis from actual evidence"
+    },
+    "PRACTICE_READING_MOCK": {
+      "examples": [
+        "Luyện Reading mock",
+        "Làm đề thi thử Reading",
+        "Làm đề Reading đầy đủ",
+        "Làm một bài Reading 40 câu",
+        "Làm thử Reading mock",
+        "Làm đề Reading mock",
+        "Làm mock Reading",
+        "Practice Reading mock",
+        "Take Reading mock"
+      ],
+      "contract": "study",
+      "material": "reading",
+      "selection": "mock",
+      "result": "one mock metadata file, its three passages in order and its question set only"
+    },
+    "ESTIMATE_BAND": {
+      "examples": [
+        "Chấm band",
+        "Chấm điểm band",
+        "Chấm theo band",
+        "Ước lượng band",
+        "Ước tính band",
+        "Ước tính điểm IELTS",
+        "Đánh giá band",
+        "Cho biết band",
+        "Cho mình biết band",
+        "Cho tôi biết band",
+        "Bài này được band mấy",
+        "Bài này được bao nhiêu band",
+        "Bài này được band bao nhiêu",
+        "Mình được band mấy",
+        "Tôi được band mấy",
+        "Quy đổi band",
+        "Quy đổi sang band",
+        "Cho mình xin band",
+        "Cho điểm band",
+        "Tính band",
+        "Chấm giúp mình band",
+        "Ước lượng điểm band",
+        "Ước tính điểm band",
+        "Estimate my band",
+        "Give me a band score",
+        "What band would I get"
+      ],
+      "contract": "assess",
+      "score_request": "band_estimate",
+      "evidence": "explicit learner request plus complete original response and pinned sources. Never infer consent from a goal, quotation or submission",
+      "result": "Writing and Speaking estimates are blocked pending independent calibration. Reading conversion is display-only for validated full mocks. Otherwise score=null."
+    },
+    "VIEW_WRITING_EXEMPLAR": {
+      "examples": [
+        "Xem bài mẫu Writing",
+        "Cho mình xem bài mẫu Writing",
+        "Xem bài mẫu Task 1",
+        "Xem bài mẫu Task 2",
+        "Show a Writing sample"
+      ],
+      "contract": "study",
+      "material": "writing",
+      "selection": "exemplar",
+      "result": "explicit study of an annotated practice sample only. Flag assistance on the same task",
+      "evidence": "separate explicit study outside a live attempt. Defer samples during practice, submission or grading, even when requested in the same turn."
+    },
+    "PRACTICE_SPEAKING_TTS": {
+      "examples": [
+        "Luyện Speaking với TTS",
+        "Luyện Speaking bằng TTS",
+        "Nghe TTS Speaking",
+        "Luyện shadowing Speaking",
+        "Practice Speaking with TTS"
+      ],
+      "contract": "study",
+      "material": "speaking",
+      "selection": "tts",
+      "result": "explicit timing and shadowing practice with one Part 2 training asset. Never candidate audio or pronunciation evidence"
+    },
+    "FEEDBACK_ONLY": {
+      "examples": [
+        "Chỉ nhận xét",
+        "Chỉ góp ý",
+        "Chỉ chữa bài",
+        "Chỉ sửa lỗi",
+        "Chỉ phản hồi định tính",
+        "Chỉ chấm định tính",
+        "Không chấm điểm",
+        "Không cần chấm điểm",
+        "Không cho điểm",
+        "Không cần cho điểm",
+        "Không cần điểm",
+        "Không tính điểm",
+        "Không cần tính điểm",
+        "Đừng cho điểm",
+        "Đừng chấm điểm",
+        "Đừng tính điểm",
+        "Feedback only",
+        "No score",
+        "Do not score"
+      ],
+      "contract": "assess",
+      "score_request": "qualitative",
+      "result": "Suppress all numeric scores, including raw counts, if the learner explicitly requests qualitative feedback only. This takes priority over an estimate request. Declining only a band conversion still permits ordinary raw feedback."
     }
   },
   "aliases": {
@@ -276,67 +403,337 @@
     "PRACTICE_SPEAKING",
     "REVIEW_DUE",
     "REVIEW_TOPIC",
-    "REVIEW_ERRORS"
+    "REVIEW_ERRORS",
+    "PRACTICE_READING_MOCK"
   ],
   "materials": {
     "vocabulary": {
       "default": "education_and_learning",
-      "topics": "knowledge/vocabulary/topics/{topic}.json"
+      "topic_catalog": {
+        "academic_language": "knowledge/vocabulary/topics/academic_language.json",
+        "education_and_learning": "knowledge/vocabulary/topics/education_and_learning.json",
+        "environment_and_climate": "knowledge/vocabulary/topics/environment_and_climate.json",
+        "work_and_careers": "knowledge/vocabulary/topics/work_and_careers.json"
+      },
+      "exercise_catalog": {
+        "academic_language": {
+          "prompt": "knowledge/vocabulary/exercises/academic_language_practice.json",
+          "item_counts": {
+            "EX-AUTH-VOC-ACA-01": 3,
+            "EX-AUTH-VOC-ACA-FORMAL-01": 6
+          },
+          "key_after_submission": "knowledge/vocabulary/answer_keys/academic_language_keys.json"
+        },
+        "education_and_learning": {
+          "prompt": "knowledge/vocabulary/exercises/education_and_learning_practice.json",
+          "item_counts": {
+            "EX-AUTH-VOC-EDU-01": 6
+          },
+          "key_after_submission": "knowledge/vocabulary/answer_keys/education_and_learning_keys.json"
+        },
+        "environment_and_climate": {
+          "prompt": "knowledge/vocabulary/exercises/environment_and_climate_practice.json",
+          "item_counts": {
+            "EX-AUTH-VOC-ENV-01": 3
+          },
+          "key_after_submission": "knowledge/vocabulary/answer_keys/environment_and_climate_keys.json"
+        },
+        "work_and_careers": {
+          "prompt": "knowledge/vocabulary/exercises/work_and_careers_practice.json",
+          "item_counts": {
+            "EX-AUTH-VOC-WRK-01": 4
+          },
+          "key_after_submission": "knowledge/vocabulary/answer_keys/work_and_careers_keys.json"
+        }
+      }
     },
     "collocations": {
       "default": "work_and_careers",
-      "topics": "knowledge/collocations/topics/{topic}.json"
+      "topic_catalog": {
+        "academic_language": "knowledge/collocations/topics/academic_language.json",
+        "education_and_learning": "knowledge/collocations/topics/education_and_learning.json",
+        "environment_and_climate": "knowledge/collocations/topics/environment_and_climate.json",
+        "work_and_careers": "knowledge/collocations/topics/work_and_careers.json"
+      },
+      "exercise_catalog": {
+        "education_and_learning": {
+          "prompt": "knowledge/collocations/exercises/education_and_learning_practice.json",
+          "item_counts": {
+            "EX-AUTH-COL-EDU-01": 4
+          },
+          "key_after_submission": "knowledge/collocations/answer_keys/education_and_learning_keys.json"
+        },
+        "work_and_careers": {
+          "prompt": "knowledge/collocations/exercises/work_and_careers_practice.json",
+          "item_counts": {
+            "EX-AUTH-COL-WRK-01": 4
+          },
+          "key_after_submission": "knowledge/collocations/answer_keys/work_and_careers_keys.json"
+        }
+      }
     },
     "paraphrases": {
       "default": "education_and_learning",
-      "topics": "knowledge/paraphrases/topics/{topic}.json"
+      "topic_catalog": {
+        "crime_and_law": "knowledge/paraphrases/topics/crime_and_law.json",
+        "education_and_learning": "knowledge/paraphrases/topics/education_and_learning.json",
+        "environment_and_climate": "knowledge/paraphrases/topics/environment_and_climate.json",
+        "work_and_careers": "knowledge/paraphrases/topics/work_and_careers.json",
+        "writing_task1_trends": "knowledge/paraphrases/topics/writing_task1_trends.json",
+        "writing_task2_arguments": "knowledge/paraphrases/topics/writing_task2_arguments.json"
+      },
+      "exercise_catalog": {
+        "crime_and_law": {
+          "prompt": "knowledge/paraphrases/exercises/crime_and_law_practice.json",
+          "item_counts": {
+            "EX-AUTH-PARA-CRM-01": 1
+          },
+          "key_after_submission": "knowledge/paraphrases/answer_keys/crime_and_law_keys.json"
+        },
+        "education_and_learning": {
+          "prompt": "knowledge/paraphrases/exercises/education_and_learning_practice.json",
+          "item_counts": {
+            "EX-AUTH-PARA-EDU-01": 2
+          },
+          "key_after_submission": "knowledge/paraphrases/answer_keys/education_and_learning_keys.json"
+        },
+        "environment_and_climate": {
+          "prompt": "knowledge/paraphrases/exercises/environment_and_climate_practice.json",
+          "item_counts": {
+            "EX-AUTH-PARA-ENV-01": 1
+          },
+          "key_after_submission": "knowledge/paraphrases/answer_keys/environment_and_climate_keys.json"
+        }
+      }
     },
     "grammar": {
       "default": "academic_language",
-      "topics": "knowledge/grammar/topics/{topic}.json"
+      "topic_catalog": {
+        "academic_language": "knowledge/grammar/topics/academic_language.json",
+        "education_and_learning": "knowledge/grammar/topics/education_and_learning.json",
+        "environment_and_climate": "knowledge/grammar/topics/environment_and_climate.json",
+        "work_and_careers": "knowledge/grammar/topics/work_and_careers.json"
+      },
+      "exercise_catalog": {}
     },
     "reading": {
-      "prompt": [
-        "knowledge/reading/passages/PASSAGE-AUTH-RD01.json",
-        "knowledge/reading/questions/QSET-AUTH-RD01.json"
-      ],
-      "indexed": "indexes/reading/{id}.json"
+      "default": "QSET-AUTH-RD01",
+      "default_mock": "QSET-MOCK-AUTH-RD001",
+      "indexed": "indexes/reading/{id}.json",
+      "task_catalog": {
+        "QSET-AUTH-RD01": {
+          "passages": [
+            "knowledge/reading/passages/PASSAGE-AUTH-RD01.json"
+          ],
+          "questions": "knowledge/reading/questions/QSET-AUTH-RD01.json"
+        },
+        "QSET-AUTH-RD02": {
+          "passages": [
+            "knowledge/reading/passages/PASSAGE-AUTH-RD02.json"
+          ],
+          "questions": "knowledge/reading/questions/QSET-AUTH-RD02.json"
+        },
+        "QSET-AUTH-RD03": {
+          "passages": [
+            "knowledge/reading/passages/PASSAGE-AUTH-RD03.json"
+          ],
+          "questions": "knowledge/reading/questions/QSET-AUTH-RD03.json"
+        },
+        "QSET-AUTH-RD04": {
+          "passages": [
+            "knowledge/reading/passages/PASSAGE-AUTH-RD04.json"
+          ],
+          "questions": "knowledge/reading/questions/QSET-AUTH-RD04.json"
+        },
+        "QSET-AUTH-RD05": {
+          "passages": [
+            "knowledge/reading/passages/PASSAGE-AUTH-RD05.json"
+          ],
+          "questions": "knowledge/reading/questions/QSET-AUTH-RD05.json"
+        },
+        "QSET-AUTH-RD06": {
+          "passages": [
+            "knowledge/reading/passages/PASSAGE-AUTH-RD06.json"
+          ],
+          "questions": "knowledge/reading/questions/QSET-AUTH-RD06.json"
+        },
+        "QSET-MOCK-AUTH-RD001": {
+          "mock": "knowledge/reading/mocks/READING-MOCK-AUTH-001.json",
+          "passages": [
+            "knowledge/reading/passages/PASSAGE-AUTH-RD01.json",
+            "knowledge/reading/passages/PASSAGE-AUTH-RD02.json",
+            "knowledge/reading/passages/PASSAGE-AUTH-RD03.json"
+          ],
+          "questions": "knowledge/reading/questions/QSET-MOCK-AUTH-RD001.json"
+        },
+        "QSET-MOCK-AUTH-RD002": {
+          "mock": "knowledge/reading/mocks/READING-MOCK-AUTH-002.json",
+          "passages": [
+            "knowledge/reading/passages/PASSAGE-AUTH-RD04.json",
+            "knowledge/reading/passages/PASSAGE-AUTH-RD05.json",
+            "knowledge/reading/passages/PASSAGE-AUTH-RD06.json"
+          ],
+          "questions": "knowledge/reading/questions/QSET-MOCK-AUTH-RD002.json"
+        },
+        "QSET-MOCK-AUTH-RD003": {
+          "mock": "knowledge/reading/mocks/READING-MOCK-AUTH-003.json",
+          "passages": [
+            "knowledge/reading/passages/PASSAGE-AUTH-RD04.json",
+            "knowledge/reading/passages/PASSAGE-AUTH-RD05.json",
+            "knowledge/reading/passages/PASSAGE-AUTH-RD06.json"
+          ],
+          "questions": "knowledge/reading/questions/QSET-MOCK-AUTH-RD003.json"
+        },
+        "QSET-MOCK-AUTH-RD004": {
+          "mock": "knowledge/reading/mocks/READING-MOCK-AUTH-004.json",
+          "passages": [
+            "knowledge/reading/passages/PASSAGE-AUTH-RD04.json",
+            "knowledge/reading/passages/PASSAGE-AUTH-RD05.json",
+            "knowledge/reading/passages/PASSAGE-AUTH-RD06.json"
+          ],
+          "questions": "knowledge/reading/questions/QSET-MOCK-AUTH-RD004.json"
+        }
+      },
+      "band_table": "knowledge/assessment/ielts-academic-reading-raw-band-v1.json",
+      "selection": "Look up a question set by ID, its single passage ID or its mock ID. Read only its listed files. Defer the table to explicitly requested conversions of fully submitted, objective-eligible, verified mocks."
     },
     "listening": {
       "prompt": [
         "knowledge/listening/README.md",
-        "knowledge/listening/strategies/LS-AUTH-001-active-listening-guide.md"
+        "knowledge/listening/strategies/LS-AUTH-001-active-listening-guide.md",
+        "knowledge/listening/units/LS-AUTH-002.json",
+        "knowledge/listening/questions/QSET-LS-AUTH-002.json"
       ],
       "indexed": "indexes/listening/{id}.json"
     },
     "writing": {
-      "default": "task-2",
-      "prompt": [
-        "knowledge/writing/tasks/WR-AUTH-T2-001.json"
-      ],
-      "parts": {
-        "task-1": "knowledge/writing/tasks/WR-AUTH-T1-001.json",
-        "task-2": "knowledge/writing/tasks/WR-AUTH-T2-001.json"
-      },
       "rubric": "knowledge/writing/rubrics/writing-band-checklists.md",
       "default_part": "task-2",
       "task_ids": {
         "task-1": "WR-AUTH-T1-001",
         "task-2": "WR-AUTH-T2-001"
-      }
+      },
+      "task_catalog": {
+        "WR-AUTH-T1-001": "knowledge/writing/tasks/WR-AUTH-T1-001.json",
+        "WR-AUTH-T1-002": "knowledge/writing/tasks/WR-AUTH-T1-002.json",
+        "WR-AUTH-T1-003": "knowledge/writing/tasks/WR-AUTH-T1-003.json",
+        "WR-AUTH-T1-004": "knowledge/writing/tasks/WR-AUTH-T1-004.json",
+        "WR-AUTH-T1-005": "knowledge/writing/tasks/WR-AUTH-T1-005.json",
+        "WR-AUTH-T1-006": "knowledge/writing/tasks/WR-AUTH-T1-006.json",
+        "WR-AUTH-T1-007": "knowledge/writing/tasks/WR-AUTH-T1-007.json",
+        "WR-AUTH-T1-008": "knowledge/writing/tasks/WR-AUTH-T1-008.json",
+        "WR-AUTH-T1-009": "knowledge/writing/tasks/WR-AUTH-T1-009.json",
+        "WR-AUTH-T1-010": "knowledge/writing/tasks/WR-AUTH-T1-010.json",
+        "WR-AUTH-T2-001": "knowledge/writing/tasks/WR-AUTH-T2-001.json",
+        "WR-AUTH-T2-002": "knowledge/writing/tasks/WR-AUTH-T2-002.json",
+        "WR-AUTH-T2-003": "knowledge/writing/tasks/WR-AUTH-T2-003.json",
+        "WR-AUTH-T2-004": "knowledge/writing/tasks/WR-AUTH-T2-004.json",
+        "WR-AUTH-T2-005": "knowledge/writing/tasks/WR-AUTH-T2-005.json",
+        "WR-AUTH-T2-006": "knowledge/writing/tasks/WR-AUTH-T2-006.json",
+        "WR-AUTH-T2-007": "knowledge/writing/tasks/WR-AUTH-T2-007.json",
+        "WR-AUTH-T2-008": "knowledge/writing/tasks/WR-AUTH-T2-008.json",
+        "WR-AUTH-T2-009": "knowledge/writing/tasks/WR-AUTH-T2-009.json",
+        "WR-AUTH-T2-010": "knowledge/writing/tasks/WR-AUTH-T2-010.json",
+        "WR-AUTH-T2-011": "knowledge/writing/tasks/WR-AUTH-T2-011.json"
+      },
+      "task_parts": {
+        "WR-AUTH-T1-001": "task-1",
+        "WR-AUTH-T1-002": "task-1",
+        "WR-AUTH-T1-003": "task-1",
+        "WR-AUTH-T1-004": "task-1",
+        "WR-AUTH-T1-005": "task-1",
+        "WR-AUTH-T1-006": "task-1",
+        "WR-AUTH-T1-007": "task-1",
+        "WR-AUTH-T1-008": "task-1",
+        "WR-AUTH-T1-009": "task-1",
+        "WR-AUTH-T1-010": "task-1",
+        "WR-AUTH-T2-001": "task-2",
+        "WR-AUTH-T2-002": "task-2",
+        "WR-AUTH-T2-003": "task-2",
+        "WR-AUTH-T2-004": "task-2",
+        "WR-AUTH-T2-005": "task-2",
+        "WR-AUTH-T2-006": "task-2",
+        "WR-AUTH-T2-007": "task-2",
+        "WR-AUTH-T2-008": "task-2",
+        "WR-AUTH-T2-009": "task-2",
+        "WR-AUTH-T2-010": "task-2",
+        "WR-AUTH-T2-011": "task-2"
+      },
+      "scoring_rubric": "knowledge/writing/rubrics/writing-scoring-rubric.md",
+      "visuals": {
+        "WR-AUTH-T1-001": {
+          "field": "data_table"
+        },
+        "WR-AUTH-T1-002": {
+          "field": "data_table"
+        },
+        "WR-AUTH-T1-003": {
+          "field": "diagram",
+          "asset_path": "knowledge/writing/assets/WR-AUTH-T1-003-glass-recycling.svg"
+        },
+        "WR-AUTH-T1-004": {
+          "field": "map",
+          "asset_path": "knowledge/writing/assets/WR-AUTH-T1-004-courtyard-plans.svg"
+        },
+        "WR-AUTH-T1-005": {
+          "field": "data_table"
+        },
+        "WR-AUTH-T1-006": {
+          "field": "line_graph",
+          "asset_path": "knowledge/writing/assets/WR-AUTH-T1-006-recycling-rates.svg"
+        },
+        "WR-AUTH-T1-007": {
+          "field": "bar_chart",
+          "asset_path": "knowledge/writing/assets/WR-AUTH-T1-007-club-membership.svg"
+        },
+        "WR-AUTH-T1-008": {
+          "field": "diagram",
+          "asset_path": "knowledge/writing/assets/WR-AUTH-T1-008-coffee-process.svg"
+        },
+        "WR-AUTH-T1-009": {
+          "field": "map",
+          "asset_path": "knowledge/writing/assets/WR-AUTH-T1-009-town-park.svg"
+        },
+        "WR-AUTH-T1-010": {
+          "field": "data_table"
+        }
+      },
+      "exemplars": {
+        "WR-AUTH-T1-001": "knowledge/writing/exemplars/WR-EXEMPLAR-T1-001-BANDS.json",
+        "WR-AUTH-T2-001": "knowledge/writing/exemplars/WR-EXEMPLAR-T2-001-BANDS.json"
+      },
+      "selection": "Use one task from task_catalog, matching task_parts. For Task 1 provide the designated inline visual or the exact linked SVG at the prompt commit. Do not expose evaluation criteria, teaching notes or sample answers in a test."
     },
     "speaking": {
-      "prompt": [
-        "knowledge/speaking/tasks/SP-AUTH-001.json"
-      ],
       "rubric": "knowledge/speaking/rubrics/speaking-band-checklists.md",
       "default_part": "part-1",
       "task_id": "SP-AUTH-001",
+      "task_catalog": {
+        "SP-AUTH-001": "knowledge/speaking/tasks/SP-AUTH-001.json",
+        "SP-AUTH-002": "knowledge/speaking/tasks/SP-AUTH-002.json",
+        "SP-AUTH-003": "knowledge/speaking/tasks/SP-AUTH-003.json",
+        "SP-AUTH-004": "knowledge/speaking/tasks/SP-AUTH-004.json",
+        "SP-AUTH-005": "knowledge/speaking/tasks/SP-AUTH-005.json",
+        "SP-AUTH-006": "knowledge/speaking/tasks/SP-AUTH-006.json",
+        "SP-AUTH-007": "knowledge/speaking/tasks/SP-AUTH-007.json",
+        "SP-AUTH-008": "knowledge/speaking/tasks/SP-AUTH-008.json",
+        "SP-AUTH-009": "knowledge/speaking/tasks/SP-AUTH-009.json",
+        "SP-AUTH-010": "knowledge/speaking/tasks/SP-AUTH-010.json"
+      },
       "part_keys": {
         "part-1": "part_1",
         "part-2": "part_2",
         "part-3": "part_3"
-      }
+      },
+      "scoring_rubric": "knowledge/speaking/rubrics/speaking-scoring-rubric.md",
+      "tts": {
+        "manifest": "knowledge/speaking/audio_training/manifest.json",
+        "asset": "knowledge/speaking/audio_training/{id}.mp3",
+        "part": "part-2",
+        "training_only": true,
+        "pronunciation_scoring_allowed": false
+      },
+      "selection": "Use one task from task_catalog and expose only the selected part_keys entry. For TTS verify just the selected manifest entry and its asset at the same content commit."
     }
   },
   "assessment_catalog": "agent-runtime/assessment.json",
@@ -344,5 +741,34 @@
     "state": "none",
     "writes": "none",
     "failure": "report exact limitation and preserve unknown coverage"
-  }
+  },
+  "source_branches": {
+    "main": [
+      "agent-runtime/",
+      "rules/",
+      "ROADMAP.md"
+    ],
+    "learning-content": [
+      "knowledge/",
+      "curriculum/",
+      "principles/",
+      "indexes/",
+      "learner-config/"
+    ],
+    "learning-state": [
+      "progress/"
+    ]
+  },
+  "selection_policy": "Pin paths by source_branches at immutable commits in the personal repository. Select one matching exercise and its linked assets. Reject unknown or conflicting IDs. No answer key, transcript, exemplar or TTS on ordinary prompt routes.",
+  "assessment": {
+    "rules": "rules/ielts-academic-assessment.md",
+    "productive_band_sources": {
+      "criteria": "knowledge/assessment/ielts-academic-criteria-v1.json",
+      "internal_regression": "knowledge/assessment/ielts-descriptor-calibration-v1.json",
+      "fixtures": "knowledge/assessment/ielts-descriptor-calibration-fixtures-v1.json",
+      "human_calibration": "knowledge/assessment/human-calibration-manifest-v1.json"
+    },
+    "selection": "Apply rules on every IELTS submission. For explicit Writing/Speaking band requests add only the matching scoring_rubric and all productive_band_sources. Check human coverage separately. Keep checklist feedback when blocked."
+  },
+  "language_practice": "Use only the requested bank's topic_catalog. For an authored exercise, select the matching exercise_catalog prompt and exercise ID. Show only instructions and question items. Do not reveal selected targets as answers. Treat each item as exercise_id:num. Before reading key_after_submission require a nonblank answer for every unique item across the entire pinned exercise file, including both vocabulary exercises in academic_language. Read only its matching key at the same content commit. Otherwise withhold the key. No file entry means unavailable."
 }

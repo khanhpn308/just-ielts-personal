@@ -126,7 +126,7 @@ def observation_diagnostics(record, index):
         "answer", "outcome", "assistance", "new_context", "rationale", "group_id",
         "skill", "classification", "target", "correction", "explanation",
         "attempt_id", "knowledge_ids", "mode", "score", "modality", "task_id",
-        "submitted_scope", "limitations", "evidence", "type", "value", "maximum",
+        "submitted_scope", "limitations", "evidence", "score_request", "type", "value", "maximum",
     }
     for error in OBSERVATION.iter_errors(record):
         path = ".".join(str(part) if isinstance(part, int) or part in fields
@@ -198,7 +198,9 @@ def validate_score(payload):
                  and (payload["skill"] == "reading" or modality in ("audio", "mixed")))
     if (score["value"] > score["maximum"]
             or (score["type"] == "official") != (modality == "official_result")
-            or score["type"] == "objective_practice" and not objective):
+            or score["type"] == "objective_practice" and not objective
+            or score["type"] == "model_estimated"
+               and payload.get("score_request") != "band_estimate"):
         raise ValueError("INCONSISTENT_SCORE_PROVENANCE")
 
 

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">Town park in 1995 and proposed redevelopment</title>
+  <desc id="desc">North is at the top of both plans. In 1995 the park has a central rectangular lawn, footpaths on the west and south, a north-east pond, a south-east play area and a car park beside the west entrance. The proposed park has a botanical garden with paths, a larger pond surrounded by seating, a north-west play area, a café in place of the car park and a southern cycle path.</desc>
+  <rect width="1200" height="620" fill="#ffffff"/>
+  <g font-family="Arial, sans-serif" font-size="21" text-anchor="middle" fill="#17324d">
+    <g font-size="27" font-weight="bold">
+      <text x="300" y="52">1995</text>
+      <text x="900" y="52">Proposed redevelopment</text>
+    </g>
+    <text x="600" y="27" font-size="20" font-weight="bold">N</text>
+    <path d="M600 34 L590 58 L600 53 L610 58 Z" fill="#17324d"/>
+    <path d="M600 51 V71" stroke="#17324d" stroke-width="3"/>
+    <g transform="translate(40 84)">
+    <rect width="520" height="406" fill="#fafbf7"/>
+    <path d="M0 180 V0 H520 V406 H0 V236" stroke="#36556b" stroke-width="3" fill="none"/>
+    <path d="M24 15 V382 H505" fill="none" stroke="#9a8767" stroke-width="24" stroke-linejoin="round"/>
+    <path d="M24 15 V382 H505" fill="none" stroke="#f3e4c7" stroke-width="20" stroke-linejoin="round"/>
+    <rect x="164" y="130" width="192" height="156" fill="#d8ead6" stroke="#487458" stroke-width="2"/>
+    <ellipse cx="409" cy="88" rx="49" ry="34" fill="#b3dcec" stroke="#417b9a" stroke-width="2"/>
+    <rect x="379" y="272" width="124" height="80" rx="3" fill="#f7d7aa" stroke="#af6a34" stroke-width="2"/>
+    <rect x="45" y="250" width="107" height="68" rx="3" fill="#dce8f4" stroke="#527492" stroke-width="2"/>
+    <text x="260" y="216" font-weight="bold">Lawn</text>
+    <text x="409" y="95" font-weight="bold">Pond</text>
+    <text x="441" y="319">Play area</text>
+    <text x="98" y="291" font-size="20">Car park</text>
+    <text x="94" y="202" font-size="18">West</text>
+    <text x="94" y="224" font-size="18">entrance</text>
+    </g>
+    <g transform="translate(640 84)">
+    <rect width="520" height="406" fill="#fafbf7"/>
+    <path d="M0 180 V0 H520 V406 H0 V236" stroke="#36556b" stroke-width="3" fill="none"/>
+    <path d="M24 15 V382 H505" fill="none" stroke="#9a8767" stroke-width="24" stroke-linejoin="round"/>
+    <path d="M24 15 V382 H505" fill="none" stroke="#f3e4c7" stroke-width="20" stroke-linejoin="round"/>
+    <rect x="45" y="32" width="124" height="80" rx="3" fill="#f7d7aa" stroke="#af6a34" stroke-width="2"/>
+    <rect x="45" y="250" width="107" height="68" rx="3" fill="#dce8f4" stroke="#527492" stroke-width="2"/>
+    <ellipse cx="409" cy="88" rx="72" ry="50" fill="#b3dcec" stroke="#417b9a" stroke-width="2"/>
+    <g transform="translate(409 17) rotate(0)"><rect x="-23" y="-7" width="46" height="14" rx="3" fill="#8b5529"/><path d="M-19 0 H19" stroke="#ffe1b5" stroke-width="2"/></g>
+    <g transform="translate(409 159) rotate(0)"><rect x="-23" y="-7" width="46" height="14" rx="3" fill="#8b5529"/><path d="M-19 0 H19" stroke="#ffe1b5" stroke-width="2"/></g>
+    <g transform="translate(317 88) rotate(90)"><rect x="-23" y="-7" width="46" height="14" rx="3" fill="#8b5529"/><path d="M-19 0 H19" stroke="#ffe1b5" stroke-width="2"/></g>
+    <g transform="translate(501 88) rotate(90)"><rect x="-23" y="-7" width="46" height="14" rx="3" fill="#8b5529"/><path d="M-19 0 H19" stroke="#ffe1b5" stroke-width="2"/></g>
+    <rect x="164" y="130" width="192" height="156" fill="#d8ead6" stroke="#487458" stroke-width="2"/>
+    <g fill="none" stroke-linejoin="round">
+      <path d="M164 208 H186 M334 208 H356 M260 130 V154 M260 262 V286 M186 154 H334 V262 H186 Z" stroke="#9a8767" stroke-width="13"/>
+      <path d="M164 208 H186 M334 208 H356 M260 130 V154 M260 262 V286 M186 154 H334 V262 H186 Z" stroke="#f3e4c7" stroke-width="10"/>
+    </g>
+    <rect x="45" y="333" width="460" height="30" rx="4" fill="#d8e9e9" stroke="#366b76" stroke-width="2"/>
+    <path d="M58 348 H193 M327 348 H492" stroke="#366b76" stroke-width="3" stroke-dasharray="12 7"/>
+    <text x="107" y="79">Play area</text>
+    <text x="409" y="95" font-weight="bold">Pond</text>
+    <text x="98" y="291">Café</text>
+    <text x="260" y="203" font-size="20" font-weight="bold">Botanical</text>
+    <text x="260" y="228" font-size="20" font-weight="bold">garden</text>
+    <text x="260" y="355" font-size="19" font-weight="bold">Cycle path</text>
+    <text x="94" y="202" font-size="18">West</text>
+    <text x="94" y="224" font-size="18">entrance</text>
+    </g>
+    <path d="M40 548 H1160" stroke="#c3cfd7" stroke-width="2"/>
+    <rect x="355" y="573" width="49" height="20" fill="#f3e4c7" stroke="#9a8767" stroke-width="2"/>
+    <text x="476" y="590">Footpath</text>
+    <g transform="translate(687 583) rotate(0)"><rect x="-23" y="-7" width="46" height="14" rx="3" fill="#8b5529"/><path d="M-19 0 H19" stroke="#ffe1b5" stroke-width="2"/></g>
+    <text x="784" y="590">Seating</text>
+  </g>
+</svg>

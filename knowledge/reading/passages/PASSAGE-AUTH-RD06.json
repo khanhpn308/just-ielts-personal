@@ -1,0 +1,43 @@
+{
+  "passage_id": "PASSAGE-AUTH-RD06",
+  "skill": "reading",
+  "track": "academic",
+  "title": "Repair by Design",
+  "subtitle": "The hidden engineering of everyday electronics",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "authorship_note": "Original practice passage written for JUST IELTS. Norchester is a fictional composite case.",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading",
+  "source_references": [],
+  "word_count": 845,
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "Electronic products are often discussed as if their environmental impact begins when a device is thrown away. Designers and repairers point out that an earlier decision can be just as important: whether a product can be opened, diagnosed and returned to use. A sealed casing may protect components from dust, but it can also force a technician to damage the casing when replacing a cheap part. Norchester, a fictional manufacturing region, began examining repairability after local workshops reported that many discarded devices had one failed component surrounded by parts that still worked. The review did not assume that every device should be repaired. It asked which design choices made a reasonable repair possible."
+    },
+    {
+      "label": "B",
+      "text": "One choice concerns the way components are fastened. Standard screws can be removed with common tools, while adhesives and proprietary fasteners may require a specialist process. Another choice concerns modularity. If a charging port is attached to a replaceable board, a technician can change the board without disturbing the battery and display. Modularity may add space or cost during manufacture, and it can create more connection points that need protection. Repairability is therefore not a single feature that can be switched on. It is a set of trade-offs between access, durability, compactness and production efficiency."
+    },
+    {
+      "label": "C",
+      "text": "Norchester’s review team built a test bench for five categories of small equipment. Each item was opened by a trained technician using tools that an independent workshop could obtain. The team recorded the time needed to reach the suspected fault, the number of parts removed and whether the device could be reassembled without damage. A short opening time did not automatically mean a good design. One model opened quickly but required a replacement module available only from the manufacturer. Another took longer to open but used standard parts that several suppliers stocked. The test therefore recorded supply as well as access."
+    },
+    {
+      "label": "D",
+      "text": "The team then invited repair shops to inspect the scoring system. Shop owners argued that a laboratory test could miss practical problems such as unclear diagrams, missing screws or software that refused to recognise a new component. The team added a second stage in which technicians completed a repair using the product’s service information. They could record a barrier that had not appeared on the test bench. This consultation changed some scores, but it did not turn the system into a universal measure. A score described the tested configuration and the available information at a particular time."
+    },
+    {
+      "label": "E",
+      "text": "Software created a further complication. A physical repair might restore a battery or a switch while a digital lock prevented the device from starting. Norchester’s proposal therefore separated hardware access from software support. A product received a high repairability result only when a reasonable path existed for both parts of the process. The team did not demand that all software be published openly. It asked manufacturers to provide a documented method for authorised replacement and to state how long that method would remain available. Repair depended on information as well as tools."
+    },
+    {
+      "label": "F",
+      "text": "Manufacturers raised concerns about safety and liability. A poorly fitted battery can overheat, and an incorrect replacement part can reduce the protection built into a charger. The review answered by distinguishing trained repair from unrestricted self-repair. Clear warnings, component identification and post-repair testing were treated as design responsibilities. At the same time, the team rejected the idea that safety required every casing to be permanently sealed. A product can be difficult to open because of a genuine hazard, but that reason should be documented rather than assumed."
+    },
+    {
+      "label": "G",
+      "text": "Norchester’s final report recommended that repairability information be read with caution. A rating can reveal whether a device is accessible, whether parts are obtainable and whether instructions exist. It cannot predict the cost of every future repair or guarantee that a workshop will choose repair over replacement. Nevertheless, publishing the tested conditions gives designers a target and gives buyers a question to ask. The practical goal is not to make all products last forever. It is to make avoidable disposal less likely when a safe, proportionate repair is available. The report also recommended that repair information carry a date and a clear description of the tested model. A later software update or a change in supplier could alter the practical result without changing the shape of the casing. For that reason, Norchester proposed that manufacturers publish revision histories and identify compatible parts by model number. These details would help an independent workshop decide whether a repair was realistic before taking a device apart. They would also help researchers compare products fairly, since a score based on unavailable information could otherwise reward a design only on paper. Finally, the review team separated repairability from product quality. A well-made appliance may fail rarely but still be impossible to repair when it does fail. A highly accessible design may be poorly protected against water or vibration. Norchester recorded these differences instead of collapsing them into one attractive score. Its recommendation was to publish several measures together, so that purchasers, regulators and repairers could see what a rating included and what it left out."
+    }
+  ]
+}

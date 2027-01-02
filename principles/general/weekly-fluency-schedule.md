@@ -35,4 +35,4 @@ source_refs: ["SRC-LEARN-20261125-01 20:31–22:35"]
 - LIMIT: source is Speaking-oriented; no prescribed Writing/test-session count, promised band or improvement timeline.
 - SAVE: observed results only with consent; no automatic reminders.
 - TRANSFER: complete one scheduled session; report actual work and remaining difficulty.
-- SOURCE: [SRC-LEARN-20261125-01](../../sources/SRC-LEARN-20261125-01.md), 20:31–22:35. Weekend allocation, total minutes and routing are tutor-derived.
+- SOURCE: `SRC-LEARN-20261125-01` (private transcript, unavailable in this edition), 20:31–22:35. Weekend allocation, total minutes and routing are tutor-derived.

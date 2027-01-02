@@ -1,0 +1,31 @@
+{
+  "schema": "ielts-descriptor-calibration-fixtures-v1",
+  "fixture_set_id": "IELTS-DESCRIPTOR-REGRESSION-FIXTURES-V1",
+  "status": "internal_regression_passed",
+  "official_result": false,
+  "purpose": "Synthetic deterministic regression fixtures for the installed practice scorer",
+  "scorer_versions": {"writing": "JUST-IELTS-WRITING-DESCRIPTOR-SCORER-V1", "speaking": "JUST-IELTS-SPEAKING-DESCRIPTOR-SCORER-V1"},
+  "cases": [
+    {"case_id":"writing-band-0","skill":"writing","criterion_scores":{"task_achievement":0,"coherence_cohesion":0,"lexical_resource":0,"grammar":0},"expected_band":0},
+    {"case_id":"writing-band-1","skill":"writing","criterion_scores":{"task_achievement":1,"coherence_cohesion":1,"lexical_resource":1,"grammar":1},"expected_band":1},
+    {"case_id":"writing-band-2","skill":"writing","criterion_scores":{"task_achievement":2,"coherence_cohesion":2,"lexical_resource":2,"grammar":2},"expected_band":2},
+    {"case_id":"writing-band-3","skill":"writing","criterion_scores":{"task_achievement":3,"coherence_cohesion":3,"lexical_resource":3,"grammar":3},"expected_band":3},
+    {"case_id":"writing-band-4","skill":"writing","criterion_scores":{"task_achievement":4,"coherence_cohesion":4,"lexical_resource":4,"grammar":4},"expected_band":4},
+    {"case_id":"writing-band-5","skill":"writing","criterion_scores":{"task_achievement":5,"coherence_cohesion":5,"lexical_resource":5,"grammar":5},"expected_band":5},
+    {"case_id":"writing-band-6","skill":"writing","criterion_scores":{"task_achievement":6,"coherence_cohesion":6,"lexical_resource":6,"grammar":6},"expected_band":6},
+    {"case_id":"writing-band-7","skill":"writing","criterion_scores":{"task_achievement":7,"coherence_cohesion":7,"lexical_resource":7,"grammar":7},"expected_band":7},
+    {"case_id":"writing-band-8","skill":"writing","criterion_scores":{"task_achievement":8,"coherence_cohesion":8,"lexical_resource":8,"grammar":8},"expected_band":8},
+    {"case_id":"writing-band-9","skill":"writing","criterion_scores":{"task_achievement":9,"coherence_cohesion":9,"lexical_resource":9,"grammar":9},"expected_band":9},
+    {"case_id":"speaking-band-0","skill":"speaking","criterion_scores":{"fluency_coherence":0,"lexical_resource":0,"grammar":0,"pronunciation":0},"expected_band":0},
+    {"case_id":"speaking-band-1","skill":"speaking","criterion_scores":{"fluency_coherence":1,"lexical_resource":1,"grammar":1,"pronunciation":1},"expected_band":1},
+    {"case_id":"speaking-band-2","skill":"speaking","criterion_scores":{"fluency_coherence":2,"lexical_resource":2,"grammar":2,"pronunciation":2},"expected_band":2},
+    {"case_id":"speaking-band-3","skill":"speaking","criterion_scores":{"fluency_coherence":3,"lexical_resource":3,"grammar":3,"pronunciation":3},"expected_band":3},
+    {"case_id":"speaking-band-4","skill":"speaking","criterion_scores":{"fluency_coherence":4,"lexical_resource":4,"grammar":4,"pronunciation":4},"expected_band":4},
+    {"case_id":"speaking-band-5","skill":"speaking","criterion_scores":{"fluency_coherence":5,"lexical_resource":5,"grammar":5,"pronunciation":5},"expected_band":5},
+    {"case_id":"speaking-band-6","skill":"speaking","criterion_scores":{"fluency_coherence":6,"lexical_resource":6,"grammar":6,"pronunciation":6},"expected_band":6},
+    {"case_id":"speaking-band-7","skill":"speaking","criterion_scores":{"fluency_coherence":7,"lexical_resource":7,"grammar":7,"pronunciation":7},"expected_band":7},
+    {"case_id":"speaking-band-8","skill":"speaking","criterion_scores":{"fluency_coherence":8,"lexical_resource":8,"grammar":8,"pronunciation":8},"expected_band":8},
+    {"case_id":"speaking-band-9","skill":"speaking","criterion_scores":{"fluency_coherence":9,"lexical_resource":9,"grammar":9,"pronunciation":9},"expected_band":9}
+  ],
+  "notice": "Fixtures are synthetic regression inputs and do not represent official candidate performances or results."
+}

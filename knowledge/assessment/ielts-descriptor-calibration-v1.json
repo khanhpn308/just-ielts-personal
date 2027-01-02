@@ -1,0 +1,95 @@
+{
+  "schema": "ielts-descriptor-calibration-v1",
+  "calibration_id": "IELTS-DESCRIPTOR-CALIBRATION-V1",
+  "status": "internal_regression_passed",
+  "purpose": "Versioned synthetic regression checks only. No learner scoring authority.",
+  "official_result": false,
+  "scorer_versions": {
+    "writing": "JUST-IELTS-WRITING-DESCRIPTOR-SCORER-V1",
+    "speaking": "JUST-IELTS-SPEAKING-DESCRIPTOR-SCORER-V1"
+  },
+  "descriptor_versions": {
+    "writing": "IELTS-WRITING-DESCRIPTORS-2023",
+    "speaking": "IELTS-SPEAKING-DESCRIPTORS-PUBLIC-SNAPSHOT-V1"
+  },
+  "rubric_ids": {
+    "writing": "WR-RUBRIC-IELTS-ACADEMIC-DESCRIPTOR-001",
+    "speaking": "SP-RUBRIC-IELTS-ACADEMIC-DESCRIPTOR-001"
+  },
+  "calibration_sets": {
+    "writing": {
+      "id": "IELTS-DESCRIPTOR-WRITING-CALIBRATION-V1",
+      "status": "internal_regression_passed",
+      "unresolved_disagreements": 0
+    },
+    "speaking": {
+      "id": "IELTS-DESCRIPTOR-SPEAKING-CALIBRATION-V1",
+      "status": "internal_regression_passed",
+      "unresolved_disagreements": 0
+    }
+  },
+  "approved_scopes": {
+    "writing": [],
+    "speaking": []
+  },
+  "agreement": {
+    "required": true,
+    "max_unresolved_disagreements": 0,
+    "rounding": "nearest_half_band_ties_up"
+  },
+  "regression_evidence": {
+    "status": "internal_regression_passed",
+    "generated_by": "JUST IELTS repository harness",
+    "model_audit_status": "historical_arithmetic_only",
+    "model_audit_report": "knowledge/assessment/model-audit-gpt-6.2-sol-high.md",
+    "writing_cases": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "speaking_cases": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "edge_cases": [
+      "missing_visual",
+      "underlength",
+      "missing_audio",
+      "text_only_speaking",
+      "quarter_band_boundary"
+    ]
+  },
+  "source_refs": [
+    "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf",
+    "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-speaking-band-descriptors.pdf",
+    "knowledge/assessment/ielts-descriptor-calibration-fixtures-v1.json"
+  ],
+  "notice": "This manifest records internal practice regression only. It does not contain human double-rating evidence, certify a scorer or issue an IELTS result.",
+  "human_calibration_status": "not_started",
+  "human_calibration_manifest": "knowledge/assessment/human-calibration-manifest-v1.json",
+  "regression_scopes": {
+    "writing": [
+      "writing_task1",
+      "writing_task2"
+    ],
+    "speaking": [
+      "speaking_component"
+    ]
+  },
+  "numeric_productive_scoring_enabled": false
+}

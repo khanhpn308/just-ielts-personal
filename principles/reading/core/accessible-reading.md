@@ -17,4 +17,4 @@ source_refs: ["SRC-LEARN-20261125-01 18:29–20:27; 20:47–21:01; 22:03–22:11
 - AVOID: lookup every word, only difficult texts, treating familiar passage as unseen score.
 - LIMIT: reading OR listening daily; not a substitute for test practice/evidence-based answering.
 - TRANSFER: independently summarize a familiar passage in English.
-- SOURCE: [SRC-LEARN-20261125-01](../../../sources/SRC-LEARN-20261125-01.md), 18:29–20:27; 20:47–21:01; 22:03–22:11. User transcript; procedure/transfer are tutor-derived. Original research unverified.
+- SOURCE: `SRC-LEARN-20261125-01` (private transcript, unavailable in this edition), 18:29–20:27; 20:47–21:01; 22:03–22:11. User transcript; procedure/transfer are tutor-derived. Original research unverified.

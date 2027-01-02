@@ -17,4 +17,4 @@ source_refs: ["SRC-LEARN-20261125-01 18:29–20:27; 20:47–21:01"]
 - AVOID: excessively difficult input; lookup every word; treating this as test-answer strategy.
 - LIMIT: 15–20 min/day is reading OR listening, not both; preserve test restrictions.
 - TRANSFER: summarize one idea using a chunk from accessible audio.
-- SOURCE: [SRC-LEARN-20261125-01](../../../sources/SRC-LEARN-20261125-01.md), 18:29–20:27; 20:47–21:01. User transcript; procedure/transfer are tutor-derived. Original research unverified.
+- SOURCE: `SRC-LEARN-20261125-01` (private transcript, unavailable in this edition), 18:29–20:27; 20:47–21:01. User transcript; procedure/transfer are tutor-derived. Original research unverified.

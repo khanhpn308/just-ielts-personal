@@ -1,0 +1,23 @@
+{
+  "task_id": "WR-AUTH-T2-008",
+  "skill": "writing",
+  "module": "academic",
+  "part": "task-2",
+  "title": "Academic Writing Task 2 — Remote Work",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+  "recommended_minutes": 40,
+  "minimum_words": 250,
+  "prompt": "More employees are choosing to work from home rather than travel to a workplace. Do the advantages of this development outweigh the disadvantages?",
+  "target_vocabulary_topics": [
+    "work_and_careers",
+    "technology_and_innovation"
+  ],
+  "evaluation_criteria": [
+    "Task Response: Weighs both sides and makes the judgement explicit.",
+    "Coherence and Cohesion: Organises advantages and disadvantages with clear links.",
+    "Lexical Resource: Uses precise language for productivity, isolation and flexibility.",
+    "Grammatical Range and Accuracy: Uses varied conditional and cause-effect structures."
+  ]
+}

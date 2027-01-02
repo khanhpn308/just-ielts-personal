@@ -259,7 +259,8 @@ class FinalIntegrationNegativeAndInvariantTests(unittest.TestCase):
                   "source_id": "QSET-AUTH-RD01", "locator": "QSET-AUTH-RD01"}
         from file_learning.routing import document
         self.assertIsNone(key_route("reading", "QSET-AUTH-RD01", rd_ref,
-                                    ["Q-AUTH-RD01-005", "Q-AUTH-RD01-006"], lambda r: document(r["path"])))
+                                    ["Q-AUTH-RD01-005", "Q-AUTH-RD01-006"], lambda r: document(r["path"]),
+                                    submitted_answers={"Q-AUTH-RD01-005": "x", "Q-AUTH-RD01-006": "y"}))
         # 8. Maintenance denied when maintenance_authorized=False (BR-130)
         no_maint = Memory()
         no_maint.snapshots[no_maint.head()] = init_files(INSTALLATION, "Asia/Bangkok", maintenance=False)

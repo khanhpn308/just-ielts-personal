@@ -1,0 +1,49 @@
+{
+  "speaking_set_id": "SP-AUTH-006",
+  "skill": "speaking",
+  "module": "academic",
+  "title": "Speaking Practice Set 006 — Travel, Transport and Access",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+  "part_1": {
+    "topic": "Travel, Transport and Access",
+    "questions": [
+      "What kind of transport do you use most often?",
+      "Do you enjoy travelling by public transport?",
+      "Has transport in your area changed recently?",
+      "What transport improvement would help your community?"
+    ]
+  },
+  "part_2": {
+    "cue_card_title": "Describe a journey that was more interesting than you expected.",
+    "prompts": [
+      "where you went",
+      "what transport you used",
+      "what happened during the journey",
+      "and explain why the journey was memorable"
+    ],
+    "prep_minutes": 1,
+    "speaking_minutes": 2
+  },
+  "part_3": {
+    "topic": "Travel, Transport and Access and Social Change",
+    "questions": [
+      "How does transport affect access to work and education?",
+      "Should cities discourage private car use?",
+      "What responsibilities do transport companies have to passengers?",
+      "How could transport systems become more inclusive?"
+    ]
+  },
+  "feedback_boundaries": "A full numeric band estimate requires human-recorded accessible audio from all three parts. TTS training audio is for shadowing and timing only. Text-only work receives qualitative evidence for organisation, vocabulary and grammar.",
+  "target_vocabulary_topics": [
+    "transport_and_travel",
+    "people_and_society"
+  ],
+  "tts_training": {
+    "asset_role": "training_only",
+    "pronunciation_scoring_allowed": false,
+    "status": "available",
+    "asset_path": "knowledge/speaking/audio_training/SP-AUTH-006.mp3"
+  }
+}

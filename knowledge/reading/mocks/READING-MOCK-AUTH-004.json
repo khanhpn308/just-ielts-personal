@@ -1,0 +1,43 @@
+{
+  "mock_id": "READING-MOCK-AUTH-004",
+  "skill": "reading",
+  "module": "academic",
+  "track": "academic",
+  "title": "IELTS Academic Reading Mock 4 — Original Practice Test",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created_composite",
+  "authorship_note": "Original three-section practice test built from original tutor-authored passages. It follows IELTS Academic Reading conventions and is not an official IELTS test.",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading",
+  "question_set_id": "QSET-MOCK-AUTH-RD004",
+  "answer_key_path": "knowledge/reading/answer_keys/ANS-MOCK-AUTH-RD004.json",
+  "duration_minutes": 60,
+  "section_count": 3,
+  "question_count": 40,
+  "total_word_count": 2198,
+  "sections": [
+    {
+      "section": 1,
+      "passage_id": "PASSAGE-AUTH-RD04",
+      "question_range": "1-13"
+    },
+    {
+      "section": 2,
+      "passage_id": "PASSAGE-AUTH-RD05",
+      "question_range": "14-27"
+    },
+    {
+      "section": 3,
+      "passage_id": "PASSAGE-AUTH-RD06",
+      "question_range": "28-40"
+    }
+  ],
+  "scoring": {
+    "raw_maximum": 40,
+    "score_status": "objective_practice",
+    "conversion": {"score_status": "practice_estimate", "explicit_request_required": true, "display_only": true},
+    "official": false,
+    "table_id": "IELTS-ACADEMIC-READING-RAW-BAND-V1",
+    "table_source": "https://www.ielts.org/take-a-test/your-results/ielts-scoring-in-detail"
+  },
+  "review_status": "automated_content_qa_passed"
+}

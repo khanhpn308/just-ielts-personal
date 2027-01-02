@@ -1,0 +1,98 @@
+{
+  "schema": "speaking-tts-training-manifest-v1",
+  "official_result": false,
+  "purpose": "shadowing_and_timing_only",
+  "pronunciation_scoring_allowed": false,
+  "assets": [
+    {
+      "speaking_set_id": "SP-AUTH-001",
+      "path": "knowledge/speaking/audio_training/SP-AUTH-001.mp3",
+      "asset_role": "training_only",
+      "pronunciation_scoring_allowed": false,
+      "sha256": "325ecd0486dad5729fa9415bb9cc149dec0c9205f2bf6d6ee853562d4938687c",
+      "byte_count": 175296,
+      "script": "Speaking practice timing script. Describe a practical skill you learned outside a traditional classroom. what the skill was how and where you learned it what challenges you faced while practising it and explain how this skill has been useful in your study or work.. Take one minute to prepare and speak for up to two minutes."
+    },
+    {
+      "speaking_set_id": "SP-AUTH-002",
+      "path": "knowledge/speaking/audio_training/SP-AUTH-002.mp3",
+      "asset_role": "training_only",
+      "pronunciation_scoring_allowed": false,
+      "sha256": "34ca4b5fc381c62844d89873b74c6919e020e000938dc18f0bab1187802e344b",
+      "byte_count": 166272,
+      "script": "Speaking practice timing script. Describe a piece of technology that has improved one of your daily routines. what the technology is when you began using it how it changed your routine and explain whether you would recommend it to other people. Take one minute to prepare and speak for up to two minutes."
+    },
+    {
+      "speaking_set_id": "SP-AUTH-003",
+      "path": "knowledge/speaking/audio_training/SP-AUTH-003.mp3",
+      "asset_role": "training_only",
+      "pronunciation_scoring_allowed": false,
+      "sha256": "bb404363c411167b8ae5c4d0f6ff750d44511ebc765c83ba20d445ffca0ef8be",
+      "byte_count": 146496,
+      "script": "Speaking practice timing script. Describe a place you have visited that has changed since your first visit. where the place is when you first visited it what has changed and explain how you feel about the change. Take one minute to prepare and speak for up to two minutes."
+    },
+    {
+      "speaking_set_id": "SP-AUTH-004",
+      "path": "knowledge/speaking/audio_training/SP-AUTH-004.mp3",
+      "asset_role": "training_only",
+      "pronunciation_scoring_allowed": false,
+      "sha256": "66e0397d357b794f2db58e0194d5b672add74d9adc6a17a2b8a54804e2d0dd41",
+      "byte_count": 134592,
+      "script": "Speaking practice timing script. Describe an environmental decision made by a group of people you know. what the decision was who made it why it was made and explain what effect it had. Take one minute to prepare and speak for up to two minutes."
+    },
+    {
+      "speaking_set_id": "SP-AUTH-005",
+      "path": "knowledge/speaking/audio_training/SP-AUTH-005.mp3",
+      "asset_role": "training_only",
+      "pronunciation_scoring_allowed": false,
+      "sha256": "3954389b1974c4fa60b4779ac9b341fd61981ad33e6f422d924dca8740159028",
+      "byte_count": 138432,
+      "script": "Speaking practice timing script. Describe a public service that you think is important. what the service is who uses it how it helps people and explain why it should receive continued support. Take one minute to prepare and speak for up to two minutes."
+    },
+    {
+      "speaking_set_id": "SP-AUTH-006",
+      "path": "knowledge/speaking/audio_training/SP-AUTH-006.mp3",
+      "asset_role": "training_only",
+      "pronunciation_scoring_allowed": false,
+      "sha256": "6af8cb00740326e6af03bd7f2a854ea0e78f9f4a450efb9831eac74623159608",
+      "byte_count": 142464,
+      "script": "Speaking practice timing script. Describe a journey that was more interesting than you expected. where you went what transport you used what happened during the journey and explain why the journey was memorable. Take one minute to prepare and speak for up to two minutes."
+    },
+    {
+      "speaking_set_id": "SP-AUTH-007",
+      "path": "knowledge/speaking/audio_training/SP-AUTH-007.mp3",
+      "asset_role": "training_only",
+      "pronunciation_scoring_allowed": false,
+      "sha256": "6aa6d5e72b089470c7dd6b94cc9798ea5a771662a9d22b97b63afe2bd3269178",
+      "byte_count": 142848,
+      "script": "Speaking practice timing script. Describe a skill that you would like to develop for your future work. what the skill is why it interests you how you could develop it and explain how it could help your career. Take one minute to prepare and speak for up to two minutes."
+    },
+    {
+      "speaking_set_id": "SP-AUTH-008",
+      "path": "knowledge/speaking/audio_training/SP-AUTH-008.mp3",
+      "asset_role": "training_only",
+      "pronunciation_scoring_allowed": false,
+      "sha256": "f4b480093a4aa6d1af9e08ccc7fa976c35b86b6d4c489d9378604d6f7dd6e0b9",
+      "byte_count": 154176,
+      "script": "Speaking practice timing script. Describe an environmental change that you have noticed in your local area. what the change is when you first noticed it how it affects local people and explain whether you think it is positive. Take one minute to prepare and speak for up to two minutes."
+    },
+    {
+      "speaking_set_id": "SP-AUTH-009",
+      "path": "knowledge/speaking/audio_training/SP-AUTH-009.mp3",
+      "asset_role": "training_only",
+      "pronunciation_scoring_allowed": false,
+      "sha256": "0344100e4faf4dcfd124a852ff68b1794ba5faf7b5d4abc87d88c1c303f39832",
+      "byte_count": 143232,
+      "script": "Speaking practice timing script. Describe a cultural event that you would recommend to a visitor. what the event is where and when it takes place what people do there and explain why a visitor might enjoy it. Take one minute to prepare and speak for up to two minutes."
+    },
+    {
+      "speaking_set_id": "SP-AUTH-010",
+      "path": "knowledge/speaking/audio_training/SP-AUTH-010.mp3",
+      "asset_role": "training_only",
+      "pronunciation_scoring_allowed": false,
+      "sha256": "d9dd0cc9b91a47b929a17641e3f651c53666493be250f04f9295d56ac2ab62af",
+      "byte_count": 140928,
+      "script": "Speaking practice timing script. Describe a public place that helps people stay healthy. what the place is where it is located what people do there and explain why it is useful for the community. Take one minute to prepare and speak for up to two minutes."
+    }
+  ]
+}

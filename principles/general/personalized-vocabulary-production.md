@@ -17,4 +17,4 @@ source_refs: ["SRC-LEARN-20261125-01 10:58–11:41; 20:31–20:45"]
 - AVOID: counting tutor examples as learner work; unintroduced targets; premature mastery.
 - LIMIT: no forced quiz for isolated definition; text does not establish speaking; preserve SRS/save rules.
 - TRANSFER: use “assume that” in two personal sentences, then a new situation.
-- SOURCE: [SRC-LEARN-20261125-01](../../sources/SRC-LEARN-20261125-01.md), 10:58–11:41; 20:31–20:45. User transcript; procedure/transfer are tutor-derived. Original research unverified.
+- SOURCE: `SRC-LEARN-20261125-01` (private transcript, unavailable in this edition), 10:58–11:41; 20:31–20:45. User transcript; procedure/transfer are tutor-derived. Original research unverified.

@@ -17,4 +17,4 @@ source_refs: ["SRC-LEARN-20261125-01 21:35–21:47"]
 - AVOID: invented history, scores, metrics; familiar prompt alone ≠ progress.
 - LIMIT: detailed KPIs tutor-derived; no official band inference. No prior recording → establish baseline.
 - TRANSFER: benchmark + new topic; record differences only with evidence.
-- SOURCE: [SRC-LEARN-20261125-01](../../../sources/SRC-LEARN-20261125-01.md), 21:35–21:47. User transcript; procedure/transfer are tutor-derived. Original research unverified.
+- SOURCE: `SRC-LEARN-20261125-01` (private transcript, unavailable in this edition), 21:35–21:47. User transcript; procedure/transfer are tutor-derived. Original research unverified.

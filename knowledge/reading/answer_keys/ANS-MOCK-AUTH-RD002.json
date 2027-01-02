@@ -1,0 +1,538 @@
+{
+  "question_set_id": "QSET-MOCK-AUTH-RD002",
+  "passage_id": "READING-MOCK-AUTH-002",
+  "verification_status": "internally_verified_practice",
+  "practice_answer_authority": true,
+  "official_answer_authority": false,
+  "band_conversion_authorized": true,
+  "answer_reference_label_vi": "Đáp án tham khảo tự biên soạn",
+  "answer_audit": {
+    "checked_against_passage": true,
+    "outside_knowledge_required": false,
+    "word_limits_checked": true,
+    "question_ids_complete": true,
+    "independent_content_review": "automated_content_qa_passed"
+  },
+  "answers": {
+    "Q-MOCK-AUTH-RD002-001": {
+      "number": 1,
+      "question_type": "multiple-choice",
+      "target_value": "A",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "A",
+      "verbatim_quote": "The figure is easy to communicate, but it says little about how many trees will still be healthy a decade later.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Số cây trồng dễ báo cáo nhưng không đo được sức khỏe dài hạn.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-001"
+    },
+    "Q-MOCK-AUTH-RD002-002": {
+      "number": 2,
+      "question_type": "multiple-choice",
+      "target_value": "A",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "B",
+      "verbatim_quote": "heavy vehicles and repeated resurfacing can press the spaces between soil particles together",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Nén đất làm rễ thiếu không khí.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-002"
+    },
+    "Q-MOCK-AUTH-RD002-003": {
+      "number": 3,
+      "question_type": "multiple-choice",
+      "target_value": "B",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "C",
+      "verbatim_quote": "The revised plan grouped streets by heat exposure, soil depth and access to maintenance water.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Kế hoạch mới nhóm phố theo điều kiện địa phương.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-003"
+    },
+    "Q-MOCK-AUTH-RD002-004": {
+      "number": 4,
+      "question_type": "true-false-not-given",
+      "target_value": "TRUE",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "A tree could be alive but losing leaves early",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Cây có thể sống nhưng rụng lá sớm.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-004"
+    },
+    "Q-MOCK-AUTH-RD002-005": {
+      "number": 5,
+      "question_type": "true-false-not-given",
+      "target_value": "FALSE",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "A small pilot used sensors in selected beds, while most sites continued to rely on scheduled inspections.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Cảm biến chỉ dùng ở một số bồn; đa số vẫn kiểm tra định kỳ.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-005"
+    },
+    "Q-MOCK-AUTH-RD002-006": {
+      "number": 6,
+      "question_type": "true-false-not-given",
+      "target_value": "FALSE",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "E",
+      "verbatim_quote": "streets with active neighbourhood groups generated more reports than streets where residents had less time to participate",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Các khu phố không gửi số báo cáo như nhau.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-006"
+    },
+    "Q-MOCK-AUTH-RD002-007": {
+      "number": 7,
+      "question_type": "true-false-not-given",
+      "target_value": "TRUE",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "F",
+      "verbatim_quote": "Eastmere tested small groups before expanding a planting design.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đoạn F xác nhận thử nhóm nhỏ trước khi mở rộng.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-007"
+    },
+    "Q-MOCK-AUTH-RD002-008": {
+      "number": 8,
+      "question_type": "true-false-not-given",
+      "target_value": "NOT GIVEN",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "G",
+      "verbatim_quote": null,
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Bài đọc không nêu chi phí cụ thể.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-008"
+    },
+    "Q-MOCK-AUTH-RD002-009": {
+      "number": 9,
+      "question_type": "summary-completion",
+      "target_value": "planted",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "A",
+      "verbatim_quote": "the number of saplings planted",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đáp án xuất hiện nguyên văn trong bài.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-009"
+    },
+    "Q-MOCK-AUTH-RD002-010": {
+      "number": 10,
+      "question_type": "summary-completion",
+      "target_value": "soil",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "B",
+      "verbatim_quote": "compacted soil",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đáp án xuất hiện nguyên văn trong bài.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-010"
+    },
+    "Q-MOCK-AUTH-RD002-011": {
+      "number": 11,
+      "question_type": "summary-completion",
+      "target_value": "conditions",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "C",
+      "verbatim_quote": "grouped streets by heat exposure, soil depth and access to maintenance water",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đáp án xuất hiện nguyên văn trong bài.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-011"
+    },
+    "Q-MOCK-AUTH-RD002-012": {
+      "number": 12,
+      "question_type": "summary-completion",
+      "target_value": "growth",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "new shoot growth",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đáp án xuất hiện nguyên văn trong bài.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-012"
+    },
+    "Q-MOCK-AUTH-RD002-013": {
+      "number": 13,
+      "question_type": "summary-completion",
+      "target_value": "inspections",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "E",
+      "verbatim_quote": "The city therefore added routine inspections in areas that produced few public reports.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đáp án xuất hiện nguyên văn trong bài.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-013"
+    },
+    "Q-MOCK-AUTH-RD002-014": {
+      "number": 14,
+      "question_type": "matching-headings",
+      "target_value": "i",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "A",
+      "verbatim_quote": "The problem was not that the original survey had been careless. The problem was that no process existed for updating small changes.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Khảo sát ban đầu thiếu quy trình cập nhật.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-014"
+    },
+    "Q-MOCK-AUTH-RD002-015": {
+      "number": 15,
+      "question_type": "matching-headings",
+      "target_value": "ii",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "B",
+      "verbatim_quote": "The team gave each feature a review interval instead of applying one date to the entire map.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Các loại đặc điểm có khoảng kiểm tra khác nhau.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-015"
+    },
+    "Q-MOCK-AUTH-RD002-016": {
+      "number": 16,
+      "question_type": "matching-headings",
+      "target_value": "iii",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "C",
+      "verbatim_quote": "The authority also invited residents to submit observations.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Cư dân được mời gửi quan sát.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-016"
+    },
+    "Q-MOCK-AUTH-RD002-017": {
+      "number": 17,
+      "question_type": "matching-headings",
+      "target_value": "iv",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "Residents identified a steep kerb that was absent from the old map, a lift that was frequently out of service and a narrow pavement blocked by delivery vehicles at certain hours.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đoạn D nêu ba vấn đề trên một tuyến.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-017"
+    },
+    "Q-MOCK-AUTH-RD002-018": {
+      "number": 18,
+      "question_type": "matching-headings",
+      "target_value": "v",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "E",
+      "verbatim_quote": "The public map and the internal record served different purposes.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đoạn E cân bằng hữu ích và riêng tư.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-018"
+    },
+    "Q-MOCK-AUTH-RD002-019": {
+      "number": 19,
+      "question_type": "true-false-not-given",
+      "target_value": "FALSE",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "B",
+      "verbatim_quote": "instead of applying one date to the entire map",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Bellford did not apply one date to all features.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-019"
+    },
+    "Q-MOCK-AUTH-RD002-020": {
+      "number": 20,
+      "question_type": "true-false-not-given",
+      "target_value": "FALSE",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "C",
+      "verbatim_quote": "a photograph was not treated as automatic proof of every detail",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Photos were checked and not automatic proof.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-020"
+    },
+    "Q-MOCK-AUTH-RD002-021": {
+      "number": 21,
+      "question_type": "true-false-not-given",
+      "target_value": "TRUE",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "a lift that was frequently out of service",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "The lift was frequently out of service.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-021"
+    },
+    "Q-MOCK-AUTH-RD002-022": {
+      "number": 22,
+      "question_type": "true-false-not-given",
+      "target_value": "FALSE",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "F",
+      "verbatim_quote": "The list did not satisfy everyone",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "The status list did not satisfy everyone.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-022"
+    },
+    "Q-MOCK-AUTH-RD002-023": {
+      "number": 23,
+      "question_type": "summary-completion",
+      "target_value": "interval",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "B",
+      "verbatim_quote": "a review interval",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đáp án xuất hiện nguyên văn trong bài.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-023"
+    },
+    "Q-MOCK-AUTH-RD002-024": {
+      "number": 24,
+      "question_type": "summary-completion",
+      "target_value": "description",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "C",
+      "verbatim_quote": "a short description",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đáp án xuất hiện nguyên văn trong bài.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-024"
+    },
+    "Q-MOCK-AUTH-RD002-025": {
+      "number": 25,
+      "question_type": "summary-completion",
+      "target_value": "status",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "an operational status",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đáp án xuất hiện nguyên văn trong bài.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-025"
+    },
+    "Q-MOCK-AUTH-RD002-026": {
+      "number": 26,
+      "question_type": "summary-completion",
+      "target_value": "details",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "E",
+      "verbatim_quote": "unnecessary personal details",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đáp án xuất hiện nguyên văn trong bài.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-026"
+    },
+    "Q-MOCK-AUTH-RD002-027": {
+      "number": 27,
+      "question_type": "summary-completion",
+      "target_value": "status",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "F",
+      "verbatim_quote": "a monthly status list",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đáp án xuất hiện nguyên văn trong bài.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-027"
+    },
+    "Q-MOCK-AUTH-RD002-028": {
+      "number": 28,
+      "question_type": "multiple-choice",
+      "target_value": "B",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "A",
+      "verbatim_quote": "It asked which design choices made a reasonable repair possible.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Review hỏi thiết kế nào cho phép sửa chữa hợp lý.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-028"
+    },
+    "Q-MOCK-AUTH-RD002-029": {
+      "number": 29,
+      "question_type": "multiple-choice",
+      "target_value": "B",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "C",
+      "verbatim_quote": "The team recorded the time needed to reach the suspected fault, the number of parts removed and whether the device could be reassembled without damage.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Bàn thử ghi thời gian, số bộ phận và khả năng lắp lại.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-029"
+    },
+    "Q-MOCK-AUTH-RD002-030": {
+      "number": 30,
+      "question_type": "multiple-choice",
+      "target_value": "B",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "The team added a second stage in which technicians completed a repair using the product’s service information.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Giai đoạn hai đưa vào các rào cản thực tế.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-030"
+    },
+    "Q-MOCK-AUTH-RD002-031": {
+      "number": 31,
+      "question_type": "matching-sentence-endings",
+      "target_value": "A",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "B",
+      "verbatim_quote": "Standard screws can be removed with common tools",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Vít tiêu chuẩn dùng dụng cụ phổ biến.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-031"
+    },
+    "Q-MOCK-AUTH-RD002-032": {
+      "number": 32,
+      "question_type": "matching-sentence-endings",
+      "target_value": "B",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "B",
+      "verbatim_quote": "a replacement module available only from the manufacturer",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Cổng mô-đun vẫn có thể cần linh kiện riêng.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-032"
+    },
+    "Q-MOCK-AUTH-RD002-033": {
+      "number": 33,
+      "question_type": "matching-sentence-endings",
+      "target_value": "B",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "C",
+      "verbatim_quote": "One model opened quickly but required a replacement module available only from the manufacturer.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Mở nhanh không đảm bảo nguồn linh kiện.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-033"
+    },
+    "Q-MOCK-AUTH-RD002-034": {
+      "number": 34,
+      "question_type": "matching-sentence-endings",
+      "target_value": "C",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "G",
+      "verbatim_quote": "A rating can reveal whether a device is accessible, whether parts are obtainable and whether instructions exist. It cannot predict the cost of every future repair",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Rating cần được đọc theo điều kiện đã thử.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-034"
+    },
+    "Q-MOCK-AUTH-RD002-035": {
+      "number": 35,
+      "question_type": "yes-no-not-given",
+      "target_value": "NO",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "A",
+      "verbatim_quote": "The review did not assume that every device should be repaired.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Không phải thiết bị nào cũng nên sửa.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-035"
+    },
+    "Q-MOCK-AUTH-RD002-036": {
+      "number": 36,
+      "question_type": "yes-no-not-given",
+      "target_value": "NO",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "G",
+      "verbatim_quote": "It cannot predict the cost of every future repair",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Score không dự đoán mọi chi phí tương lai.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-036"
+    },
+    "Q-MOCK-AUTH-RD002-037": {
+      "number": 37,
+      "question_type": "yes-no-not-given",
+      "target_value": "YES",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "E",
+      "verbatim_quote": "Repair depended on information as well as tools.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Thông tin phần mềm là một phần của sửa chữa.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-037"
+    },
+    "Q-MOCK-AUTH-RD002-038": {
+      "number": 38,
+      "question_type": "yes-no-not-given",
+      "target_value": "NOT GIVEN",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "A",
+      "verbatim_quote": null,
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Không có số liệu này trong bài.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-038"
+    },
+    "Q-MOCK-AUTH-RD002-039": {
+      "number": 39,
+      "question_type": "short-answer",
+      "target_value": "test bench",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "C",
+      "verbatim_quote": "Norchester’s review team built a test bench for five categories of small equipment.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Tên bench gồm hai từ.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-039"
+    },
+    "Q-MOCK-AUTH-RD002-040": {
+      "number": 40,
+      "question_type": "short-answer",
+      "target_value": "obtainable",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "G",
+      "verbatim_quote": "whether parts are obtainable",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Rating cho biết linh kiện có thể tìm được.",
+      "source_question_id": "Q-MOCK-AUTH-RD002-040"
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "question_set_id": "QSET-LS-AUTH-002",
+  "unit_id": "LS-AUTH-002",
+  "verification_status": "tutor_authored_reference",
+  "audio_status": "not_available",
+  "official_answer_authority": false,
+  "band_conversion_authorized": false,
+  "answers": {
+    "Q-LS-AUTH-002-001": {
+      "number": 1,
+      "question_type": "note-completion",
+      "target_value": "six",
+      "accepted_answers": ["six", "6"],
+      "evidence_turn_id": "T02",
+      "verbatim_quote": "The pilot was organised over six Saturdays",
+      "principle_ids": ["LS-AUTH-001"],
+      "explanation_vi": "Từ cần điền xuất hiện trực tiếp trong T02. Câu hỏi cho phép số hoặc từ tương ứng."
+    },
+    "Q-LS-AUTH-002-002": {
+      "number": 2,
+      "question_type": "note-completion",
+      "target_value": "engineering studio",
+      "accepted_answers": ["engineering studio"],
+      "evidence_turn_id": "T02",
+      "verbatim_quote": "in an old engineering studio",
+      "principle_ids": ["LS-AUTH-001"],
+      "explanation_vi": "Cụm danh từ xuất hiện nguyên dạng trong T02 và nằm trong giới hạn hai từ."
+    },
+    "Q-LS-AUTH-002-003": {
+      "number": 3,
+      "question_type": "note-completion",
+      "target_value": "seventy-two",
+      "accepted_answers": ["seventy-two", "72"],
+      "evidence_turn_id": "T02",
+      "verbatim_quote": "participants examined seventy-two objects",
+      "principle_ids": ["LS-AUTH-001"],
+      "explanation_vi": "Đáp án là số lượng được nói trong T02."
+    },
+    "Q-LS-AUTH-002-004": {
+      "number": 4,
+      "question_type": "note-completion",
+      "target_value": "sign-in card",
+      "accepted_answers": ["sign-in card"],
+      "evidence_turn_id": "T02",
+      "verbatim_quote": "each visitor completed a sign-in card",
+      "principle_ids": ["LS-AUTH-001"],
+      "explanation_vi": "Đáp án là vật được hoàn thành ở lối vào. Không cần thêm mạo từ."
+    },
+    "Q-LS-AUTH-002-005": {
+      "number": 5,
+      "question_type": "note-completion",
+      "target_value": "diagnostician",
+      "accepted_answers": ["diagnostician"],
+      "evidence_turn_id": "T03",
+      "verbatim_quote": "A diagnostician inspected the object and proposed a sequence of tests",
+      "principle_ids": ["LS-AUTH-001"],
+      "explanation_vi": "Chức danh được nêu trực tiếp trước phần mô tả nhiệm vụ."
+    },
+    "Q-LS-AUTH-002-006": {
+      "number": 6,
+      "question_type": "multiple-choice",
+      "target_value": "B",
+      "accepted_answers": ["B"],
+      "evidence_turn_id": "T01",
+      "verbatim_quote": "Its first aim is to keep an object in use by diagnosing a fault and repairing it",
+      "principle_ids": ["LS-AUTH-001"],
+      "explanation_vi": "T01 phân biệt repair lab với recycling centre bằng hai mục tiêu là sửa để tiếp tục sử dụng và dạy người tham gia."
+    },
+    "Q-LS-AUTH-002-007": {
+      "number": 7,
+      "question_type": "multiple-choice",
+      "target_value": "C",
+      "accepted_answers": ["C"],
+      "evidence_turn_id": "T02",
+      "verbatim_quote": "It did not record brand names",
+      "principle_ids": ["LS-AUTH-001"],
+      "explanation_vi": "T02 nói rõ brand names bị loại khỏi sign-in card."
+    },
+    "Q-LS-AUTH-002-008": {
+      "number": 8,
+      "question_type": "multiple-choice",
+      "target_value": "A",
+      "accepted_answers": ["A"],
+      "evidence_turn_id": "T03",
+      "verbatim_quote": "a safety supervisor checked electrical isolation, protective equipment and the condition of any replacement part",
+      "principle_ids": ["LS-AUTH-001"],
+      "explanation_vi": "T03 liệt kê trực tiếp trách nhiệm của safety supervisor."
+    },
+    "Q-LS-AUTH-002-009": {
+      "number": 9,
+      "question_type": "multiple-choice",
+      "target_value": "A",
+      "accepted_answers": ["A"],
+      "evidence_turn_id": "T06",
+      "verbatim_quote": "the project had no comparison group. We cannot therefore claim that the workshop changed attitudes more effectively than an ordinary information campaign. Third, the follow-up period lasted only one month.",
+      "principle_ids": ["LS-AUTH-001"],
+      "explanation_vi": "T06 nêu hai giới hạn làm kết quả chưa thể được xem là ước lượng khoa học."
+    },
+    "Q-LS-AUTH-002-010": {
+      "number": 10,
+      "question_type": "multiple-choice",
+      "target_value": "B",
+      "accepted_answers": ["B"],
+      "evidence_turn_id": "T07",
+      "verbatim_quote": "They wanted to add a second campus so that the project would include participants with different timetables and facilities. They also proposed a six-month follow-up",
+      "principle_ids": ["LS-AUTH-001"],
+      "explanation_vi": "T07 đưa ra đúng hai khuyến nghị này cho pilot thứ hai."
+    }
+  },
+  "answer_reference_label_vi": "Đáp án tham khảo tự biên soạn",
+  "disclosure_vi": "Không có audio nên answer key này chỉ xác minh quan hệ giữa câu hỏi và transcript, không xác minh năng lực nghe thực tế."
+}

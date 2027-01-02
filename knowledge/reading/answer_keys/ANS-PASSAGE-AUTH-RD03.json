@@ -1,0 +1,232 @@
+{
+  "question_set_id": "QSET-AUTH-RD03",
+  "passage_id": "PASSAGE-AUTH-RD03",
+  "verification_status": "tutor_authored_reference",
+  "answer_reference_label_vi": "Đáp án tham khảo tự biên soạn",
+  "official_answer_authority": false,
+  "band_conversion_authorized": false,
+  "answer_audit": {
+    "checked_against_passage": true,
+    "outside_knowledge_required": false,
+    "word_limit_checked": true,
+    "distractors_present": true
+  },
+  "answers": {
+    "Q-AUTH-RD03-001": {
+      "number": 1,
+      "question_type": "multiple-choice",
+      "target_value": "B",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "A",
+      "verbatim_quote": "When a region relies on a narrow genetic base, a disease or a shift in temperature can affect a large area at the same time.",
+      "explanation_vi": "Đoạn A nêu rủi ro khi một vùng phụ thuộc vào nền di truyền hẹp. Một bệnh hoặc thay đổi nhiệt độ có thể ảnh hưởng diện rộng.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ]
+    },
+    "Q-AUTH-RD03-002": {
+      "number": 2,
+      "question_type": "multiple-choice",
+      "target_value": "A",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "A",
+      "verbatim_quote": "The frozen archive protects material that might otherwise disappear from fields, yet storage alone does not guarantee that a seed will remain useful.",
+      "explanation_vi": "Lưu trữ lạnh có ích nhưng riêng việc lưu trữ không bảo đảm hạt giống vẫn hữu ích về sau.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ]
+    },
+    "Q-AUTH-RD03-003": {
+      "number": 3,
+      "question_type": "multiple-choice",
+      "target_value": "A",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "B",
+      "verbatim_quote": "It can alter the genetic balance of a sample if only the most vigorous plants produce the next generation.",
+      "explanation_vi": "Nếu chỉ những cây khỏe nhất tạo thế hệ sau, cân bằng di truyền của mẫu có thể thay đổi.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ]
+    },
+    "Q-AUTH-RD03-004": {
+      "number": 4,
+      "question_type": "matching-sentence-endings",
+      "target_value": "B",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "C",
+      "verbatim_quote": "A bank that accepts only varieties already represented in international catalogues may appear efficient, but it can miss crops maintained by small farming communities.",
+      "explanation_vi": "Bộ sưu tập chỉ dựa trên catalog quốc tế có thể bỏ sót cây trồng do cộng đồng nhỏ duy trì.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ]
+    },
+    "Q-AUTH-RD03-005": {
+      "number": 5,
+      "question_type": "matching-sentence-endings",
+      "target_value": "C",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "C",
+      "verbatim_quote": "They note where it was grown, how farmers selected seed, which foods were prepared from it and whether the crop had a cultural role.",
+      "explanation_vi": "Việc ghi lại cách nông dân chọn hạt cung cấp thông tin về lịch sử văn hóa của mẫu.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ]
+    },
+    "Q-AUTH-RD03-006": {
+      "number": 6,
+      "question_type": "matching-sentence-endings",
+      "target_value": "A",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "They increased the chance that a researcher could identify the right material before requesting it.",
+      "explanation_vi": "Thiết kế lại catalog làm tăng khả năng nhà nghiên cứu tìm đúng vật liệu trước khi yêu cầu.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ]
+    },
+    "Q-AUTH-RD03-007": {
+      "number": 7,
+      "question_type": "matching-sentence-endings",
+      "target_value": "E",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "The team also created a quarantine room so that newly arrived samples could be checked for pests before entering the main collection.",
+      "explanation_vi": "Phòng cách ly được tạo để kiểm tra mẫu mới có sâu hại trước khi đưa vào bộ sưu tập chính.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ]
+    },
+    "Q-AUTH-RD03-008": {
+      "number": 8,
+      "question_type": "table-completion",
+      "target_value": "village",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "many records used inconsistent spellings for the same village",
+      "explanation_vi": "Từ cần điền là village, xuất hiện trực tiếp sau same.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ]
+    },
+    "Q-AUTH-RD03-009": {
+      "number": 9,
+      "question_type": "table-completion",
+      "target_value": "classification",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "did not distinguish between a farmer's name for a crop and its scientific classification",
+      "explanation_vi": "Cụm scientific classification được passage dùng nguyên dạng.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ]
+    },
+    "Q-AUTH-RD03-010": {
+      "number": 10,
+      "question_type": "table-completion",
+      "target_value": "pests",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "newly arrived samples could be checked for pests",
+      "explanation_vi": "Mẫu mới có thể mang sâu hại, được kiểm tra trong phòng cách ly.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ]
+    },
+    "Q-AUTH-RD03-011": {
+      "number": 11,
+      "question_type": "table-completion",
+      "target_value": "frequently",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "E",
+      "verbatim_quote": "samples with a short expected storage life were tested more frequently",
+      "explanation_vi": "Mẫu có thời gian lưu trữ dự kiến ngắn được kiểm tra thường xuyên hơn.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ]
+    },
+    "Q-AUTH-RD03-012": {
+      "number": 12,
+      "question_type": "table-completion",
+      "target_value": "91",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "E",
+      "verbatim_quote": "rose from 62 to 91 percent",
+      "explanation_vi": "Tỷ lệ kết quả viability cập nhật tăng lên 91 phần trăm.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ]
+    },
+    "Q-AUTH-RD03-013": {
+      "number": 13,
+      "question_type": "yes-no-not-given",
+      "target_value": "NO",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "G",
+      "verbatim_quote": "Its success is therefore measured through several forms of work: reliable storage, accurate records, germination evidence, responsible access and links with the communities",
+      "explanation_vi": "Tác giả nói thành công được đo bằng nhiều mặt, không chỉ bằng kích thước tủ đông.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ]
+    },
+    "Q-AUTH-RD03-014": {
+      "number": 14,
+      "question_type": "yes-no-not-given",
+      "target_value": "YES",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "E",
+      "verbatim_quote": "a catalogue can look complete while hiding uncertainty about the material itself",
+      "explanation_vi": "Tác giả khẳng định catalog có thể trông đầy đủ nhưng vẫn che giấu sự không chắc chắn về mẫu.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ]
+    },
+    "Q-AUTH-RD03-015": {
+      "number": 15,
+      "question_type": "yes-no-not-given",
+      "target_value": "NO",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "F",
+      "verbatim_quote": "Northvale did not claim that consultation eliminated disagreement.",
+      "explanation_vi": "Passage phủ nhận việc tham vấn xóa bỏ mọi bất đồng.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ]
+    },
+    "Q-AUTH-RD03-016": {
+      "number": 16,
+      "question_type": "yes-no-not-given",
+      "target_value": "NO",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "F",
+      "verbatim_quote": "The arrangement slowed some requests, but it also made the rules visible.",
+      "explanation_vi": "Tác giả mô tả một quy trình có review và quy tắc rõ ràng, nên không ủng hộ việc phát hành mọi mẫu mà không review.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ]
+    },
+    "Q-AUTH-RD03-017": {
+      "number": 17,
+      "question_type": "short-answer",
+      "target_value": "quarantine room",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "The team also created a quarantine room",
+      "explanation_vi": "Tên phòng xuất hiện trực tiếp trong passage và có hai từ.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ]
+    },
+    "Q-AUTH-RD03-018": {
+      "number": 18,
+      "question_type": "short-answer",
+      "target_value": "material",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "G",
+      "verbatim_quote": "A seed archive must keep material viable",
+      "explanation_vi": "Đáp án là material, phù hợp giới hạn ba từ.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ]
+    }
+  }
+}

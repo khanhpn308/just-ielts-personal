@@ -8,7 +8,7 @@
       "question_type": "true-false-not-given",
       "target_value": "FALSE",
       "evidence_paragraph": "A",
-      "verbatim_quote": "While this approach prevented minor street puddles during routine showers... intense cloudbursts frequently overwhelmed drainage pipes, causing sudden flash floods in densely built districts.",
+      "verbatim_quote": "While this approach prevented minor street puddles during routine showers, it severed the natural hydrological cycle. Soil beneath cities received minimal recharge, groundwater tables steadily declined, and intense cloudbursts frequently overwhelmed drainage pipes, causing sudden flash floods in densely built districts.",
       "principle_ids": [
         "RD-CORE-001",
         "RD-TFNG-001"
@@ -69,7 +69,7 @@
       "question_type": "matching-information",
       "target_value": "E",
       "evidence_paragraph": "E",
-      "verbatim_quote": "Porous concrete and gravel infiltration trenches gradually clog with fine dust, tyre particles, and leaf litter if street-sweeping schedules are neglected. Cities that budget solely for initial construction... observe infiltration rates falling by more than half within five years.",
+      "verbatim_quote": "Cities that budget solely for initial construction while underfunding routine vacuum cleaning often observe infiltration rates falling by more than half within five years.",
       "principle_ids": [
         "RD-MI-001",
         "RD-MI-003",

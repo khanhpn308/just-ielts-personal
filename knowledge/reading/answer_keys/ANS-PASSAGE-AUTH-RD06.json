@@ -1,0 +1,172 @@
+{
+  "question_set_id": "QSET-AUTH-RD06",
+  "passage_id": "PASSAGE-AUTH-RD06",
+  "verification_status": "tutor_authored_reference",
+  "answer_reference_label_vi": "Đáp án tham khảo tự biên soạn",
+  "official_answer_authority": false,
+  "band_conversion_authorized": false,
+  "answer_audit": {
+    "checked_against_passage": true,
+    "outside_knowledge_required": false,
+    "word_limits_checked": true,
+    "question_ids_complete": true
+  },
+  "answers": {
+    "Q-AUTH-RD06-001": {
+      "number": 1,
+      "question_type": "multiple-choice",
+      "target_value": "B",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "A",
+      "verbatim_quote": "It asked which design choices made a reasonable repair possible.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Review hỏi thiết kế nào cho phép sửa chữa hợp lý."
+    },
+    "Q-AUTH-RD06-002": {
+      "number": 2,
+      "question_type": "multiple-choice",
+      "target_value": "B",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "C",
+      "verbatim_quote": "The team recorded the time needed to reach the suspected fault, the number of parts removed and whether the device could be reassembled without damage.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Bàn thử ghi thời gian, số bộ phận và khả năng lắp lại."
+    },
+    "Q-AUTH-RD06-003": {
+      "number": 3,
+      "question_type": "multiple-choice",
+      "target_value": "B",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "The team added a second stage in which technicians completed a repair using the product’s service information.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Giai đoạn hai đưa vào các rào cản thực tế."
+    },
+    "Q-AUTH-RD06-004": {
+      "number": 4,
+      "question_type": "matching-sentence-endings",
+      "target_value": "A",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "B",
+      "verbatim_quote": "Standard screws can be removed with common tools",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Vít tiêu chuẩn dùng dụng cụ phổ biến."
+    },
+    "Q-AUTH-RD06-005": {
+      "number": 5,
+      "question_type": "matching-sentence-endings",
+      "target_value": "B",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "B",
+      "verbatim_quote": "a replacement module available only from the manufacturer",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Cổng mô-đun vẫn có thể cần linh kiện riêng."
+    },
+    "Q-AUTH-RD06-006": {
+      "number": 6,
+      "question_type": "matching-sentence-endings",
+      "target_value": "B",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "C",
+      "verbatim_quote": "One model opened quickly but required a replacement module available only from the manufacturer.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Mở nhanh không đảm bảo nguồn linh kiện."
+    },
+    "Q-AUTH-RD06-007": {
+      "number": 7,
+      "question_type": "matching-sentence-endings",
+      "target_value": "C",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "G",
+      "verbatim_quote": "A rating can reveal whether a device is accessible, whether parts are obtainable and whether instructions exist. It cannot predict the cost of every future repair",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Rating cần được đọc theo điều kiện đã thử."
+    },
+    "Q-AUTH-RD06-008": {
+      "number": 8,
+      "question_type": "yes-no-not-given",
+      "target_value": "NO",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "A",
+      "verbatim_quote": "The review did not assume that every device should be repaired.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Không phải thiết bị nào cũng nên sửa."
+    },
+    "Q-AUTH-RD06-009": {
+      "number": 9,
+      "question_type": "yes-no-not-given",
+      "target_value": "NO",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "G",
+      "verbatim_quote": "It cannot predict the cost of every future repair",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Score không dự đoán mọi chi phí tương lai."
+    },
+    "Q-AUTH-RD06-010": {
+      "number": 10,
+      "question_type": "yes-no-not-given",
+      "target_value": "YES",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "E",
+      "verbatim_quote": "Repair depended on information as well as tools.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Thông tin phần mềm là một phần của sửa chữa."
+    },
+    "Q-AUTH-RD06-011": {
+      "number": 11,
+      "question_type": "yes-no-not-given",
+      "target_value": "NOT GIVEN",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "A",
+      "verbatim_quote": null,
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Không có số liệu này trong bài."
+    },
+    "Q-AUTH-RD06-012": {
+      "number": 12,
+      "question_type": "short-answer",
+      "target_value": "test bench",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "C",
+      "verbatim_quote": "Norchester’s review team built a test bench for five categories of small equipment.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Tên bench gồm hai từ."
+    },
+    "Q-AUTH-RD06-013": {
+      "number": 13,
+      "question_type": "short-answer",
+      "target_value": "obtainable",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "G",
+      "verbatim_quote": "whether parts are obtainable",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Rating cho biết linh kiện có thể tìm được."
+    }
+  }
+}
