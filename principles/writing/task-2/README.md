@@ -1,2 +1,3 @@
-# Task 2 — route
-No atomic task-specific record here. Use NB26-WR-PROMPT-ANALYSIS-001 / NB26-WR-SELFSTUDY-001 as applicable via [index](../../../indexes/principles_index.json). Assess actual prompt, position, argument, support, cohesion; no memorized essay. Disclose coverage gaps.
+# Academic Task 2
+
+Identify every requirement of the prompt. Check the response for a consistent position, relevant support and logical development. Use the [Writing checklist](../../../knowledge/writing/rubrics/writing-band-checklists.md) for feedback.

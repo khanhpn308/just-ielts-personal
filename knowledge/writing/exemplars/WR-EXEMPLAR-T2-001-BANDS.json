@@ -1,0 +1,43 @@
+{
+  "exemplar_set_id": "WR-EXEMPLAR-T2-001-BANDS",
+  "skill": "writing",
+  "module": "academic",
+  "task_id": "WR-AUTH-T2-001",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "status": "practice_exemplar",
+  "official_result": false,
+  "band_samples": [
+    {
+      "band": 6,
+      "response": "Some people argue that governments should spend more money on vocational training than on university education. I partly agree because both forms of education are important for a modern economy. Vocational courses can prepare people for jobs such as nursing, construction and electrical work. These occupations are necessary and sometimes there are not enough trained workers. Practical training can also be suitable for students who prefer learning by doing. However, universities are still important. They provide advanced knowledge for professions such as medicine, engineering and teaching. Universities also help students develop research and critical thinking skills, which can be useful when industries change. If governments focus only on vocational education, there may be fewer people able to develop new ideas or manage complex public services. In my view, funding should be based on the needs of each country rather than on a simple preference for one type. Governments should support vocational colleges and also make university education accessible to capable students. They can cooperate with employers to design practical courses while maintaining strong academic institutions. In this way, education can meet immediate employment needs without reducing long-term innovation.  This balance also matters for social mobility because learners need more than one route into skilled employment. Colleges can offer flexible evening courses and universities can recognise relevant workplace experience. Public information should explain the entry requirements and likely outcomes of each route. Employers should contribute to curriculum design, but they should not control education so narrowly that students lose the ability to adapt. A coordinated policy would make vocational education more respected while preserving academic choice for students whose ambitions require it.",
+      "annotation": {
+        "task_response": "Clear partial position with relevant ideas, though development is uneven.",
+        "coherence_cohesion": "Logical four-paragraph structure with some mechanical links.",
+        "lexical_resource": "Adequate education and employment vocabulary.",
+        "grammar": "Mix of structures with some limited flexibility."
+      }
+    },
+    {
+      "band": 7,
+      "response": "It is often argued that public funding should prioritise vocational training over university education. I agree that practical programmes deserve greater support in many countries, but I do not believe they should replace universities. Vocational education can respond directly to labour shortages. A well-designed programme in areas such as healthcare support, renewable energy or construction allows learners to acquire job-specific skills in a relatively short period. It can also offer a more appropriate route for students whose strengths are practical rather than academic. Nevertheless, universities perform functions that vocational colleges cannot easily provide. They train doctors, researchers and many teachers, while also producing the research on which new technologies and public policies depend. A country that neglects this sector may solve an immediate skills shortage but weaken its capacity for innovation. The most effective policy is therefore differentiated funding. Governments should identify sectors with urgent shortages and finance high-quality apprenticeships, while continuing to support universities that provide essential professional and research training. Access should be widened in both systems through grants and flexible entry routes. This approach recognises the economic value of practical skills without creating a false choice between employment preparation and advanced knowledge.  In addition, cooperation between colleges and employers can keep practical courses current without allowing short-term business demands to determine the entire curriculum. Universities can provide foundation programmes that help students progress into advanced study, while vocational institutions can offer recognised qualifications for adults changing careers. Clear information about costs, employment outcomes and progression routes would allow learners to choose appropriately. Public investment should therefore expand opportunity across both systems and measure success by access, quality and long-term contribution.",
+      "annotation": {
+        "task_response": "Addresses both sides and maintains a clear, developed position.",
+        "coherence_cohesion": "Effective progression and paragraph focus.",
+        "lexical_resource": "Good range with precise collocations.",
+        "grammar": "Frequent complex structures with strong control."
+      }
+    },
+    {
+      "band": 8,
+      "response": "The view that public money should favour vocational training over university education reflects a legitimate concern about employability, but it presents a false opposition. Both sectors create public value, and the appropriate balance depends on a country's economic structure and social priorities. Expanded vocational provision can be especially valuable where employers face shortages in skilled technical occupations. Apprenticeships combine classroom instruction with supervised practice, enabling graduates to enter the labour market with relevant competence rather than merely theoretical knowledge. They may also widen participation for learners who would not thrive in an academic setting. Universities, however, generate benefits that are less immediate but equally consequential. They prepare professionals for fields requiring extensive theoretical training and conduct research that underpins medical advances, engineering solutions and public administration. Reducing their resources could therefore undermine the very productivity that vocational investment is intended to support. A coherent funding model should finance both routes while making investment responsive to evidence. Short-term skills gaps can be addressed through employer-linked colleges, whereas universities should receive stable support for high-cost professional courses and research. Funding formulas should also include scholarships and retraining opportunities so that learners can move between routes. Such a model would meet current labour needs without sacrificing the knowledge base required for future development.  This balance should also be evaluated through outcomes rather than enrolment numbers alone. A vocational programme is valuable when its graduates find sustainable work, progress in their careers and can retrain as technology changes. A university is valuable when its teaching and research improve professional practice and public life. Transparent evidence can guide future funding without reducing education to a narrow economic calculation. The central principle should be a flexible system in which learners can move between practical and academic routes throughout their working lives.",
+      "annotation": {
+        "task_response": "Fully addresses the issue with a nuanced, consistent position and developed support.",
+        "coherence_cohesion": "Cohesive progression with skilful paragraphing.",
+        "lexical_resource": "Flexible, precise and appropriately formal.",
+        "grammar": "Wide range of accurate and natural structures."
+      }
+    }
+  ],
+  "response_type": "full_practice_script"
+}

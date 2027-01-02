@@ -1,0 +1,172 @@
+{
+  "question_set_id": "QSET-AUTH-RD04",
+  "passage_id": "PASSAGE-AUTH-RD04",
+  "verification_status": "tutor_authored_reference",
+  "answer_reference_label_vi": "Đáp án tham khảo tự biên soạn",
+  "official_answer_authority": false,
+  "band_conversion_authorized": false,
+  "answer_audit": {
+    "checked_against_passage": true,
+    "outside_knowledge_required": false,
+    "word_limits_checked": true,
+    "question_ids_complete": true
+  },
+  "answers": {
+    "Q-AUTH-RD04-001": {
+      "number": 1,
+      "question_type": "multiple-choice",
+      "target_value": "A",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "A",
+      "verbatim_quote": "The figure is easy to communicate, but it says little about how many trees will still be healthy a decade later.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Số cây trồng dễ báo cáo nhưng không đo được sức khỏe dài hạn."
+    },
+    "Q-AUTH-RD04-002": {
+      "number": 2,
+      "question_type": "multiple-choice",
+      "target_value": "A",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "B",
+      "verbatim_quote": "heavy vehicles and repeated resurfacing can press the spaces between soil particles together",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Nén đất làm rễ thiếu không khí."
+    },
+    "Q-AUTH-RD04-003": {
+      "number": 3,
+      "question_type": "multiple-choice",
+      "target_value": "B",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "C",
+      "verbatim_quote": "The revised plan grouped streets by heat exposure, soil depth and access to maintenance water.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Kế hoạch mới nhóm phố theo điều kiện địa phương."
+    },
+    "Q-AUTH-RD04-004": {
+      "number": 4,
+      "question_type": "true-false-not-given",
+      "target_value": "TRUE",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "A tree could be alive but losing leaves early",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Cây có thể sống nhưng rụng lá sớm."
+    },
+    "Q-AUTH-RD04-005": {
+      "number": 5,
+      "question_type": "true-false-not-given",
+      "target_value": "FALSE",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "A small pilot used sensors in selected beds, while most sites continued to rely on scheduled inspections.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Cảm biến chỉ dùng ở một số bồn; đa số vẫn kiểm tra định kỳ."
+    },
+    "Q-AUTH-RD04-006": {
+      "number": 6,
+      "question_type": "true-false-not-given",
+      "target_value": "FALSE",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "E",
+      "verbatim_quote": "streets with active neighbourhood groups generated more reports than streets where residents had less time to participate",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Các khu phố không gửi số báo cáo như nhau."
+    },
+    "Q-AUTH-RD04-007": {
+      "number": 7,
+      "question_type": "true-false-not-given",
+      "target_value": "TRUE",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "F",
+      "verbatim_quote": "Eastmere tested small groups before expanding a planting design.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đoạn F xác nhận thử nhóm nhỏ trước khi mở rộng."
+    },
+    "Q-AUTH-RD04-008": {
+      "number": 8,
+      "question_type": "true-false-not-given",
+      "target_value": "NOT GIVEN",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "G",
+      "verbatim_quote": null,
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Bài đọc không nêu chi phí cụ thể."
+    },
+    "Q-AUTH-RD04-009": {
+      "number": 9,
+      "question_type": "summary-completion",
+      "target_value": "planted",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "A",
+      "verbatim_quote": "the number of saplings planted",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đáp án xuất hiện nguyên văn trong bài."
+    },
+    "Q-AUTH-RD04-010": {
+      "number": 10,
+      "question_type": "summary-completion",
+      "target_value": "soil",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "B",
+      "verbatim_quote": "compacted soil",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đáp án xuất hiện nguyên văn trong bài."
+    },
+    "Q-AUTH-RD04-011": {
+      "number": 11,
+      "question_type": "summary-completion",
+      "target_value": "conditions",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "C",
+      "verbatim_quote": "grouped streets by heat exposure, soil depth and access to maintenance water",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đáp án xuất hiện nguyên văn trong bài."
+    },
+    "Q-AUTH-RD04-012": {
+      "number": 12,
+      "question_type": "summary-completion",
+      "target_value": "growth",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "new shoot growth",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đáp án xuất hiện nguyên văn trong bài."
+    },
+    "Q-AUTH-RD04-013": {
+      "number": 13,
+      "question_type": "summary-completion",
+      "target_value": "inspections",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "E",
+      "verbatim_quote": "The city therefore added routine inspections in areas that produced few public reports.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đáp án xuất hiện nguyên văn trong bài."
+    }
+  }
+}

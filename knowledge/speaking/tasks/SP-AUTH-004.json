@@ -1,0 +1,49 @@
+{
+  "speaking_set_id": "SP-AUTH-004",
+  "skill": "speaking",
+  "module": "academic",
+  "title": "Speaking Practice Set 4 — Environmental Choices",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+  "part_1": {
+    "topic": "Nature and Everyday Choices",
+    "questions": [
+      "Do you spend much time outdoors?",
+      "What small action do you take to protect the environment?",
+      "Are people in your area concerned about pollution?",
+      "Did you learn about nature at school?"
+    ]
+  },
+  "part_2": {
+    "cue_card_title": "Describe an environmental decision made by a group of people you know.",
+    "prompts": [
+      "what the decision was",
+      "who made it",
+      "why it was made",
+      "and explain what effect it had"
+    ],
+    "prep_minutes": 1,
+    "speaking_minutes": 2
+  },
+  "part_3": {
+    "topic": "Environmental Policy and Personal Responsibility",
+    "questions": [
+      "Why is it difficult to change people's environmental habits?",
+      "Should governments use financial penalties to reduce pollution?",
+      "How can businesses contribute to environmental protection without shifting all costs to consumers?",
+      "Do individual actions matter when environmental problems are global?"
+    ]
+  },
+  "feedback_boundaries": "A numeric estimate requires complete audio for Parts 1–3 and criterion evidence across the full performance.",
+  "target_vocabulary_topics": [
+    "environment_and_climate",
+    "government_and_politics"
+  ],
+  "tts_training": {
+    "asset_role": "training_only",
+    "pronunciation_scoring_allowed": false,
+    "status": "available",
+    "asset_path": "knowledge/speaking/audio_training/SP-AUTH-004.mp3"
+  }
+}

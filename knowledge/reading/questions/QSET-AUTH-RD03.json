@@ -1,0 +1,217 @@
+{
+  "question_set_id": "QSET-AUTH-RD03",
+  "passage_id": "PASSAGE-AUTH-RD03",
+  "skill": "reading",
+  "track": "academic",
+  "title": "The Living Archive of Seeds — Practice Questions",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "authorship_note": "Original practice questions following IELTS Academic Reading task conventions. This is not an official IELTS test.",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading",
+  "hidden_key": true,
+  "recommended_minutes": 20,
+  "question_range": "1-18",
+  "groups": [
+    {
+      "group_id": "QG-AUTH-RD03-G01",
+      "question_type": "multiple-choice",
+      "instructions": "Questions 1–3: Choose the correct letter, A, B, C or D.",
+      "questions": [
+        {
+          "question_id": "Q-AUTH-RD03-001",
+          "number": 1,
+          "prompt": "What is the main reason given for preserving crop diversity?",
+          "options": [
+            "A. To make every crop produce the same yield",
+            "B. To reduce the risk that one problem will affect a large area",
+            "C. To replace local farming communities with research stations",
+            "D. To increase the number of agricultural catalogues"
+          ]
+        },
+        {
+          "question_id": "Q-AUTH-RD03-002",
+          "number": 2,
+          "prompt": "What does the writer imply about storing seeds at low temperatures?",
+          "options": [
+            "A. It is useful but cannot by itself ensure future usefulness",
+            "B. It is less reliable than storing seeds in open fields",
+            "C. It removes the need to monitor seed moisture",
+            "D. It works only for wild plants"
+          ]
+        },
+        {
+          "question_id": "Q-AUTH-RD03-003",
+          "number": 3,
+          "prompt": "Why can regeneration change the genetic balance of a sample?",
+          "options": [
+            "A. Some plants may be more likely than others to produce the next generation",
+            "B. Seeds are always mixed with samples from other regions",
+            "C. Curators deliberately select the oldest seeds",
+            "D. Germination tests take place at different temperatures"
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "QG-AUTH-RD03-G02",
+      "question_type": "matching-sentence-endings",
+      "instructions": "Questions 4–7: Complete each sentence with the correct ending, A–F, below. Each ending may be used once only.",
+      "questions": [
+        {
+          "question_id": "Q-AUTH-RD03-004",
+          "number": 4,
+          "prompt": "A collection based only on international catalogues may"
+        },
+        {
+          "question_id": "Q-AUTH-RD03-005",
+          "number": 5,
+          "prompt": "Recording how farmers selected seed can"
+        },
+        {
+          "question_id": "Q-AUTH-RD03-006",
+          "number": 6,
+          "prompt": "The Northvale catalogue redesign was intended to"
+        },
+        {
+          "question_id": "Q-AUTH-RD03-007",
+          "number": 7,
+          "prompt": "The quarantine room was created so that"
+        }
+      ],
+      "endings": [
+        {
+          "id": "A",
+          "text": "make the archive's records easier to use."
+        },
+        {
+          "id": "B",
+          "text": "exclude crops maintained by small communities."
+        },
+        {
+          "id": "C",
+          "text": "provide evidence about the cultural history of a sample."
+        },
+        {
+          "id": "D",
+          "text": "prevent every possible pest from entering a region."
+        },
+        {
+          "id": "E",
+          "text": "new samples could be inspected before storage."
+        },
+        {
+          "id": "F",
+          "text": "researchers could avoid testing any stored material."
+        }
+      ]
+    },
+    {
+      "group_id": "QG-AUTH-RD03-G03",
+      "question_type": "table-completion",
+      "instructions": "Questions 8–12: Complete the table below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
+      "table": {
+        "title": "Northvale Seed Archive",
+        "rows": [
+          [
+            "Archive detail",
+            "Information from the passage"
+          ],
+          [
+            "Records used different spellings for the same",
+            "8. ______"
+          ],
+          [
+            "Records did not separate local names from scientific",
+            "9. ______"
+          ],
+          [
+            "New samples were checked for",
+            "10. ______"
+          ],
+          [
+            "Short-lived samples were tested more",
+            "11. ______"
+          ],
+          [
+            "Up-to-date viability results rose to",
+            "12. ______ percent"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "question_id": "Q-AUTH-RD03-008",
+          "number": 8,
+          "prompt": "one ______"
+        },
+        {
+          "question_id": "Q-AUTH-RD03-009",
+          "number": 9,
+          "prompt": "scientific ______"
+        },
+        {
+          "question_id": "Q-AUTH-RD03-010",
+          "number": 10,
+          "prompt": "checked for ______"
+        },
+        {
+          "question_id": "Q-AUTH-RD03-011",
+          "number": 11,
+          "prompt": "tested more ______"
+        },
+        {
+          "question_id": "Q-AUTH-RD03-012",
+          "number": 12,
+          "prompt": "increased to ______ percent"
+        }
+      ],
+      "word_limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER"
+    },
+    {
+      "group_id": "QG-AUTH-RD03-G04",
+      "question_type": "yes-no-not-given",
+      "instructions": "Questions 13–16: Do the following statements agree with the views of the writer in this reading passage? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "questions": [
+        {
+          "question_id": "Q-AUTH-RD03-013",
+          "number": 13,
+          "prompt": "The best measure of a seed archive is the size of its freezer collection."
+        },
+        {
+          "question_id": "Q-AUTH-RD03-014",
+          "number": 14,
+          "prompt": "A catalogue can appear complete even when information about seed condition is missing."
+        },
+        {
+          "question_id": "Q-AUTH-RD03-015",
+          "number": 15,
+          "prompt": "Northvale's consultation system removed all disagreements about access to samples."
+        },
+        {
+          "question_id": "Q-AUTH-RD03-016",
+          "number": 16,
+          "prompt": "The writer suggests that scientific usefulness requires every sample to be released without an access review."
+        }
+      ]
+    },
+    {
+      "group_id": "QG-AUTH-RD03-G05",
+      "question_type": "short-answer",
+      "instructions": "Questions 17–18: Answer the questions below. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
+      "questions": [
+        {
+          "question_id": "Q-AUTH-RD03-017",
+          "number": 17,
+          "prompt": "What kind of room did Northvale create for checking new samples?"
+        },
+        {
+          "question_id": "Q-AUTH-RD03-018",
+          "number": 18,
+          "prompt": "What must a seed archive keep viable?"
+        }
+      ],
+      "word_limit": "NO MORE THAN THREE WORDS"
+    }
+  ],
+  "module": "academic"
+}

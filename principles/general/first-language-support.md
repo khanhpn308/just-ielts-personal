@@ -17,4 +17,4 @@ source_refs: ["SRC-LEARN-20261125-01 08:52–11:41"]
 - AVOID: banning translation; stopping at word–translation pairs.
 - LIMIT: images are not universally superior; source describes mixed evidence.
 - TRANSFER: explain a learned word in English context; use in a new sentence.
-- SOURCE: [SRC-LEARN-20261125-01](../../sources/SRC-LEARN-20261125-01.md), 08:52–11:41. User transcript; procedure/transfer are tutor-derived. Original research unverified.
+- SOURCE: `SRC-LEARN-20261125-01` (private transcript, unavailable in this edition), 08:52–11:41. User transcript; procedure/transfer are tutor-derived. Original research unverified.

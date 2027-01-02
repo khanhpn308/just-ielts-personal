@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="550" viewBox="0 0 900 550">
+<title>Household waste recycled</title>
+<desc>Percentage of household waste, 2000–2020</desc>
+<rect width="900" height="550" fill="#FFFFFF"/>
+<g font-family="Arial, sans-serif" fill="#152638">
+<text x="44" y="49" font-size="29" font-weight="bold" text-anchor="start">Household waste recycled</text>
+<text x="44" y="79" font-size="18" font-weight="normal" text-anchor="start">Percentage of household waste, 2000–2020</text>
+<line x1="86" y1="465" x2="846" y2="465" stroke="#476379"/>
+<text x="70" y="471" font-size="16" font-weight="normal" text-anchor="end">0%</text>
+<line x1="86" y1="405" x2="846" y2="405" stroke="#D6DFE5"/>
+<text x="70" y="411" font-size="16" font-weight="normal" text-anchor="end">10%</text>
+<line x1="86" y1="345" x2="846" y2="345" stroke="#D6DFE5"/>
+<text x="70" y="351" font-size="16" font-weight="normal" text-anchor="end">20%</text>
+<line x1="86" y1="285" x2="846" y2="285" stroke="#D6DFE5"/>
+<text x="70" y="291" font-size="16" font-weight="normal" text-anchor="end">30%</text>
+<line x1="86" y1="225" x2="846" y2="225" stroke="#D6DFE5"/>
+<text x="70" y="231" font-size="16" font-weight="normal" text-anchor="end">40%</text>
+<line x1="86" y1="165" x2="846" y2="165" stroke="#D6DFE5"/>
+<text x="70" y="171" font-size="16" font-weight="normal" text-anchor="end">50%</text>
+<text x="162" y="500" font-size="16" font-weight="normal" text-anchor="middle">2000</text>
+<text x="314" y="500" font-size="16" font-weight="normal" text-anchor="middle">2005</text>
+<text x="466" y="500" font-size="16" font-weight="normal" text-anchor="middle">2010</text>
+<text x="618" y="500" font-size="16" font-weight="normal" text-anchor="middle">2015</text>
+<text x="770" y="500" font-size="16" font-weight="normal" text-anchor="middle">2020</text>
+<rect x="90" y="109" width="25" height="15" fill="#17579C"/>
+<text x="125" y="123" font-size="17" font-weight="normal" text-anchor="start">Canada</text>
+<polyline points="162,333 314,297 466,255 618,213 770,177" fill="none" stroke="#17579C" stroke-width="3"/>
+<circle cx="162" cy="333" r="5" fill="#17579C"/>
+<text x="162" y="321" font-size="15" font-weight="normal" text-anchor="middle">22</text>
+<circle cx="314" cy="297" r="5" fill="#17579C"/>
+<text x="314" y="285" font-size="15" font-weight="normal" text-anchor="middle">28</text>
+<circle cx="466" cy="255" r="5" fill="#17579C"/>
+<text x="466" y="243" font-size="15" font-weight="normal" text-anchor="middle">35</text>
+<circle cx="618" cy="213" r="5" fill="#17579C"/>
+<text x="618" y="201" font-size="15" font-weight="normal" text-anchor="middle">42</text>
+<circle cx="770" cy="177" r="5" fill="#17579C"/>
+<text x="770" y="165" font-size="15" font-weight="normal" text-anchor="middle">48</text>
+<rect x="282" y="109" width="25" height="15" fill="#B64316"/>
+<text x="317" y="123" font-size="17" font-weight="normal" text-anchor="start">Spain</text>
+<polyline points="162,357 314,321 466,279 618,231 770,189" fill="none" stroke="#B64316" stroke-width="3"/>
+<circle cx="162" cy="357" r="5" fill="#B64316"/>
+<text x="162" y="378" font-size="15" font-weight="normal" text-anchor="middle">18</text>
+<circle cx="314" cy="321" r="5" fill="#B64316"/>
+<text x="314" y="342" font-size="15" font-weight="normal" text-anchor="middle">24</text>
+<circle cx="466" cy="279" r="5" fill="#B64316"/>
+<text x="466" y="300" font-size="15" font-weight="normal" text-anchor="middle">31</text>
+<circle cx="618" cy="231" r="5" fill="#B64316"/>
+<text x="618" y="252" font-size="15" font-weight="normal" text-anchor="middle">39</text>
+<circle cx="770" cy="189" r="5" fill="#B64316"/>
+<text x="770" y="210" font-size="15" font-weight="normal" text-anchor="middle">46</text>
+<rect x="474" y="109" width="25" height="15" fill="#107768"/>
+<text x="509" y="123" font-size="17" font-weight="normal" text-anchor="start">Japan</text>
+<polyline points="162,393 314,363 466,327 618,291 770,261" fill="none" stroke="#107768" stroke-width="3"/>
+<circle cx="162" cy="393" r="5" fill="#107768"/>
+<text x="162" y="414" font-size="15" font-weight="normal" text-anchor="middle">12</text>
+<circle cx="314" cy="363" r="5" fill="#107768"/>
+<text x="314" y="384" font-size="15" font-weight="normal" text-anchor="middle">17</text>
+<circle cx="466" cy="327" r="5" fill="#107768"/>
+<text x="466" y="348" font-size="15" font-weight="normal" text-anchor="middle">23</text>
+<circle cx="618" cy="291" r="5" fill="#107768"/>
+<text x="618" y="312" font-size="15" font-weight="normal" text-anchor="middle">29</text>
+<circle cx="770" cy="261" r="5" fill="#107768"/>
+<text x="770" y="282" font-size="15" font-weight="normal" text-anchor="middle">34</text>
+</g>
+</svg>

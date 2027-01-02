@@ -1,0 +1,43 @@
+{
+  "exemplar_set_id": "WR-EXEMPLAR-T1-001-BANDS",
+  "skill": "writing",
+  "module": "academic",
+  "task_id": "WR-AUTH-T1-001",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "status": "practice_exemplar",
+  "official_result": false,
+  "band_samples": [
+    {
+      "band": 6,
+      "response": "The table compares the percentage of electricity produced by five sources in Portview and Bayside in 2010 and 2025. Overall, coal was the largest source in both cities at the beginning, while solar and offshore wind became much more important by 2025. In Portview, coal fell from 54% to 18%, whereas natural gas changed only slightly from 28% to 30%. Solar increased from 4% to 24% and wind rose from 6% to 22%. Hydropower was the smallest change, decreasing from 8% to 6%. Bayside followed a similar pattern. Coal declined from 42% to 12% and solar grew from 6% to 34%, the highest renewable figure in the table. Wind also rose from 9% to 25%. Natural gas decreased from 35% to 24%, while hydropower fell from 8% to 5%. Thus, both cities moved away from coal and towards renewable sources, although the changes were larger in Bayside for solar. The figures therefore show a clear change in the balance between traditional fuels and renewable energy in both locations.",
+      "annotation": {
+        "task_achievement": "Covers the main trends and comparisons but some grouping is repetitive.",
+        "coherence_cohesion": "Clear progression with basic linking.",
+        "lexical_resource": "Adequate trend and comparison vocabulary.",
+        "grammar": "Generally clear with a mix of simple and complex sentences."
+      }
+    },
+    {
+      "band": 7,
+      "response": "The table presents the proportions of electricity generated from five sources in Portview and Bayside in 2010 and 2025. Overall, both cities substantially reduced their reliance on coal and increased the contribution of solar power and offshore wind. Portview recorded a sharp fall in coal generation, from 54% in 2010 to 18% in 2025, while natural gas remained broadly stable at around 30%. Over the same period, solar rose sixfold from 4% to 24%, and offshore wind increased from 6% to 22%. Hydropower was the only other source to decline, although its share changed by just two percentage points. Bayside showed the same overall shift but reached a higher solar share. Coal fell from 42% to 12%, while solar climbed from 6% to 34%. Offshore wind also grew considerably, from 9% to 25%. In contrast, natural gas decreased from 35% to 24%, and hydropower slipped from 8% to 5%. The most notable difference between the cities in 2025 was Bayside's greater use of solar, whereas Portview retained a slightly larger share of gas.",
+      "annotation": {
+        "task_achievement": "Clear overview, accurate key figures and relevant comparisons.",
+        "coherence_cohesion": "Effective grouping by city and source.",
+        "lexical_resource": "Flexible trend, proportion and comparison language.",
+        "grammar": "Good range with occasional non-disruptive limitations."
+      }
+    },
+    {
+      "band": 8,
+      "response": "The table compares the percentage contributions of five energy sources to electricity generation in Portview and Bayside in 2010 and 2025. The dominant feature is a common transition away from coal towards solar and offshore wind, although the scale and balance of this transition differed between the cities. In Portview, coal's share plunged from 54% to 18%, a fall of 36 percentage points, while natural gas remained almost unchanged at 28% and 30%. Renewable generation expanded markedly: solar increased from 4% to 24% and offshore wind from 6% to 22%. Hydropower made a minor contribution in both years and fell slightly. Bayside followed the same broad pattern, with coal dropping from 42% to 12% and solar rising from 6% to 34%. Its wind share almost tripled, reaching 25% in 2025. Unlike Portview, Bayside also reduced gas generation substantially, from 35% to 24%. Consequently, Bayside finished with the larger combined solar and wind share, at 59% compared with Portview's 46%, while Portview retained the higher proportion of gas. These figures indicate a substantial but not identical restructuring of the two cities' energy mixes.",
+      "annotation": {
+        "task_achievement": "Fully selects, compares and calculates key changes without adding causes.",
+        "coherence_cohesion": "Skilful grouping and progression.",
+        "lexical_resource": "Precise and flexible language.",
+        "grammar": "Wide controlled range with natural complex clauses."
+      }
+    }
+  ],
+  "response_type": "full_practice_script"
+}

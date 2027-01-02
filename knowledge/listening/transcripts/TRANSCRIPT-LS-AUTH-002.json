@@ -1,0 +1,58 @@
+{
+  "transcript_id": "TRANSCRIPT-LS-AUTH-002",
+  "unit_id": "LS-AUTH-002",
+  "skill": "listening",
+  "track": "academic",
+  "part": 4,
+  "title": "The Campus Repair Lab",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "audio_status": "not_available",
+  "speaker_profile": {
+    "speaker_id": "LECTURER",
+    "role": "university lecturer",
+    "accent": "not_applicable_without_audio"
+  },
+  "turns": [
+    {
+      "turn_id": "T01",
+      "speaker": "LECTURER",
+      "text": "Today we will examine the campus repair lab, a hypothetical case study used to explore circular-economy education. A repair lab is different from a recycling centre. Its first aim is to keep an object in use by diagnosing a fault and repairing it, rather than immediately processing the object as waste. Its second aim is educational: participants learn how products are assembled, why they fail, and how design choices affect the length of a product's life. The case study is fictional, but its stages mirror the way a small community project could be evaluated."
+    },
+    {
+      "turn_id": "T02",
+      "speaker": "LECTURER",
+      "text": "The pilot was organised over six Saturdays in an old engineering studio. The room was chosen because its benches already had good lighting and isolated electrical sockets. Eighteen volunteers took part, although only twelve attended every week. During the pilot, participants examined seventy-two objects. Most were small appliances, such as lamps, kettles and desk fans, rather than large domestic machines. At the entrance, each visitor completed a sign-in card. The card recorded the object's category, the approximate time spent on it and whether the repair was completed. It did not record brand names, because the project was studying repair patterns rather than comparing manufacturers."
+    },
+    {
+      "turn_id": "T03",
+      "speaker": "LECTURER",
+      "text": "The organisers divided the volunteer work into three roles. A greeter explained the process and checked that visitors had described the problem clearly. A diagnostician inspected the object and proposed a sequence of tests. Finally, a safety supervisor checked electrical isolation, protective equipment and the condition of any replacement part before the object was switched on. These roles were deliberately rotated. Rotation prevented the project from creating a small group of permanent experts, and it gave new volunteers a chance to practise both communication and technical reasoning. A short checklist was used, but the checklist did not replace conversation with the visitor."
+    },
+    {
+      "turn_id": "T04",
+      "speaker": "LECTURER",
+      "text": "The teaching model was based on explanation rather than demonstration alone. After a repair, the volunteer had to describe the fault map: the suspected cause, the test that confirmed or rejected it, and the action that restored the object. This explanation was first given to the visitor and then recorded in a learning notebook. The notebook used plain language instead of specialist abbreviations. For example, a volunteer could write that a switch was not completing the circuit before introducing the technical term for the same fault. In this way, the lab connected practical work with academic vocabulary and clear public communication."
+    },
+    {
+      "turn_id": "T05",
+      "speaker": "LECTURER",
+      "text": "The pilot's simple results were encouraging, although they should not be treated as a scientific estimate. Of the seventy-two objects, forty-one were repaired during the session and eleven were repaired later after a replacement part arrived. The remaining twenty objects were judged unsafe, too damaged or impossible to repair with the available tools. The organisers therefore counted fifty-two successful repairs, but they also recorded why the other objects failed to reach that outcome. This second record was important. A project that reports only successful repairs may appear efficient while hiding the limits of its equipment and expertise."
+    },
+    {
+      "turn_id": "T06",
+      "speaker": "LECTURER",
+      "text": "There were three important limitations. First, visitors volunteered to attend, so the pilot could not show whether people who were less interested in repair would behave differently. Second, the project had no comparison group. We cannot therefore claim that the workshop changed attitudes more effectively than an ordinary information campaign. Third, the follow-up period lasted only one month. A repaired object may fail again after a longer period, and a participant may forget a technique that was not practised again. These limitations do not make the pilot useless. They simply define the claims that can responsibly be made from it."
+    },
+    {
+      "turn_id": "T07",
+      "speaker": "LECTURER",
+      "text": "The organisers recommended two changes for a second pilot. They wanted to add a second campus so that the project would include participants with different timetables and facilities. They also proposed a six-month follow-up, including a short survey and a second inspection of selected objects. The follow-up would not prove that every repair lasted, but it could reveal whether the first repair was still functioning and whether participants had used the reasoning process elsewhere. Notice that the recommendation is an expansion plus longer observation, rather than simply a larger collection of sign-in cards."
+    },
+    {
+      "turn_id": "T08",
+      "speaker": "LECTURER",
+      "text": "The case study has a wider lesson for circular-economy education. Keeping materials in use requires practical knowledge, but practical knowledge becomes more transferable when learners can explain it. The repair lab therefore operates at the intersection of engineering, communication and environmental studies. It does not claim that every product should be repaired. Some objects are unsafe, and some are designed so that repair is unreasonable. Its contribution is to help learners distinguish between those situations and to make that judgement with evidence rather than with enthusiasm alone."
+    }
+  ]
+}

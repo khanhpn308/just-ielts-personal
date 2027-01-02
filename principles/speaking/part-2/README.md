@@ -1,2 +1,3 @@
-# Part 2 — route
-No atomic Part 2 record here. Use [indexed SP core](../../../indexes/principles_index.json) + NB26-SP-PART2-MERGE-001 from supplementary sources. Planned: cue-card planning, story reuse, timing. No memorized script.
+# Speaking Part 2
+
+Use the exact cue card. Allow one minute of preparation and up to two minutes of speaking. Encourage flexible ideas and natural examples. Use the [Speaking checklist](../../../knowledge/speaking/rubrics/speaking-band-checklists.md) and preserve the limits of the submitted evidence.

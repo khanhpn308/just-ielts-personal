@@ -1,0 +1,49 @@
+{
+  "speaking_set_id": "SP-AUTH-009",
+  "skill": "speaking",
+  "module": "academic",
+  "title": "Speaking Practice Set 009 — Culture, Media and Community",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+  "part_1": {
+    "topic": "Culture, Media and Community",
+    "questions": [
+      "What kind of cultural event do you enjoy?",
+      "Do you often read or watch material about other cultures?",
+      "How important are local traditions in your area?",
+      "Would you like to learn a new creative skill?"
+    ]
+  },
+  "part_2": {
+    "cue_card_title": "Describe a cultural event that you would recommend to a visitor.",
+    "prompts": [
+      "what the event is",
+      "where and when it takes place",
+      "what people do there",
+      "and explain why a visitor might enjoy it"
+    ],
+    "prep_minutes": 1,
+    "speaking_minutes": 2
+  },
+  "part_3": {
+    "topic": "Culture, Media and Community and Social Change",
+    "questions": [
+      "How do cultural events benefit communities?",
+      "Should public money support traditional activities?",
+      "How has social media changed cultural participation?",
+      "What can schools do to help students understand different cultures?"
+    ]
+  },
+  "feedback_boundaries": "A full numeric band estimate requires human-recorded accessible audio from all three parts. TTS training audio is for shadowing and timing only. Text-only work receives qualitative evidence for organisation, vocabulary and grammar.",
+  "target_vocabulary_topics": [
+    "arts_and_culture",
+    "media_and_communication"
+  ],
+  "tts_training": {
+    "asset_role": "training_only",
+    "pronunciation_scoring_allowed": false,
+    "status": "available",
+    "asset_path": "knowledge/speaking/audio_training/SP-AUTH-009.mp3"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "task_id": "WR-AUTH-T1-005",
+  "skill": "writing",
+  "module": "academic",
+  "part": "task-1",
+  "title": "Academic Writing Task 1 — Public Library Visitors",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+  "recommended_minutes": 20,
+  "minimum_words": 150,
+  "prompt": "The table below shows the number of people, in thousands, who visited four public libraries in a city in 2015, 2020 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+  "target_vocabulary_topics": [
+    "education_and_learning",
+    "academic_language"
+  ],
+  "evaluation_criteria": [
+    "Task Achievement: Gives a clear overview of the highest and lowest figures and the main changes.",
+    "Coherence and Cohesion: Groups libraries logically and uses clear comparisons.",
+    "Lexical Resource: Uses accurate language for quantities and change.",
+    "Grammatical Range and Accuracy: Controls time references and comparison structures."
+  ],
+  "data_table": {
+    "columns": [
+      "Library",
+      "2015",
+      "2020",
+      "2025"
+    ],
+    "rows": [
+      [
+        "Central",
+        120,
+        98,
+        145
+      ],
+      [
+        "Riverside",
+        85,
+        76,
+        110
+      ],
+      [
+        "Northside",
+        64,
+        70,
+        82
+      ],
+      [
+        "Hillside",
+        42,
+        39,
+        55
+      ]
+    ]
+  }
+}

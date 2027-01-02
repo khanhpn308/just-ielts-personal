@@ -1,0 +1,142 @@
+{
+  "question_set_id": "QSET-AUTH-RD02",
+  "passage_id": "PASSAGE-AUTH-RD02",
+  "verification_status": "tutor_authored_reference",
+  "answer_reference_label_vi": "Đáp án tham khảo tự biên soạn",
+  "official_answer_authority": false,
+  "band_conversion_authorized": false,
+  "answer_audit": {
+    "checked_against_passage": true,
+    "outside_knowledge_required": false,
+    "word_limit_checked": true,
+    "heading_distractors_present": true
+  },
+  "answers": {
+    "Q-AUTH-RD02-001": {
+      "number": 1,
+      "question_type": "matching-headings",
+      "target_value": "i",
+      "evidence_paragraph": "A",
+      "verbatim_quote": "This approach was not irrational. Land near city centres was expensive, roads and buildings had to be protected, and a visible channel appeared to offer a simple line between a storm and a river.",
+      "principle_ids": ["RD-CORE-001", "RD-MI-001"],
+      "explanation_vi": "Đoạn A giải thích vì sao cách làm cũ từng được xem là hợp lý, dù sau đó bộc lộ giới hạn. Heading i bao quát toàn đoạn."
+    },
+    "Q-AUTH-RD02-002": {
+      "number": 2,
+      "question_type": "matching-headings",
+      "target_value": "ii",
+      "evidence_paragraph": "B",
+      "verbatim_quote": "A shallow depression can hold storm water temporarily, and stems and roots can reduce the speed of moving water.",
+      "principle_ids": ["RD-CORE-001", "RD-MI-002"],
+      "explanation_vi": "Đoạn B mô tả các chức năng tự nhiên được dùng như một phần của hạ tầng đô thị. Heading ii phù hợp hơn heading vi vì đoạn không hứa hẹn xóa mọi rủi ro lũ."
+    },
+    "Q-AUTH-RD02-003": {
+      "number": 3,
+      "question_type": "matching-headings",
+      "target_value": "iii",
+      "evidence_paragraph": "C",
+      "verbatim_quote": "For the second phase, the planning team connected two wet areas with a shallow channel and replaced part of the hard edge with planted steps.",
+      "principle_ids": ["RD-CORE-001", "RD-MI-003"],
+      "explanation_vi": "Đoạn C tập trung vào việc dự án Mereford phải điều chỉnh thiết kế sau giai đoạn đầu."
+    },
+    "Q-AUTH-RD02-004": {
+      "number": 4,
+      "question_type": "matching-headings",
+      "target_value": "iv",
+      "evidence_paragraph": "D",
+      "verbatim_quote": "Birds and insects appeared soon after water and vegetation returned, but the number of species did not rise evenly across the site.",
+      "principle_ids": ["RD-CORE-001", "RD-MI-004"],
+      "explanation_vi": "Đoạn D cảnh báo rằng dấu hiệu ban đầu tích cực không đủ để kết luận toàn bộ phục hồi đã thành công."
+    },
+    "Q-AUTH-RD02-005": {
+      "number": 5,
+      "question_type": "matching-headings",
+      "target_value": "v",
+      "evidence_paragraph": "E",
+      "verbatim_quote": "A path was routed around the most sensitive margin, signs explained seasonal restrictions and mowing was reduced in selected zones.",
+      "principle_ids": ["RD-CORE-001", "RD-MI-005"],
+      "explanation_vi": "Đoạn E nói về việc cân bằng quyền tiếp cận của cư dân với nhu cầu bảo vệ khu vực nhạy cảm."
+    },
+    "Q-AUTH-RD02-006": {
+      "number": 6,
+      "question_type": "true-false-not-given",
+      "target_value": "FALSE",
+      "evidence_paragraph": "A",
+      "verbatim_quote": "urban flood control was treated as a problem of speed",
+      "principle_ids": ["RD-CORE-001", "RD-TFNG-001"],
+      "explanation_vi": "Câu hỏi nói mục tiêu chính là tạo môi trường sống cho động vật, trong khi passage nói giá trị sinh thái thường bị loại khỏi phép tính. Đây là thông tin trái ngược."
+    },
+    "Q-AUTH-RD02-007": {
+      "number": 7,
+      "question_type": "true-false-not-given",
+      "target_value": "TRUE",
+      "evidence_paragraph": "B",
+      "verbatim_quote": "stems and roots can reduce the speed of moving water",
+      "principle_ids": ["RD-CORE-001", "RD-TFNG-001"],
+      "explanation_vi": "Plants trong câu hỏi tương ứng với stems and roots trong passage, còn reduce the speed được giữ nguyên nghĩa."
+    },
+    "Q-AUTH-RD02-008": {
+      "number": 8,
+      "question_type": "true-false-not-given",
+      "target_value": "FALSE",
+      "evidence_paragraph": "G",
+      "verbatim_quote": "A wetland cannot replace every pipe, reservoir or levee.",
+      "principle_ids": ["RD-CORE-001", "RD-TFNG-001"],
+      "explanation_vi": "Passage nói rõ wetland không thể thay thế mọi đường ống, hồ chứa hoặc đê. Vì vậy, nhận định rằng dự án làm mọi cấu trúc kiểm soát lũ khác trở nên không cần thiết là trái với passage."
+    },
+    "Q-AUTH-RD02-009": {
+      "number": 9,
+      "question_type": "true-false-not-given",
+      "target_value": "FALSE",
+      "evidence_paragraph": "E",
+      "verbatim_quote": "Residents often ask for a path close to the water, attractive views and unrestricted access for dogs.",
+      "principle_ids": ["RD-CORE-001", "RD-TFNG-001"],
+      "explanation_vi": "Passage mô tả xung đột giữa mong muốn tiếp cận của cư dân và nhu cầu hạn chế người ở khu làm tổ, sau đó đưa ra thỏa hiệp. Không có sự đồng thuận nhất trí về việc cấm tiếp cận."
+    },
+    "Q-AUTH-RD02-010": {
+      "number": 10,
+      "question_type": "summary-completion",
+      "target_value": "drainage",
+      "evidence_paragraph": "B",
+      "verbatim_quote": "within the wider drainage system",
+      "principle_ids": ["RD-CORE-001"],
+      "explanation_vi": "Từ cần điền xuất hiện trực tiếp trong cụm wider drainage system và đáp ứng giới hạn một từ."
+    },
+    "Q-AUTH-RD02-011": {
+      "number": 11,
+      "question_type": "summary-completion",
+      "target_value": "sediment",
+      "evidence_paragraph": "B",
+      "verbatim_quote": "some sediment settles rather than travelling directly into a downstream channel",
+      "principle_ids": ["RD-CORE-001"],
+      "explanation_vi": "Vegetation làm chậm dòng nước để sediment lắng xuống."
+    },
+    "Q-AUTH-RD02-012": {
+      "number": 12,
+      "question_type": "summary-completion",
+      "target_value": "shallow channel",
+      "evidence_paragraph": "C",
+      "verbatim_quote": "connected two wet areas with a shallow channel",
+      "principle_ids": ["RD-CORE-001"],
+      "explanation_vi": "Cụm hai từ shallow channel được lấy nguyên từ đoạn C và nằm trong giới hạn cho phép."
+    },
+    "Q-AUTH-RD02-013": {
+      "number": 13,
+      "question_type": "summary-completion",
+      "target_value": "mowing",
+      "evidence_paragraph": "E",
+      "verbatim_quote": "mowing was reduced in selected zones",
+      "principle_ids": ["RD-CORE-001"],
+      "explanation_vi": "Mowing là danh từ xuất hiện trực tiếp trong passage và hoàn chỉnh câu tóm tắt."
+    },
+    "Q-AUTH-RD02-014": {
+      "number": 14,
+      "question_type": "summary-completion",
+      "target_value": "reed",
+      "evidence_paragraph": "D",
+      "verbatim_quote": "a fast-growing invasive reed spread across one margin",
+      "principle_ids": ["RD-CORE-001"],
+      "explanation_vi": "Reed là loài thực vật xâm lấn được nêu trong đoạn D."
+    }
+  }
+}

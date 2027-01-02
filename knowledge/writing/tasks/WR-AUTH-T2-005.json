@@ -1,0 +1,15 @@
+{
+  "task_id": "WR-AUTH-T2-005",
+  "skill": "writing",
+  "module": "academic",
+  "part": "task-2",
+  "title": "Academic Writing Task 2 — Public Transport Investment",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+  "recommended_minutes": 40,
+  "minimum_words": 250,
+  "prompt": "Many cities invest heavily in public transport, but some residents continue to prefer private cars.\n\nWhy do people choose cars despite improvements to public transport, and what could persuade more people to use buses and trains?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+  "target_vocabulary_topics": ["transport_and_travel", "housing_and_urbanisation"],
+  "evaluation_criteria": ["Task Response: Answers both questions and develops reasons and practical measures.", "Coherence and Cohesion: Uses a clear two-part structure with logical links.", "Lexical Resource: Uses accurate language for convenience, reliability, cost and urban congestion.", "Grammatical Range and Accuracy: Controls explanation, comparison and proposed-action structures."]
+}

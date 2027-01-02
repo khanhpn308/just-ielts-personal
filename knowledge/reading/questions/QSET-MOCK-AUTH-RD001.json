@@ -1,0 +1,433 @@
+{
+  "question_set_id": "QSET-MOCK-AUTH-RD001",
+  "passage_id": "READING-MOCK-AUTH-001",
+  "skill": "reading",
+  "track": "academic",
+  "module": "academic",
+  "title": "IELTS Academic Reading Mock 1 — Original Practice Test",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "authorship_note": "Original three-section practice test assembled from three tutor-authored passages. It follows IELTS Academic Reading conventions and is not an official IELTS test.",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading",
+  "duration_minutes": 60,
+  "section_count": 3,
+  "question_count": 40,
+  "total_word_count": 2155,
+  "passages": [
+    {
+      "section": 1,
+      "passage_id": "PASSAGE-AUTH-RD01",
+      "question_range": "1-8"
+    },
+    {
+      "section": 2,
+      "passage_id": "PASSAGE-AUTH-RD02",
+      "question_range": "9-22"
+    },
+    {
+      "section": 3,
+      "passage_id": "PASSAGE-AUTH-RD03",
+      "question_range": "23-40"
+    }
+  ],
+  "hidden_key": true,
+  "groups": [
+    {
+      "group_id": "QSET-MOCK-AUTH-RD001-QG-AUTH-RD01-G01",
+      "question_type": "true-false-not-given",
+      "instructions": "Questions 1–4: Do the following statements agree with the information given in the reading passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "questions": [
+        {
+          "question_id": "Q-MOCK-RD001-001",
+          "number": 1,
+          "prompt": "Twentieth-century urban drainage designs successfully prevented all forms of street flooding during heavy rainstorms."
+        },
+        {
+          "question_id": "Q-MOCK-RD001-002",
+          "number": 2,
+          "prompt": "A study in four East Asian cities found that concrete commercial streets were cooler at night than nearby parks."
+        },
+        {
+          "question_id": "Q-MOCK-RD001-003",
+          "number": 3,
+          "prompt": "Water stored in sponge-city cisterns during wet seasons can help cool urban air during dry periods."
+        },
+        {
+          "question_id": "Q-MOCK-RD001-004",
+          "number": 4,
+          "prompt": "The East Asian municipal study also recorded higher asthma rates among residents living along concrete corridors."
+        }
+      ]
+    },
+    {
+      "group_id": "QSET-MOCK-AUTH-RD001-QG-AUTH-RD01-G02",
+      "question_type": "matching-information",
+      "instructions": "Questions 5–7: Reading Passage 1 has five paragraphs, A–E. Which paragraph contains the following information? Write the correct letter, A–E. NB: You may use any letter more than once.",
+      "questions": [
+        {
+          "question_id": "Q-MOCK-RD001-005",
+          "number": 5,
+          "prompt": "An explanation of why installing permeable surfaces in older urban districts can be unexpectedly expensive."
+        },
+        {
+          "question_id": "Q-MOCK-RD001-006",
+          "number": 6,
+          "prompt": "A warning about how neglected debris can sharply reduce the water-absorbing performance of porous surfaces over time."
+        },
+        {
+          "question_id": "Q-MOCK-RD001-007",
+          "number": 7,
+          "prompt": "A reason why sponge-city infrastructure cannot completely replace deep underground drainage systems during severe storms."
+        }
+      ]
+    },
+    {
+      "group_id": "QSET-MOCK-AUTH-RD001-QG-AUTH-RD01-G03",
+      "question_type": "sentence-completion",
+      "instructions": "Question 8: Complete the sentence below. Choose NO MORE THAN TWO WORDS from the passage for the answer.",
+      "questions": [
+        {
+          "question_id": "Q-MOCK-RD001-008",
+          "number": 8,
+          "prompt": "Using stored rainwater to water street trees cools the surrounding air through a process known as ______."
+        }
+      ]
+    },
+    {
+      "group_id": "QSET-MOCK-AUTH-RD001-QG-AUTH-RD02-G01",
+      "question_type": "matching-headings",
+      "instructions": "Questions 9–13: Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for paragraphs A–E from the list of headings below. Write the correct number, i–vii, in boxes 9–13. NB: There are more headings than paragraphs, so you will not use all of them. No heading may be used more than once.",
+      "headings": [
+        {
+          "id": "i",
+          "text": "Why the older solution seemed sensible"
+        },
+        {
+          "id": "ii",
+          "text": "A design idea taken from natural systems"
+        },
+        {
+          "id": "iii",
+          "text": "A project that had to be redesigned"
+        },
+        {
+          "id": "iv",
+          "text": "Why early success can be misleading"
+        },
+        {
+          "id": "v",
+          "text": "Negotiating access to a restored landscape"
+        },
+        {
+          "id": "vi",
+          "text": "A technology that removes all flood risk"
+        },
+        {
+          "id": "vii",
+          "text": "A financial model for city parks"
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "Q-MOCK-RD001-009",
+          "number": 9,
+          "paragraph": "A",
+          "prompt": "Choose the correct heading for paragraph A."
+        },
+        {
+          "question_id": "Q-MOCK-RD001-010",
+          "number": 10,
+          "paragraph": "B",
+          "prompt": "Choose the correct heading for paragraph B."
+        },
+        {
+          "question_id": "Q-MOCK-RD001-011",
+          "number": 11,
+          "paragraph": "C",
+          "prompt": "Choose the correct heading for paragraph C."
+        },
+        {
+          "question_id": "Q-MOCK-RD001-012",
+          "number": 12,
+          "paragraph": "D",
+          "prompt": "Choose the correct heading for paragraph D."
+        },
+        {
+          "question_id": "Q-MOCK-RD001-013",
+          "number": 13,
+          "paragraph": "E",
+          "prompt": "Choose the correct heading for paragraph E."
+        }
+      ]
+    },
+    {
+      "group_id": "QSET-MOCK-AUTH-RD001-QG-AUTH-RD02-G02",
+      "question_type": "true-false-not-given",
+      "instructions": "Questions 14–17: Do the following statements agree with the information given in Reading Passage 2? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "questions": [
+        {
+          "question_id": "Q-MOCK-RD001-014",
+          "number": 14,
+          "prompt": "Early urban drainage projects were primarily intended to create wildlife habitat."
+        },
+        {
+          "question_id": "Q-MOCK-RD001-015",
+          "number": 15,
+          "prompt": "Plants in an urban wetland can reduce the speed of moving water."
+        },
+        {
+          "question_id": "Q-MOCK-RD001-016",
+          "number": 16,
+          "prompt": "The Mereford project made every other flood-control structure unnecessary."
+        },
+        {
+          "question_id": "Q-MOCK-RD001-017",
+          "number": 17,
+          "prompt": "Residents agreed unanimously that access to the wetland should be prohibited."
+        }
+      ]
+    },
+    {
+      "group_id": "QSET-MOCK-AUTH-RD001-QG-AUTH-RD02-G03",
+      "question_type": "summary-completion",
+      "instructions": "Questions 18–22: Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "summary": "Researchers found that a wetland's flood benefit depends on its position in the wider ______ system. Slower flow allows ______ to settle, while shallow depressions store storm water. At Mereford, a narrow ______ connected two wet areas. In selected zones, managers reduced ______ and removed an invasive ______.",
+      "questions": [
+        {
+          "question_id": "Q-MOCK-RD001-018",
+          "number": 18,
+          "prompt": "wider ______ system"
+        },
+        {
+          "question_id": "Q-MOCK-RD001-019",
+          "number": 19,
+          "prompt": "can trap ______"
+        },
+        {
+          "question_id": "Q-MOCK-RD001-020",
+          "number": 20,
+          "prompt": "a narrow ______ connected two wet areas"
+        },
+        {
+          "question_id": "Q-MOCK-RD001-021",
+          "number": 21,
+          "prompt": "managers reduced ______"
+        },
+        {
+          "question_id": "Q-MOCK-RD001-022",
+          "number": 22,
+          "prompt": "removed an invasive ______"
+        }
+      ],
+      "word_limit": "NO MORE THAN TWO WORDS"
+    },
+    {
+      "group_id": "QSET-MOCK-AUTH-RD001-QG-AUTH-RD03-G01",
+      "question_type": "multiple-choice",
+      "instructions": "Questions 23–25: Choose the correct letter, A, B, C or D.",
+      "questions": [
+        {
+          "question_id": "Q-MOCK-RD001-023",
+          "number": 23,
+          "prompt": "What is the main reason given for preserving crop diversity?",
+          "options": [
+            "A. To make every crop produce the same yield",
+            "B. To reduce the risk that one problem will affect a large area",
+            "C. To replace local farming communities with research stations",
+            "D. To increase the number of agricultural catalogues"
+          ]
+        },
+        {
+          "question_id": "Q-MOCK-RD001-024",
+          "number": 24,
+          "prompt": "What does the writer imply about storing seeds at low temperatures?",
+          "options": [
+            "A. It is useful but cannot by itself ensure future usefulness",
+            "B. It is less reliable than storing seeds in open fields",
+            "C. It removes the need to monitor seed moisture",
+            "D. It works only for wild plants"
+          ]
+        },
+        {
+          "question_id": "Q-MOCK-RD001-025",
+          "number": 25,
+          "prompt": "Why can regeneration change the genetic balance of a sample?",
+          "options": [
+            "A. Some plants may be more likely than others to produce the next generation",
+            "B. Seeds are always mixed with samples from other regions",
+            "C. Curators deliberately select the oldest seeds",
+            "D. Germination tests take place at different temperatures"
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "QSET-MOCK-AUTH-RD001-QG-AUTH-RD03-G02",
+      "question_type": "matching-sentence-endings",
+      "instructions": "Questions 26–29: Complete each sentence with the correct ending, A–F, below. Each ending may be used once only.",
+      "questions": [
+        {
+          "question_id": "Q-MOCK-RD001-026",
+          "number": 26,
+          "prompt": "A collection based only on international catalogues may"
+        },
+        {
+          "question_id": "Q-MOCK-RD001-027",
+          "number": 27,
+          "prompt": "Recording how farmers selected seed can"
+        },
+        {
+          "question_id": "Q-MOCK-RD001-028",
+          "number": 28,
+          "prompt": "The Northvale catalogue redesign was intended to"
+        },
+        {
+          "question_id": "Q-MOCK-RD001-029",
+          "number": 29,
+          "prompt": "The quarantine room was created so that"
+        }
+      ],
+      "endings": [
+        {
+          "id": "A",
+          "text": "make the archive's records easier to use."
+        },
+        {
+          "id": "B",
+          "text": "exclude crops maintained by small communities."
+        },
+        {
+          "id": "C",
+          "text": "provide evidence about the cultural history of a sample."
+        },
+        {
+          "id": "D",
+          "text": "prevent every possible pest from entering a region."
+        },
+        {
+          "id": "E",
+          "text": "new samples could be inspected before storage."
+        },
+        {
+          "id": "F",
+          "text": "researchers could avoid testing any stored material."
+        }
+      ]
+    },
+    {
+      "group_id": "QSET-MOCK-AUTH-RD001-QG-AUTH-RD03-G03",
+      "question_type": "table-completion",
+      "instructions": "Questions 30–34: Complete the table below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
+      "table": {
+        "title": "Northvale Seed Archive",
+        "rows": [
+          [
+            "Archive detail",
+            "Information from the passage"
+          ],
+          [
+            "Records used different spellings for the same",
+            "30. ______"
+          ],
+          [
+            "Records did not separate local names from scientific",
+            "31. ______"
+          ],
+          [
+            "New samples were checked for",
+            "32. ______"
+          ],
+          [
+            "Short-lived samples were tested more",
+            "33. ______"
+          ],
+          [
+            "Up-to-date viability results rose to",
+            "34. ______ percent"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "question_id": "Q-MOCK-RD001-030",
+          "number": 30,
+          "prompt": "one ______"
+        },
+        {
+          "question_id": "Q-MOCK-RD001-031",
+          "number": 31,
+          "prompt": "scientific ______"
+        },
+        {
+          "question_id": "Q-MOCK-RD001-032",
+          "number": 32,
+          "prompt": "checked for ______"
+        },
+        {
+          "question_id": "Q-MOCK-RD001-033",
+          "number": 33,
+          "prompt": "tested more ______"
+        },
+        {
+          "question_id": "Q-MOCK-RD001-034",
+          "number": 34,
+          "prompt": "increased to ______ percent"
+        }
+      ],
+      "word_limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER"
+    },
+    {
+      "group_id": "QSET-MOCK-AUTH-RD001-QG-AUTH-RD03-G04",
+      "question_type": "yes-no-not-given",
+      "instructions": "Questions 35–38: Do the following statements agree with the views of the writer in Reading Passage 3? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "questions": [
+        {
+          "question_id": "Q-MOCK-RD001-035",
+          "number": 35,
+          "prompt": "The best measure of a seed archive is the size of its freezer collection."
+        },
+        {
+          "question_id": "Q-MOCK-RD001-036",
+          "number": 36,
+          "prompt": "A catalogue can appear complete even when information about seed condition is missing."
+        },
+        {
+          "question_id": "Q-MOCK-RD001-037",
+          "number": 37,
+          "prompt": "Northvale's consultation system removed all disagreements about access to samples."
+        },
+        {
+          "question_id": "Q-MOCK-RD001-038",
+          "number": 38,
+          "prompt": "The writer suggests that scientific usefulness requires every sample to be released without an access review."
+        }
+      ]
+    },
+    {
+      "group_id": "QSET-MOCK-AUTH-RD001-QG-AUTH-RD03-G05",
+      "question_type": "short-answer",
+      "instructions": "Questions 39–40: Answer the questions below. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
+      "questions": [
+        {
+          "question_id": "Q-MOCK-RD001-039",
+          "number": 39,
+          "prompt": "What kind of room did Northvale create for checking new samples?"
+        },
+        {
+          "question_id": "Q-MOCK-RD001-040",
+          "number": 40,
+          "prompt": "What must a seed archive keep viable?"
+        }
+      ],
+      "word_limit": "NO MORE THAN THREE WORDS"
+    }
+  ],
+  "scoring": {
+    "raw_maximum": 40,
+    "score_status": "objective_practice",
+    "conversion": {"score_status": "practice_estimate", "explicit_request_required": true, "display_only": true},
+    "official": false,
+    "table_id": "IELTS-ACADEMIC-READING-RAW-BAND-V1",
+    "table_source": "https://www.ielts.org/take-a-test/your-results/ielts-scoring-in-detail"
+  }
+}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="550" viewBox="0 0 900 550">
+<title>University club membership</title>
+<desc>Students joining each club in one academic year</desc>
+<rect width="900" height="550" fill="#FFFFFF"/>
+<g font-family="Arial, sans-serif" fill="#152638">
+<text x="44" y="49" font-size="29" font-weight="bold" text-anchor="start">University club membership</text>
+<text x="44" y="79" font-size="18" font-weight="normal" text-anchor="start">Students joining each club in one academic year</text>
+<line x1="86" y1="465" x2="846" y2="465" stroke="#476379"/>
+<text x="70" y="471" font-size="16" font-weight="normal" text-anchor="end">0</text>
+<line x1="86" y1="405" x2="846" y2="405" stroke="#D6DFE5"/>
+<text x="70" y="411" font-size="16" font-weight="normal" text-anchor="end">20</text>
+<line x1="86" y1="345" x2="846" y2="345" stroke="#D6DFE5"/>
+<text x="70" y="351" font-size="16" font-weight="normal" text-anchor="end">40</text>
+<line x1="86" y1="285" x2="846" y2="285" stroke="#D6DFE5"/>
+<text x="70" y="291" font-size="16" font-weight="normal" text-anchor="end">60</text>
+<line x1="86" y1="225" x2="846" y2="225" stroke="#D6DFE5"/>
+<text x="70" y="231" font-size="16" font-weight="normal" text-anchor="end">80</text>
+<line x1="86" y1="165" x2="846" y2="165" stroke="#D6DFE5"/>
+<text x="70" y="171" font-size="16" font-weight="normal" text-anchor="end">100</text>
+<text x="162" y="500" font-size="16" font-weight="normal" text-anchor="middle">Debate</text>
+<text x="314" y="500" font-size="16" font-weight="normal" text-anchor="middle">Music</text>
+<text x="466" y="500" font-size="16" font-weight="normal" text-anchor="middle">Sports</text>
+<text x="618" y="500" font-size="16" font-weight="normal" text-anchor="middle">Volunteering</text>
+<text x="770" y="500" font-size="16" font-weight="normal" text-anchor="middle">Photography</text>
+<rect x="90" y="109" width="25" height="15" fill="#17579C"/>
+<text x="125" y="123" font-size="17" font-weight="normal" text-anchor="start">Male</text>
+<rect x="116" y="339" width="44" height="126" fill="#17579C"/>
+<text x="138" y="330" font-size="15" font-weight="normal" text-anchor="middle">42</text>
+<rect x="268" y="291" width="44" height="174" fill="#17579C"/>
+<text x="290" y="282" font-size="15" font-weight="normal" text-anchor="middle">58</text>
+<rect x="420" y="237" width="44" height="228" fill="#17579C"/>
+<text x="442" y="228" font-size="15" font-weight="normal" text-anchor="middle">76</text>
+<rect x="572" y="372" width="44" height="93" fill="#17579C"/>
+<text x="594" y="363" font-size="15" font-weight="normal" text-anchor="middle">31</text>
+<rect x="724" y="384" width="44" height="81" fill="#17579C"/>
+<text x="746" y="375" font-size="15" font-weight="normal" text-anchor="middle">27</text>
+<rect x="282" y="109" width="25" height="15" fill="#B64316"/>
+<text x="317" y="123" font-size="17" font-weight="normal" text-anchor="start">Female</text>
+<rect x="164" y="261" width="44" height="204" fill="#B64316"/>
+<text x="186" y="252" font-size="15" font-weight="normal" text-anchor="middle">68</text>
+<rect x="316" y="213" width="44" height="252" fill="#B64316"/>
+<text x="338" y="204" font-size="15" font-weight="normal" text-anchor="middle">84</text>
+<rect x="468" y="303" width="44" height="162" fill="#B64316"/>
+<text x="490" y="294" font-size="15" font-weight="normal" text-anchor="middle">54</text>
+<rect x="620" y="276" width="44" height="189" fill="#B64316"/>
+<text x="642" y="267" font-size="15" font-weight="normal" text-anchor="middle">63</text>
+<rect x="772" y="318" width="44" height="147" fill="#B64316"/>
+<text x="794" y="309" font-size="15" font-weight="normal" text-anchor="middle">49</text>
+</g>
+</svg>

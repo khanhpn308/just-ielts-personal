@@ -17,4 +17,4 @@ source_refs: ["SRC-LEARN-20261125-01 12:48–16:14; 21:03–21:19"]
 - AVOID: topic changes, reading script, speed over clarity, repeated known errors.
 - LIMIT: 4/3/2 is a drill, not exam Part 2 timing. No audio → text-only assessment; no fabricated timing/pronunciation.
 - TRANSFER: after 3 rounds about favorite place, reuse chunks for another experience.
-- SOURCE: [SRC-LEARN-20261125-01](../../../sources/SRC-LEARN-20261125-01.md), 12:48–16:14; 21:03–21:19. User transcript; procedure/transfer are tutor-derived. Original research unverified.
+- SOURCE: `SRC-LEARN-20261125-01` (private transcript, unavailable in this edition), 12:48–16:14; 21:03–21:19. User transcript; procedure/transfer are tutor-derived. Original research unverified.

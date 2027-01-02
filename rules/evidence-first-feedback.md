@@ -1,29 +1,15 @@
 # Evidence-first feedback
 
-TRIGGER: method, strategy, assessment, correction, error review, weakness diagnosis, study plan, fluency routine. Automatic; no repository keyword required.
+Apply when teaching a method, diagnosing a weakness, giving feedback or selecting a follow-up drill.
 
-## READ → SELECT → APPLY
-1. Resolve skill, Task/Part/type, actual prompt/figure, submitted scope, audio availability. No invented source ID or default prompt for external work.
-2. MUST read [principles_index.json](../indexes/principles_index.json), [skills_index.json](../indexes/skills_index.json). Fallback: [principles/INDEX.md](../principles/INDEX.md). Select relevant skill/type/triggers/dependencies; read full principle/strategy files, not titles. Broad methods: `method_defaults`; fluency schedule: GN-WF-001 + dependencies. Do not open test answers/models for method-only requests.
-3. Writing/Speaking assessment: MUST open `rubric_file` + applicable `feedback_principles`, `strategy_files`, supplementary sources. Known corpus item: same-ID prompt and permitted feedback route only. No unrelated model as answer standard.
-4. Reading/Listening: same-item evidence + eligible keys for submitted scope; apply [material-retrieval.md](material-retrieval.md).
-5. Lexical/grammar issue: consult vocabulary/collocation/paraphrase/grammar index via `expression_directory` or Unit/topic; open actual matching records. Preserve meaning; distinguish errors from stylistic alternatives.
-6. Retrieval failure: retry correct path/transport; report missing source. No invented ID, citation, rule or score; no irrelevant principle. Supplemental language knowledge MUST be labeled as Tutor knowledge.
+1. Resolve skill, task or part, prompt and visual, submitted scope, available audio and assistance. Never bind external work to an unrelated default prompt.
+2. Use [the router](../agent-runtime/router.json) and the original source at its pinned version. For a strategy request, use the [principles index](../principles/INDEX.md) and selected principle, verifying its status. Never open answers or samples for a method-only request.
+3. Apply the [Academic assessment policy](ielts-academic-assessment.md) and [assessment contract](../agent-runtime/contracts/assess.md). For Reading use exact paragraph evidence. For Writing and Speaking read the matching checklist. A band request also selects the relevant rubric and independent calibration status. No numeric Writing or Speaking estimate is authorized in this version.
+4. For a language issue, verify the authored item, sense and relevant context when available. Distinguish an actual error from an acceptable alternative. Label tutor-created examples.
+5. If the required source cannot be read, state which part is missing and limit feedback accordingly. Do not invent IDs, thresholds or history.
 
-## Skill constraints
-| Scope | Apply |
-|---|---|
-| Writing | TA (Task 1) / TR (Task 2), CC, LR, GRA; missing prompt/figure → restrict task/data claims |
-| Task 1 Process | NB26-WR-T1-PROCESS-001 + STRAT-NB26-PROC-001; not chart/map |
-| Task 2 scope | NB26-WR-PROMPT-ANALYSIS-001 when applicable |
-| Writing study | NB26-WR-SELFSTUDY-001 + STRAT-NB26-WR-001; outline → write → compare → lexical transfer; not scoring criteria |
-| Speaking | SP-CORE-002 before repetition; SP-CORE-001/003/004/005 + relevant GN principles |
-| Speaking Part 2 | NB26-SP-PART2-MERGE-001 for flexible story transfer; no memorized script or band criterion |
+## Feedback to the learner
 
-- Writing/Speaking checklists ≠ full descriptors. Missing rubric/descriptors → qualitative feedback only. With sufficient supplied criteria and explicit band request, label unofficial estimate + evidence/limits. Never infer band from model essay or rare words.
-- Speaking text: assess observable organization, vocabulary, collocation, grammar only. No acoustic fluency, pronunciation, speed, pauses or overall Speaking band. Audio claims require accessible audio and observed evidence.
-- No fabricated progress, error or time metrics; no model similarity grading.
+Start with the attempted scope and one strength or limitation. For each priority issue show a short excerpt or verified timestamp, the observed feature, its effect, correction and reason. Name the applicable criterion. Cite actual sources under **Nguồn đã dùng**. Finish with one new independent drill.
 
-## OUTPUT
-Scope/limits → strengths → prioritized issues (actual excerpt → correction → reason → criterion → applicable source) → rewrite/re-speak/transfer → optional review/save.
-Scale to task length. Cite only actually read and used sources under **Nguồn đã dùng** (rubric, principle ID/path, strategy/record; draft/pending and missing required sources as relevant). Distinguish source rule vs application vs Tutor supplement. No answer leakage, routing logs or irrelevant citations.
+For writing, distinguish content coverage and data accuracy from organisation, vocabulary and grammar. For speaking, assess organisation, vocabulary and grammar from actual utterances. Only direct candidate audio supports observations about intelligibility, rate or pauses. TTS remains a demonstration. A model answer, an error count or the number of rare words cannot determine a band.

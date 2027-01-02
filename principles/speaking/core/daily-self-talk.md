@@ -17,4 +17,4 @@ source_refs: ["SRC-LEARN-20261125-01 16:16–18:24; 21:21–21:33"]
 - AVOID: forcing every thought into English, constant lookup interruptions, memorized script.
 - LIMIT: direct evidence of fluency gains limited in source; supplement interaction, not substitute.
 - TRANSFER: retell today; identify one idea not expressible; learn expression.
-- SOURCE: [SRC-LEARN-20261125-01](../../../sources/SRC-LEARN-20261125-01.md), 16:16–18:24; 21:21–21:33. User transcript; procedure/transfer are tutor-derived. Original research unverified.
+- SOURCE: `SRC-LEARN-20261125-01` (private transcript, unavailable in this edition), 16:16–18:24; 21:21–21:33. User transcript; procedure/transfer are tutor-derived. Original research unverified.

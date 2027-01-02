@@ -1,0 +1,43 @@
+{
+  "passage_id": "PASSAGE-AUTH-RD04",
+  "skill": "reading",
+  "track": "academic",
+  "title": "The Second Life of Urban Trees",
+  "subtitle": "Why extending tree life depends on roots, records and local care",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "authorship_note": "Original practice passage written for JUST IELTS. Eastmere is a fictional composite case.",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading",
+  "source_references": [],
+  "word_count": 705,
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "Urban tree programmes are often announced with a single visible target: the number of saplings planted. The figure is easy to communicate, but it says little about how many trees will still be healthy a decade later. In dry districts, young trees may be watered for one summer and then left to compete with roads, utilities and compacted soil. Some municipalities have therefore shifted attention from planting events to tree life cycles. They record where a tree was planted, which conditions it faces and what care it is likely to need. A living canopy is the result of repeated decisions, rather than one ceremonial day."
+    },
+    {
+      "label": "B",
+      "text": "The underground part of a tree is easy to ignore because it cannot be photographed in a street survey. Roots require oxygen as well as water, yet heavy vehicles and repeated resurfacing can press the spaces between soil particles together. A tree may then receive rainfall at the surface while its roots remain short of air. Designers who replace a narrow planting pit with a larger soil volume can improve the situation, but only if the soil is connected to a place where water can enter. Simply filling a pit with richer soil does not solve a drainage problem when the surrounding pavement remains sealed."
+    },
+    {
+      "label": "C",
+      "text": "Eastmere, a fictional coastal city, changed its planting programme after an internal review found that survival rates varied sharply between neighbourhoods. The first plan had placed identical trees along every major avenue. The revised plan grouped streets by heat exposure, soil depth and access to maintenance water. Shade-tolerant species were selected for narrow canyons, while drought-adapted species were used near broad transport corridors. The team also created shared planting beds where several trees could draw from a connected volume of soil. The redesign did not promise that every tree would survive, but it made the reasons for each choice visible."
+    },
+    {
+      "label": "D",
+      "text": "The city then changed how it monitored trees. Crews no longer recorded only whether a trunk was standing at the end of the year. They measured crown density, new shoot growth and the moisture of the root zone. A small pilot used sensors in selected beds, while most sites continued to rely on scheduled inspections. These measurements produced a more complicated picture than a simple survival percentage. A tree could be alive but losing leaves early, or it could look vigorous after rain while its roots remained shallow. Monitoring was useful because it showed which warning signs appeared before a tree died."
+    },
+    {
+      "label": "E",
+      "text": "Maintenance was also reorganised. Instead of assigning a single contractor to water every new tree at the same frequency, Eastmere used a priority list based on weather, soil and recent measurements. Residents could report broken guards or damaged irrigation lines through a public form, but the reports were checked by the city before work was scheduled. This arrangement reduced duplicate requests and made responsibility clearer. It also exposed an inequality: streets with active neighbourhood groups generated more reports than streets where residents had less time to participate. The city therefore added routine inspections in areas that produced few public reports."
+    },
+    {
+      "label": "F",
+      "text": "Choosing a wider range of species brought another difficulty. Diversity can reduce the chance that one pest will damage an entire avenue, yet a species that performs well in a nursery may struggle in a salty wind or a narrow pavement. Eastmere tested small groups before expanding a planting design. The tests were not treated as proof that a species would succeed everywhere. They were a way to discover practical limits, including conflicts with overhead cables, roots that lifted paving and flowering periods that affected nearby allergy-sensitive residents. Local testing made diversity more deliberate."
+    },
+    {
+      "label": "G",
+      "text": "The Eastmere example suggests that an urban tree is infrastructure with a biological timetable. Its benefits depend on shade, cooling and habitat, but those benefits appear only when roots have room, water is managed and problems are noticed early. Counting planted trees remains useful for reporting effort. It is a poor measure of long-term success on its own. A better record combines survival, growth, maintenance response, neighbourhood coverage and the suitability of each species to its site. In that sense, extending a tree’s life is a design task, a monitoring task and a social task at the same time."
+    }
+  ]
+}

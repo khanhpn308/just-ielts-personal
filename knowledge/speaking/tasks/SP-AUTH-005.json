@@ -1,0 +1,49 @@
+{
+  "speaking_set_id": "SP-AUTH-005",
+  "skill": "speaking",
+  "module": "academic",
+  "title": "Speaking Practice Set 5 — Public Services and Fairness",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+  "part_1": {
+    "topic": "Services in Your Area",
+    "questions": [
+      "Which public service do you use most often?",
+      "Are public services easy to access where you live?",
+      "Have you ever complained about a service?",
+      "What service would you like your area to improve?"
+    ]
+  },
+  "part_2": {
+    "cue_card_title": "Describe a public service that you think is important.",
+    "prompts": [
+      "what the service is",
+      "who uses it",
+      "how it helps people",
+      "and explain why it should receive continued support"
+    ],
+    "prep_minutes": 1,
+    "speaking_minutes": 2
+  },
+  "part_3": {
+    "topic": "Public Investment and Equal Access",
+    "questions": [
+      "What makes a public service fair?",
+      "Should the same services be provided in rural and urban areas?",
+      "How can governments measure whether a public service is working well?",
+      "To what extent should private companies deliver services traditionally provided by governments?"
+    ]
+  },
+  "feedback_boundaries": "Pronunciation, pace and pause claims require accessible audio. Content truth is not scored as a language criterion.",
+  "target_vocabulary_topics": [
+    "government_and_politics",
+    "society_and_global_issues"
+  ],
+  "tts_training": {
+    "asset_role": "training_only",
+    "pronunciation_scoring_allowed": false,
+    "status": "available",
+    "asset_path": "knowledge/speaking/audio_training/SP-AUTH-005.mp3"
+  }
+}

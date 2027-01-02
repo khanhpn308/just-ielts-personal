@@ -1,0 +1,43 @@
+{
+  "passage_id": "PASSAGE-AUTH-RD05",
+  "skill": "reading",
+  "track": "academic",
+  "title": "Maps That Work After the Survey",
+  "subtitle": "How public maps become useful when communities maintain them",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "authorship_note": "Original practice passage written for JUST IELTS. Bellford is a fictional composite case.",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading",
+  "source_references": [],
+  "word_count": 648,
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "A map is commonly treated as the final product of a survey. Once roads, buildings and boundaries have been drawn, the work may appear complete. People who use maps in daily life know that a static picture can become misleading quickly. A footbridge closes, a bus stop moves or a new ramp changes the best route for a wheelchair user. Bellford, a fictional regional authority, found that its printed accessibility map was accurate when issued but unreliable after several years. The problem was not that the original survey had been careless. The problem was that no process existed for updating small changes."
+    },
+    {
+      "label": "B",
+      "text": "Bellford began by separating two kinds of information. Stable features such as a river or a railway line could be checked annually, while changeable features such as construction barriers or temporary crossings needed faster reports. The team gave each feature a review interval instead of applying one date to the entire map. This reduced unnecessary inspections of permanent objects and directed attention toward places where users were most likely to encounter a surprise. A review interval was not a guarantee of accuracy. It was a practical way to distribute limited surveying time."
+    },
+    {
+      "label": "C",
+      "text": "The authority also invited residents to submit observations. A report had to include a location, a short description and, where possible, a date. Users could attach a photograph, but a photograph was not treated as automatic proof of every detail. A staff member checked whether the image was current and whether the reported feature belonged to the authority’s area. This step mattered because a public map can lose trust if unverified reports are published as facts. It also made the contribution process slower than an open stream of immediate edits."
+    },
+    {
+      "label": "D",
+      "text": "A pilot in the district of North Quay focused on routes to clinics and libraries. Residents identified a steep kerb that was absent from the old map, a lift that was frequently out of service and a narrow pavement blocked by delivery vehicles at certain hours. The mapping team did not place all three observations in the same category. The kerb was a fixed physical feature, the lift required an operational status and the blocked pavement was a time-dependent condition. Different categories led to different follow-up actions, which prevented a single symbol from hiding important distinctions."
+    },
+    {
+      "label": "E",
+      "text": "The pilot exposed a tension between precision and privacy. A report about a private doorway could help a route planner but might reveal information that a household did not want displayed. Bellford therefore published features that affected public movement while suppressing unnecessary personal details. It retained the original report in a restricted record so that staff could explain a decision later. The public map and the internal record served different purposes. Treating them as identical would have made the public product either too vague or too intrusive."
+    },
+    {
+      "label": "F",
+      "text": "Maintenance funding proved as important as the mapping software. The authority initially paid for a new platform but assigned no permanent staff time to review submissions. After six months, the backlog had grown and users received no indication of what happened to their reports. Bellford responded by publishing a monthly status list with three categories: accepted, under review and not adopted. The list did not satisfy everyone, but it showed that an absence from the public map could result from an unresolved check rather than from indifference."
+    },
+    {
+      "label": "G",
+      "text": "Bellford’s experience changed the meaning of a public map. Accuracy was no longer treated as a property achieved once by a survey team. It became a relationship among data, users, reviewers and the institutions responsible for roads and services. The most useful map was not the one with the greatest number of symbols. It was the one whose symbols had clear definitions, whose reports could be traced and whose limits were visible. A map that explains what it knows and how it changes can remain useful even when the landscape itself continues to move."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "task_id": "WR-AUTH-T1-008",
+  "skill": "writing",
+  "module": "academic",
+  "part": "task-1",
+  "title": "Academic Writing Task 1 — Coffee Production Process",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+  "recommended_minutes": 20,
+  "minimum_words": 150,
+  "prompt": "The diagram below shows the stages involved in producing instant coffee from harvested beans.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+  "target_vocabulary_topics": [
+    "food_and_agriculture",
+    "academic_language"
+  ],
+  "evaluation_criteria": [
+    "Task Achievement: Covers the sequence, transformations and final packaging without inventing causes.",
+    "Coherence and Cohesion: Uses clear stage sequencing and paragraph progression.",
+    "Lexical Resource: Uses accurate process and transformation vocabulary.",
+    "Grammatical Range and Accuracy: Controls passive structures and sequencing clauses."
+  ],
+  "diagram": {
+    "asset_path": "knowledge/writing/assets/WR-AUTH-T1-008-coffee-process.svg",
+    "asset_type": "original_rendered_svg",
+    "alt_text": "Seven-stage process from harvesting coffee beans to packaging instant coffee."
+  },
+  "diagram_steps": [
+    "Harvest ripe coffee cherries",
+    "Remove the outer fruit and wash the beans",
+    "Dry and roast the beans",
+    "Grind the roasted beans",
+    "Brew the ground coffee",
+    "Freeze-dry the liquid coffee",
+    "Seal the granules in jars"
+  ]
+}

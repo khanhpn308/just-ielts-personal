@@ -120,6 +120,11 @@
         },
         "locator": {
           "$ref": "#/$defs/short"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "maxLength": 64
         }
       }
     },
@@ -813,6 +818,12 @@
             {
               "type": "null"
             }
+          ]
+        },
+        "score_request": {
+          "enum": [
+            "qualitative",
+            "band_estimate"
           ]
         },
         "topics": {

@@ -1,0 +1,30 @@
+{
+  "schema": "ielts-human-calibration-manifest-v1",
+  "status": "not_started",
+  "official_result": false,
+  "writing": {
+    "target_script_count": 40,
+    "target_bands": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "rater_count": 2,
+    "agreement_gate": {
+      "within_half_band_minimum": 0.85,
+      "weighted_kappa_minimum": 0.75,
+      "heldout_mean_absolute_error_maximum": 0.5,
+      "unresolved_disagreements": 0
+    },
+    "eligible_script_count": 0
+  },
+  "speaking": {
+    "full_band_status": "blocked_pending_human_recorded_audio",
+    "tts_training_allowed": true,
+    "tts_pronunciation_calibration_allowed": false,
+    "eligible_recording_count": 0
+  },
+  "protocol_path": "knowledge/assessment/human-calibration-protocol.md",
+  "numeric_productive_scoring_enabled": false
+}

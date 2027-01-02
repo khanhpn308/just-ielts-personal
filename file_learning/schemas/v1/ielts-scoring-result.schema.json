@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://just-ielts.local/schemas/ielts-scoring-result-v1.json",
+  "title": "IELTS Academic practice assessment and separate arithmetic results",
+  "oneOf": [
+    {"$ref": "#/$defs/blocked"},
+    {"$ref": "#/$defs/objective"},
+    {"$ref": "#/$defs/conversion"},
+    {"$ref": "#/$defs/overall"}
+  ],
+  "$defs": {
+    "band": {"type": "number", "minimum": 0, "maximum": 9, "multipleOf": 0.5},
+    "text": {"type": "string", "minLength": 1},
+    "strings": {"type": "array", "items": {"$ref": "#/$defs/text"}},
+    "reasons": {"$ref": "#/$defs/strings", "minItems": 1, "uniqueItems": true},
+    "blocked": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema", "module", "skill", "task_id", "scope", "official", "score_status", "score",
+                   "conversion", "criterion_scores", "calculation", "flags", "validity_flags",
+                   "missing_requirements", "qualitative_evidence", "confidence", "human_review_required"],
+      "properties": {
+        "schema": {"const": "ielts-practice-score-v1"},
+        "module": {"const": "academic"},
+        "skill": {"enum": ["reading", "listening", "writing", "speaking"]},
+        "task_id": {"type": ["string", "null"]},
+        "scope": {"$ref": "#/$defs/strings"},
+        "official": {"const": false},
+        "score_status": {"const": "blocked"},
+        "score": {"const": null},
+        "conversion": {"const": null},
+        "criterion_scores": {"const": {}},
+        "calculation": {"const": {"formula": "unavailable_due_to_evidence", "unrounded_mean": null, "reported_band": null}},
+        "validity_flags": {"$ref": "#/$defs/reasons"},
+        "flags": {"$ref": "#/$defs/reasons"},
+        "missing_requirements": {"$ref": "#/$defs/reasons"},
+        "qualitative_evidence": {"type": "array", "items": {"$ref": "#/$defs/text"}},
+        "confidence": {"const": "low"},
+        "human_review_required": {"const": true},
+        "rubric_id": {"$ref": "#/$defs/text"},
+        "descriptor_version": {"$ref": "#/$defs/text"},
+        "scorer_version": {"$ref": "#/$defs/text"}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"skill": {"const": "writing"}}},
+          "then": {
+            "required": ["rubric_id", "descriptor_version", "scorer_version"],
+            "properties": {
+              "rubric_id": {"const": "WR-RUBRIC-IELTS-ACADEMIC-DESCRIPTOR-001"},
+              "descriptor_version": {"const": "IELTS-WRITING-DESCRIPTORS-2023"},
+              "scorer_version": {"const": "JUST-IELTS-WRITING-DESCRIPTOR-SCORER-V1"}
+            }
+          }
+        },
+        {
+          "if": {"properties": {"skill": {"const": "speaking"}}},
+          "then": {
+            "required": ["rubric_id", "descriptor_version", "scorer_version"],
+            "properties": {
+              "rubric_id": {"const": "SP-RUBRIC-IELTS-ACADEMIC-DESCRIPTOR-001"},
+              "descriptor_version": {"const": "IELTS-SPEAKING-DESCRIPTORS-PUBLIC-SNAPSHOT-V1"},
+              "scorer_version": {"const": "JUST-IELTS-SPEAKING-DESCRIPTOR-SCORER-V1"}
+            }
+          }
+        }
+      ]
+    },
+    "objective": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema", "module", "skill", "task_id", "scope", "official", "score_status", "score",
+                   "conversion", "validity_flags", "missing_requirements", "human_review_required"],
+      "properties": {
+        "schema": {"const": "ielts-practice-score-v1"},
+        "module": {"const": "academic"},
+        "skill": {"enum": ["reading", "listening"]},
+        "task_id": {"$ref": "#/$defs/text"},
+        "scope": {"$ref": "#/$defs/strings", "minItems": 1, "uniqueItems": true},
+        "official": {"const": false},
+        "score_status": {"const": "objective_practice"},
+        "score": {
+          "type": "object", "additionalProperties": false,
+          "required": ["type", "value", "maximum", "provenance"],
+          "properties": {
+            "type": {"const": "objective_practice"},
+            "value": {"type": "integer", "minimum": 0, "maximum": 40},
+            "maximum": {"type": "integer", "minimum": 1, "maximum": 40},
+            "provenance": {"$ref": "#/$defs/text"}
+          }
+        },
+        "conversion": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/conversion"}]},
+        "validity_flags": {"$ref": "#/$defs/strings"},
+        "missing_requirements": {"$ref": "#/$defs/strings"},
+        "human_review_required": {"const": false}
+      },
+      "if": {"properties": {"skill": {"const": "reading"}}},
+      "then": {
+        "properties": {
+          "scope": {"minItems": 40, "maxItems": 40},
+          "score": {"properties": {"maximum": {"const": 40}, "provenance": {"const": "pinned_answer_key"}}}
+        }
+      },
+      "else": {"properties": {"conversion": {"const": null}}}
+    },
+    "conversion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema", "module", "skill", "score_status", "official", "table_id", "table_version",
+                   "raw_score", "maximum", "band", "display_only", "table_source", "table_path", "table_sha256",
+                   "table_digest_basis", "threshold_status", "published_anchors", "row_basis", "notice"],
+      "properties": {
+        "schema": {"const": "ielts-raw-band-conversion-v1"},
+        "module": {"const": "academic"},
+        "skill": {"const": "reading"},
+        "score_status": {"enum": ["reference_conversion", "practice_estimate"]},
+        "official": {"const": false},
+        "table_id": {"const": "IELTS-ACADEMIC-READING-RAW-BAND-V1"},
+        "table_version": {"const": 1},
+        "raw_score": {"type": "integer", "minimum": 0, "maximum": 40},
+        "maximum": {"const": 40},
+        "band": {"$ref": "#/$defs/band"},
+        "display_only": {"const": true},
+        "table_source": {"const": "https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail"},
+        "table_path": {"const": "knowledge/assessment/ielts-academic-reading-raw-band-v1.json"},
+        "table_sha256": {"const": "9b0943fbc386ac54e637df389cd5e5362a759e54a4d05dc80badd5f37a69a4e8"},
+        "table_digest_basis": {"const": "canonical_json"},
+        "threshold_status": {"const": "published_average_anchors_with_internal_estimates"},
+        "published_anchors": {"const": {"15": 5.0, "23": 6.0, "30": 7.0, "35": 8.0}},
+        "row_basis": {"enum": ["published_average_anchor", "internal_estimate"]},
+        "notice": {"$ref": "#/$defs/text"}
+      },
+      "if": {"properties": {"raw_score": {"enum": [15, 23, 30, 35]}}},
+      "then": {"properties": {"row_basis": {"const": "published_average_anchor"}}},
+      "else": {"properties": {"row_basis": {"const": "internal_estimate"}}}
+    },
+    "overall": {
+      "title": "Arithmetic on four supplied bands",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema", "module", "skill", "score_status", "official", "score_inputs", "calculation", "band", "notice"],
+      "properties": {
+        "schema": {"const": "ielts-overall-score-v1"},
+        "module": {"const": "academic"},
+        "skill": {"const": "overall"},
+        "score_status": {"enum": ["reference_conversion", "practice_estimate"]},
+        "official": {"const": false},
+        "score_inputs": {
+          "type": "object", "additionalProperties": false,
+          "required": ["listening", "reading", "writing", "speaking"],
+          "properties": {
+            "listening": {"$ref": "#/$defs/band"}, "reading": {"$ref": "#/$defs/band"},
+            "writing": {"$ref": "#/$defs/band"}, "speaking": {"$ref": "#/$defs/band"}
+          }
+        },
+        "calculation": {
+          "type": "object", "additionalProperties": false,
+          "required": ["formula", "unrounded_mean", "reported_band"],
+          "properties": {
+            "formula": {"const": "mean_four_skill_bands_round_half_up"},
+            "unrounded_mean": {"type": "number", "minimum": 0, "maximum": 9},
+            "reported_band": {"$ref": "#/$defs/band"}
+          }
+        },
+        "band": {"$ref": "#/$defs/band"},
+        "notice": {"$ref": "#/$defs/text"}
+      }
+    }
+  }
+}

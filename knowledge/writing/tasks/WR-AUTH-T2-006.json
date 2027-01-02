@@ -1,0 +1,23 @@
+{
+  "task_id": "WR-AUTH-T2-006",
+  "skill": "writing",
+  "module": "academic",
+  "part": "task-2",
+  "title": "Academic Writing Task 2 — University Attendance",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+  "recommended_minutes": 40,
+  "minimum_words": 250,
+  "prompt": "Some people believe that university education should be available to everyone, regardless of their academic results. To what extent do you agree or disagree?",
+  "target_vocabulary_topics": [
+    "education_and_learning",
+    "people_and_society"
+  ],
+  "evaluation_criteria": [
+    "Task Response: Takes a clear position and addresses universal access and academic selection.",
+    "Coherence and Cohesion: Develops a logical argument with clear paragraph progression.",
+    "Lexical Resource: Uses precise language for access, standards and opportunity.",
+    "Grammatical Range and Accuracy: Uses a controlled range of complex structures."
+  ]
+}

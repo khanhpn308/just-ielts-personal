@@ -1,0 +1,184 @@
+{
+  "question_set_id": "QSET-AUTH-RD05",
+  "passage_id": "PASSAGE-AUTH-RD05",
+  "verification_status": "tutor_authored_reference",
+  "answer_reference_label_vi": "Đáp án tham khảo tự biên soạn",
+  "official_answer_authority": false,
+  "band_conversion_authorized": false,
+  "answer_audit": {
+    "checked_against_passage": true,
+    "outside_knowledge_required": false,
+    "word_limits_checked": true,
+    "question_ids_complete": true
+  },
+  "answers": {
+    "Q-AUTH-RD05-001": {
+      "number": 1,
+      "question_type": "matching-headings",
+      "target_value": "i",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "A",
+      "verbatim_quote": "The problem was not that the original survey had been careless. The problem was that no process existed for updating small changes.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Khảo sát ban đầu thiếu quy trình cập nhật."
+    },
+    "Q-AUTH-RD05-002": {
+      "number": 2,
+      "question_type": "matching-headings",
+      "target_value": "ii",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "B",
+      "verbatim_quote": "The team gave each feature a review interval instead of applying one date to the entire map.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Các loại đặc điểm có khoảng kiểm tra khác nhau."
+    },
+    "Q-AUTH-RD05-003": {
+      "number": 3,
+      "question_type": "matching-headings",
+      "target_value": "iii",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "C",
+      "verbatim_quote": "The authority also invited residents to submit observations.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Cư dân được mời gửi quan sát."
+    },
+    "Q-AUTH-RD05-004": {
+      "number": 4,
+      "question_type": "matching-headings",
+      "target_value": "iv",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "Residents identified a steep kerb that was absent from the old map, a lift that was frequently out of service and a narrow pavement blocked by delivery vehicles at certain hours.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đoạn D nêu ba vấn đề trên một tuyến."
+    },
+    "Q-AUTH-RD05-005": {
+      "number": 5,
+      "question_type": "matching-headings",
+      "target_value": "v",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "E",
+      "verbatim_quote": "The public map and the internal record served different purposes.",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đoạn E cân bằng hữu ích và riêng tư."
+    },
+    "Q-AUTH-RD05-006": {
+      "number": 6,
+      "question_type": "true-false-not-given",
+      "target_value": "FALSE",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "B",
+      "verbatim_quote": "instead of applying one date to the entire map",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Bellford did not apply one date to all features."
+    },
+    "Q-AUTH-RD05-007": {
+      "number": 7,
+      "question_type": "true-false-not-given",
+      "target_value": "FALSE",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "C",
+      "verbatim_quote": "a photograph was not treated as automatic proof of every detail",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Photos were checked and not automatic proof."
+    },
+    "Q-AUTH-RD05-008": {
+      "number": 8,
+      "question_type": "true-false-not-given",
+      "target_value": "TRUE",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "a lift that was frequently out of service",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "The lift was frequently out of service."
+    },
+    "Q-AUTH-RD05-009": {
+      "number": 9,
+      "question_type": "true-false-not-given",
+      "target_value": "FALSE",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "F",
+      "verbatim_quote": "The list did not satisfy everyone",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "The status list did not satisfy everyone."
+    },
+    "Q-AUTH-RD05-010": {
+      "number": 10,
+      "question_type": "summary-completion",
+      "target_value": "interval",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "B",
+      "verbatim_quote": "a review interval",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đáp án xuất hiện nguyên văn trong bài."
+    },
+    "Q-AUTH-RD05-011": {
+      "number": 11,
+      "question_type": "summary-completion",
+      "target_value": "description",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "C",
+      "verbatim_quote": "a short description",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đáp án xuất hiện nguyên văn trong bài."
+    },
+    "Q-AUTH-RD05-012": {
+      "number": 12,
+      "question_type": "summary-completion",
+      "target_value": "status",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "an operational status",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đáp án xuất hiện nguyên văn trong bài."
+    },
+    "Q-AUTH-RD05-013": {
+      "number": 13,
+      "question_type": "summary-completion",
+      "target_value": "details",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "E",
+      "verbatim_quote": "unnecessary personal details",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đáp án xuất hiện nguyên văn trong bài."
+    },
+    "Q-AUTH-RD05-014": {
+      "number": 14,
+      "question_type": "summary-completion",
+      "target_value": "status",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "F",
+      "verbatim_quote": "a monthly status list",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đáp án xuất hiện nguyên văn trong bài."
+    }
+  }
+}

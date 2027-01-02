@@ -1,0 +1,49 @@
+{
+  "speaking_set_id": "SP-AUTH-008",
+  "skill": "speaking",
+  "module": "academic",
+  "title": "Speaking Practice Set 008 — Environment and Everyday Choices",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+  "part_1": {
+    "topic": "Environment and Everyday Choices",
+    "questions": [
+      "What environmental issue concerns you most?",
+      "Do you try to reduce waste at home?",
+      "Are people in your area interested in environmental protection?",
+      "What environmental habit would you like to change?"
+    ]
+  },
+  "part_2": {
+    "cue_card_title": "Describe an environmental change that you have noticed in your local area.",
+    "prompts": [
+      "what the change is",
+      "when you first noticed it",
+      "how it affects local people",
+      "and explain whether you think it is positive"
+    ],
+    "prep_minutes": 1,
+    "speaking_minutes": 2
+  },
+  "part_3": {
+    "topic": "Environment and Everyday Choices and Social Change",
+    "questions": [
+      "Why do people find some environmental habits difficult to maintain?",
+      "Should governments or individuals take more responsibility?",
+      "How can cities encourage sustainable behaviour?",
+      "Can economic growth and environmental protection develop together?"
+    ]
+  },
+  "feedback_boundaries": "A full numeric band estimate requires human-recorded accessible audio from all three parts. TTS training audio is for shadowing and timing only. Text-only work receives qualitative evidence for organisation, vocabulary and grammar.",
+  "target_vocabulary_topics": [
+    "environment_and_climate",
+    "housing_and_urbanisation"
+  ],
+  "tts_training": {
+    "asset_role": "training_only",
+    "pronunciation_scoring_allowed": false,
+    "status": "available",
+    "asset_path": "knowledge/speaking/audio_training/SP-AUTH-008.mp3"
+  }
+}

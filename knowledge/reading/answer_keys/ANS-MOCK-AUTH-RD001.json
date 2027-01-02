@@ -1,0 +1,503 @@
+{
+  "question_set_id": "QSET-MOCK-AUTH-RD001",
+  "passage_id": "READING-MOCK-AUTH-001",
+  "verification_status": "internally_verified_practice",
+  "practice_answer_authority": true,
+  "official_answer_authority": false,
+  "band_conversion_authorized": true,
+  "answer_reference_label_vi": "Đáp án tham khảo tự biên soạn",
+  "answer_audit": {
+    "checked_against_passage": true,
+    "outside_knowledge_required": false,
+    "word_limits_checked": true,
+    "question_ids_complete": true,
+    "independent_content_review": "astra_audit_passed",
+    "review_agent": "gpt-6.3-astra-ultra"
+  },
+  "answers": {
+    "Q-MOCK-RD001-001": {
+      "number": 1,
+      "question_type": "true-false-not-given",
+      "target_value": "FALSE",
+      "evidence_paragraph": "A",
+      "verbatim_quote": "While this approach prevented minor street puddles during routine showers, it severed the natural hydrological cycle. Soil beneath cities received minimal recharge, groundwater tables steadily declined, and intense cloudbursts frequently overwhelmed drainage pipes, causing sudden flash floods in densely built districts.",
+      "principle_ids": [
+        "RD-CORE-001",
+        "RD-TFNG-001"
+      ],
+      "explanation_vi": "Bài đọc nêu rõ hệ thống cũ chỉ ngăn được vũng nước nhỏ trong mưa thường, còn khi mưa lớn đột ngột thì ống thoát nước bị quá tải gây ngập quét ('flash floods'). Câu hỏi nói 'ngăn được mọi hình thức ngập lụt' ('all forms') là trái ngược hoàn toàn -> FALSE.",
+      "source_question_id": "Q-AUTH-RD01-001",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-002": {
+      "number": 2,
+      "question_type": "true-false-not-given",
+      "target_value": "FALSE",
+      "evidence_paragraph": "B",
+      "verbatim_quote": "researchers measured nocturnal surface temperatures up to 4.8 degrees Celsius warmer in concrete commercial corridors than in adjacent vegetated parks.",
+      "principle_ids": [
+        "RD-CORE-001",
+        "RD-TFNG-001"
+      ],
+      "explanation_vi": "Đoạn B chỉ ra nhiệt độ bề mặt ban đêm ở tuyến phố bê tông NÓNG HƠN tới 4.8°C so với công viên ('warmer... than'), ngược với 'cooler' trong câu hỏi -> FALSE.",
+      "source_question_id": "Q-AUTH-RD01-002",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-003": {
+      "number": 3,
+      "question_type": "true-false-not-given",
+      "target_value": "TRUE",
+      "evidence_paragraph": "C",
+      "verbatim_quote": "Water captured in subsurface cisterns during monsoon months can later irrigate street trees during dry spells, cooling nearby air through evapotranspiration",
+      "principle_ids": [
+        "RD-CORE-001",
+        "RD-TFNG-001"
+      ],
+      "explanation_vi": "Paraphrase khớp hoàn toàn: 'captured... during monsoon months' = 'stored... during wet seasons'; 'dry spells' = 'dry periods'; 'cooling nearby air' = 'help cool urban air' -> TRUE.",
+      "source_question_id": "Q-AUTH-RD01-003",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-004": {
+      "number": 4,
+      "question_type": "true-false-not-given",
+      "target_value": "NOT GIVEN",
+      "evidence_paragraph": "B",
+      "verbatim_quote": null,
+      "principle_ids": [
+        "RD-CORE-001",
+        "RD-TFNG-001"
+      ],
+      "explanation_vi": "Đoạn B có nhắc đến nghiên cứu ở 4 thành phố Đông Á về nhiệt độ ban đêm, nhưng hoàn toàn không đề cập đến bệnh hen suyễn ('asthma rates') hay sức khỏe hô hấp của cư dân -> NOT GIVEN.",
+      "source_question_id": "Q-AUTH-RD01-004",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-005": {
+      "number": 5,
+      "question_type": "matching-information",
+      "target_value": "D",
+      "evidence_paragraph": "D",
+      "verbatim_quote": "Retrofitting historic city centres with permeable alleys often requires relocating utility cables and gas lines, pushing upfront capital expenditure well above conventional resurfacing.",
+      "principle_ids": [
+        "RD-MI-001",
+        "RD-MI-002",
+        "RD-MI-003"
+      ],
+      "explanation_vi": "Đoạn D giải thích cụ thể lý do chi phí đầu tư ban đầu cao khi cải tạo trung tâm phố cổ ('historic city centres' = 'older urban districts'; 'pushing upfront capital expenditure well above' = 'unexpectedly expensive').",
+      "source_question_id": "Q-AUTH-RD01-005",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-006": {
+      "number": 6,
+      "question_type": "matching-information",
+      "target_value": "E",
+      "evidence_paragraph": "E",
+      "verbatim_quote": "Cities that budget solely for initial construction while underfunding routine vacuum cleaning often observe infiltration rates falling by more than half within five years.",
+      "principle_ids": [
+        "RD-MI-001",
+        "RD-MI-003",
+        "RD-MI-004"
+      ],
+      "explanation_vi": "Đoạn E nói trực tiếp về tắc nghẽn do bụi mịn, mảnh lốp xe, lá rụng khi thiếu bảo trì quét dọn khiến tốc độ thấm giảm hơn một nửa sau 5 năm.",
+      "source_question_id": "Q-AUTH-RD01-006",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-007": {
+      "number": 7,
+      "question_type": "matching-information",
+      "target_value": "D",
+      "evidence_paragraph": "D",
+      "verbatim_quote": "during extreme typhoons that dump more than 200 millimetres of rain within six hours, saturated soil and shallow retention basins reach capacity quickly. Consequently, hydrologists emphasize that sponge-city features perform best as a complementary first line of defence paired with upgraded deep-drainage engineering.",
+      "principle_ids": [
+        "RD-MI-003",
+        "RD-MI-005"
+      ],
+      "explanation_vi": "Lưu ý nguyên tắc RD-MI-005 (NB: You may use any letter more than once): Đoạn D vừa chứa thông tin câu 5 vừa chứa lý do vì sao mô hình thành phố bọt biển chỉ đóng vai trò bổ trợ cho hệ thống thoát nước ngầm sâu khi bão cực đoan.",
+      "source_question_id": "Q-AUTH-RD01-007",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-008": {
+      "number": 8,
+      "question_type": "sentence-completion",
+      "target_value": "evapotranspiration",
+      "evidence_paragraph": "C",
+      "verbatim_quote": "Water captured in subsurface cisterns during monsoon months can later irrigate street trees during dry spells, cooling nearby air through evapotranspiration",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đoạn C dùng đúng cụm 'cooling nearby air through evapotranspiration' (1 từ, thỏa giới hạn NO MORE THAN TWO WORDS).",
+      "source_question_id": "Q-AUTH-RD01-008",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-009": {
+      "number": 9,
+      "question_type": "matching-headings",
+      "target_value": "i",
+      "evidence_paragraph": "A",
+      "verbatim_quote": "This approach was not irrational. Land near city centres was expensive, roads and buildings had to be protected, and a visible channel appeared to offer a simple line between a storm and a river.",
+      "principle_ids": [
+        "RD-CORE-001",
+        "RD-MI-001"
+      ],
+      "explanation_vi": "Đoạn A giải thích vì sao cách làm cũ từng được xem là hợp lý, dù sau đó bộc lộ giới hạn. Heading i bao quát toàn đoạn.",
+      "source_question_id": "Q-AUTH-RD02-001",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-010": {
+      "number": 10,
+      "question_type": "matching-headings",
+      "target_value": "ii",
+      "evidence_paragraph": "B",
+      "verbatim_quote": "A shallow depression can hold storm water temporarily, and stems and roots can reduce the speed of moving water.",
+      "principle_ids": [
+        "RD-CORE-001",
+        "RD-MI-002"
+      ],
+      "explanation_vi": "Đoạn B mô tả các chức năng tự nhiên được dùng như một phần của hạ tầng đô thị. Heading ii phù hợp hơn heading vi vì đoạn không hứa hẹn xóa mọi rủi ro lũ.",
+      "source_question_id": "Q-AUTH-RD02-002",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-011": {
+      "number": 11,
+      "question_type": "matching-headings",
+      "target_value": "iii",
+      "evidence_paragraph": "C",
+      "verbatim_quote": "For the second phase, the planning team connected two wet areas with a shallow channel and replaced part of the hard edge with planted steps.",
+      "principle_ids": [
+        "RD-CORE-001",
+        "RD-MI-003"
+      ],
+      "explanation_vi": "Đoạn C tập trung vào việc dự án Mereford phải điều chỉnh thiết kế sau giai đoạn đầu.",
+      "source_question_id": "Q-AUTH-RD02-003",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-012": {
+      "number": 12,
+      "question_type": "matching-headings",
+      "target_value": "iv",
+      "evidence_paragraph": "D",
+      "verbatim_quote": "Birds and insects appeared soon after water and vegetation returned, but the number of species did not rise evenly across the site.",
+      "principle_ids": [
+        "RD-CORE-001",
+        "RD-MI-004"
+      ],
+      "explanation_vi": "Đoạn D cảnh báo rằng dấu hiệu ban đầu tích cực không đủ để kết luận toàn bộ phục hồi đã thành công.",
+      "source_question_id": "Q-AUTH-RD02-004",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-013": {
+      "number": 13,
+      "question_type": "matching-headings",
+      "target_value": "v",
+      "evidence_paragraph": "E",
+      "verbatim_quote": "A path was routed around the most sensitive margin, signs explained seasonal restrictions and mowing was reduced in selected zones.",
+      "principle_ids": [
+        "RD-CORE-001",
+        "RD-MI-005"
+      ],
+      "explanation_vi": "Đoạn E nói về việc cân bằng quyền tiếp cận của cư dân với nhu cầu bảo vệ khu vực nhạy cảm.",
+      "source_question_id": "Q-AUTH-RD02-005",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-014": {
+      "number": 14,
+      "question_type": "true-false-not-given",
+      "target_value": "FALSE",
+      "evidence_paragraph": "A",
+      "verbatim_quote": "urban flood control was treated as a problem of speed",
+      "principle_ids": [
+        "RD-CORE-001",
+        "RD-TFNG-001"
+      ],
+      "explanation_vi": "Câu hỏi nói mục tiêu chính là tạo môi trường sống cho động vật, trong khi passage nói giá trị sinh thái thường bị loại khỏi phép tính. Đây là thông tin trái ngược.",
+      "source_question_id": "Q-AUTH-RD02-006",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-015": {
+      "number": 15,
+      "question_type": "true-false-not-given",
+      "target_value": "TRUE",
+      "evidence_paragraph": "B",
+      "verbatim_quote": "stems and roots can reduce the speed of moving water",
+      "principle_ids": [
+        "RD-CORE-001",
+        "RD-TFNG-001"
+      ],
+      "explanation_vi": "Plants trong câu hỏi tương ứng với stems and roots trong passage, còn reduce the speed được giữ nguyên nghĩa.",
+      "source_question_id": "Q-AUTH-RD02-007",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-016": {
+      "number": 16,
+      "question_type": "true-false-not-given",
+      "target_value": "FALSE",
+      "evidence_paragraph": "G",
+      "verbatim_quote": "A wetland cannot replace every pipe, reservoir or levee.",
+      "principle_ids": [
+        "RD-CORE-001",
+        "RD-TFNG-001"
+      ],
+      "explanation_vi": "Passage nói rõ wetland không thể thay thế mọi đường ống, hồ chứa hoặc đê. Vì vậy, nhận định rằng dự án làm mọi cấu trúc kiểm soát lũ khác trở nên không cần thiết là trái với passage.",
+      "source_question_id": "Q-AUTH-RD02-008",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-017": {
+      "number": 17,
+      "question_type": "true-false-not-given",
+      "target_value": "FALSE",
+      "evidence_paragraph": "E",
+      "verbatim_quote": "Residents often ask for a path close to the water, attractive views and unrestricted access for dogs.",
+      "principle_ids": [
+        "RD-CORE-001",
+        "RD-TFNG-001"
+      ],
+      "explanation_vi": "Passage mô tả xung đột giữa mong muốn tiếp cận của cư dân và nhu cầu hạn chế người ở khu làm tổ, sau đó đưa ra thỏa hiệp. Không có sự đồng thuận nhất trí về việc cấm tiếp cận.",
+      "source_question_id": "Q-AUTH-RD02-009",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-018": {
+      "number": 18,
+      "question_type": "summary-completion",
+      "target_value": "drainage",
+      "evidence_paragraph": "B",
+      "verbatim_quote": "within the wider drainage system",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Từ cần điền xuất hiện trực tiếp trong cụm wider drainage system và đáp ứng giới hạn một từ.",
+      "source_question_id": "Q-AUTH-RD02-010",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-019": {
+      "number": 19,
+      "question_type": "summary-completion",
+      "target_value": "sediment",
+      "evidence_paragraph": "B",
+      "verbatim_quote": "some sediment settles rather than travelling directly into a downstream channel",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Vegetation làm chậm dòng nước để sediment lắng xuống.",
+      "source_question_id": "Q-AUTH-RD02-011",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-020": {
+      "number": 20,
+      "question_type": "summary-completion",
+      "target_value": "shallow channel",
+      "evidence_paragraph": "C",
+      "verbatim_quote": "connected two wet areas with a shallow channel",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Cụm hai từ shallow channel được lấy nguyên từ đoạn C và nằm trong giới hạn cho phép.",
+      "source_question_id": "Q-AUTH-RD02-012",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-021": {
+      "number": 21,
+      "question_type": "summary-completion",
+      "target_value": "mowing",
+      "evidence_paragraph": "E",
+      "verbatim_quote": "mowing was reduced in selected zones",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Mowing là danh từ xuất hiện trực tiếp trong passage và hoàn chỉnh câu tóm tắt.",
+      "source_question_id": "Q-AUTH-RD02-013",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-022": {
+      "number": 22,
+      "question_type": "summary-completion",
+      "target_value": "reed",
+      "evidence_paragraph": "D",
+      "verbatim_quote": "a fast-growing invasive reed spread across one margin",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Reed là loài thực vật xâm lấn được nêu trong đoạn D.",
+      "source_question_id": "Q-AUTH-RD02-014",
+      "acceptable_alternates": []
+    },
+    "Q-MOCK-RD001-023": {
+      "number": 23,
+      "question_type": "multiple-choice",
+      "target_value": "B",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "A",
+      "verbatim_quote": "When a region relies on a narrow genetic base, a disease or a shift in temperature can affect a large area at the same time.",
+      "explanation_vi": "Đoạn A nêu rủi ro khi một vùng phụ thuộc vào nền di truyền hẹp. Một bệnh hoặc thay đổi nhiệt độ có thể ảnh hưởng diện rộng.",
+      "source_question_id": "Q-AUTH-RD03-001"
+    },
+    "Q-MOCK-RD001-024": {
+      "number": 24,
+      "question_type": "multiple-choice",
+      "target_value": "A",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "A",
+      "verbatim_quote": "The frozen archive protects material that might otherwise disappear from fields, yet storage alone does not guarantee that a seed will remain useful.",
+      "explanation_vi": "Lưu trữ lạnh có ích nhưng riêng việc lưu trữ không bảo đảm hạt giống vẫn hữu ích về sau.",
+      "source_question_id": "Q-AUTH-RD03-002"
+    },
+    "Q-MOCK-RD001-025": {
+      "number": 25,
+      "question_type": "multiple-choice",
+      "target_value": "A",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "B",
+      "verbatim_quote": "It can alter the genetic balance of a sample if only the most vigorous plants produce the next generation.",
+      "explanation_vi": "Nếu chỉ những cây khỏe nhất tạo thế hệ sau, cân bằng di truyền của mẫu có thể thay đổi.",
+      "source_question_id": "Q-AUTH-RD03-003"
+    },
+    "Q-MOCK-RD001-026": {
+      "number": 26,
+      "question_type": "matching-sentence-endings",
+      "target_value": "B",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "C",
+      "verbatim_quote": "A bank that accepts only varieties already represented in international catalogues may appear efficient, but it can miss crops maintained by small farming communities.",
+      "explanation_vi": "Bộ sưu tập chỉ dựa trên catalog quốc tế có thể bỏ sót cây trồng do cộng đồng nhỏ duy trì.",
+      "source_question_id": "Q-AUTH-RD03-004"
+    },
+    "Q-MOCK-RD001-027": {
+      "number": 27,
+      "question_type": "matching-sentence-endings",
+      "target_value": "C",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "C",
+      "verbatim_quote": "They note where it was grown, how farmers selected seed, which foods were prepared from it and whether the crop had a cultural role.",
+      "explanation_vi": "Việc ghi lại cách nông dân chọn hạt cung cấp thông tin về lịch sử văn hóa của mẫu.",
+      "source_question_id": "Q-AUTH-RD03-005"
+    },
+    "Q-MOCK-RD001-028": {
+      "number": 28,
+      "question_type": "matching-sentence-endings",
+      "target_value": "A",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "They increased the chance that a researcher could identify the right material before requesting it.",
+      "explanation_vi": "Thiết kế lại catalog làm tăng khả năng nhà nghiên cứu tìm đúng vật liệu trước khi yêu cầu.",
+      "source_question_id": "Q-AUTH-RD03-006"
+    },
+    "Q-MOCK-RD001-029": {
+      "number": 29,
+      "question_type": "matching-sentence-endings",
+      "target_value": "E",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "The team also created a quarantine room so that newly arrived samples could be checked for pests before entering the main collection.",
+      "explanation_vi": "Phòng cách ly được tạo để kiểm tra mẫu mới có sâu hại trước khi đưa vào bộ sưu tập chính.",
+      "source_question_id": "Q-AUTH-RD03-007"
+    },
+    "Q-MOCK-RD001-030": {
+      "number": 30,
+      "question_type": "table-completion",
+      "target_value": "village",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "many records used inconsistent spellings for the same village",
+      "explanation_vi": "Từ cần điền là village, xuất hiện trực tiếp sau same.",
+      "source_question_id": "Q-AUTH-RD03-008"
+    },
+    "Q-MOCK-RD001-031": {
+      "number": 31,
+      "question_type": "table-completion",
+      "target_value": "classification",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "did not distinguish between a farmer's name for a crop and its scientific classification",
+      "explanation_vi": "Cụm scientific classification được passage dùng nguyên dạng.",
+      "source_question_id": "Q-AUTH-RD03-009"
+    },
+    "Q-MOCK-RD001-032": {
+      "number": 32,
+      "question_type": "table-completion",
+      "target_value": "pests",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "newly arrived samples could be checked for pests",
+      "explanation_vi": "Mẫu mới có thể mang sâu hại, được kiểm tra trong phòng cách ly.",
+      "source_question_id": "Q-AUTH-RD03-010"
+    },
+    "Q-MOCK-RD001-033": {
+      "number": 33,
+      "question_type": "table-completion",
+      "target_value": "frequently",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "E",
+      "verbatim_quote": "samples with a short expected storage life were tested more frequently",
+      "explanation_vi": "Mẫu có thời gian lưu trữ dự kiến ngắn được kiểm tra thường xuyên hơn.",
+      "source_question_id": "Q-AUTH-RD03-011"
+    },
+    "Q-MOCK-RD001-034": {
+      "number": 34,
+      "question_type": "table-completion",
+      "target_value": "91",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "E",
+      "verbatim_quote": "rose from 62 to 91 percent",
+      "explanation_vi": "Tỷ lệ kết quả viability cập nhật tăng lên 91 phần trăm.",
+      "source_question_id": "Q-AUTH-RD03-012"
+    },
+    "Q-MOCK-RD001-035": {
+      "number": 35,
+      "question_type": "yes-no-not-given",
+      "target_value": "NO",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "G",
+      "verbatim_quote": "Its success is therefore measured through several forms of work: reliable storage, accurate records, germination evidence, responsible access and links with the communities",
+      "explanation_vi": "Tác giả nói thành công được đo bằng nhiều mặt, không chỉ bằng kích thước tủ đông.",
+      "source_question_id": "Q-AUTH-RD03-013"
+    },
+    "Q-MOCK-RD001-036": {
+      "number": 36,
+      "question_type": "yes-no-not-given",
+      "target_value": "YES",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "E",
+      "verbatim_quote": "a catalogue can look complete while hiding uncertainty about the material itself",
+      "explanation_vi": "Tác giả khẳng định catalog có thể trông đầy đủ nhưng vẫn che giấu sự không chắc chắn về mẫu.",
+      "source_question_id": "Q-AUTH-RD03-014"
+    },
+    "Q-MOCK-RD001-037": {
+      "number": 37,
+      "question_type": "yes-no-not-given",
+      "target_value": "NO",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "F",
+      "verbatim_quote": "Northvale did not claim that consultation eliminated disagreement.",
+      "explanation_vi": "Passage phủ nhận việc tham vấn xóa bỏ mọi bất đồng.",
+      "source_question_id": "Q-AUTH-RD03-015"
+    },
+    "Q-MOCK-RD001-038": {
+      "number": 38,
+      "question_type": "yes-no-not-given",
+      "target_value": "NO",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "F",
+      "verbatim_quote": "The arrangement slowed some requests, but it also made the rules visible.",
+      "explanation_vi": "Tác giả mô tả một quy trình có review và quy tắc rõ ràng, nên không ủng hộ việc phát hành mọi mẫu mà không review.",
+      "source_question_id": "Q-AUTH-RD03-016"
+    },
+    "Q-MOCK-RD001-039": {
+      "number": 39,
+      "question_type": "short-answer",
+      "target_value": "quarantine room",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "D",
+      "verbatim_quote": "The team also created a quarantine room",
+      "explanation_vi": "Tên phòng xuất hiện trực tiếp trong passage và có hai từ.",
+      "source_question_id": "Q-AUTH-RD03-017"
+    },
+    "Q-MOCK-RD001-040": {
+      "number": 40,
+      "question_type": "short-answer",
+      "target_value": "material",
+      "acceptable_alternates": [],
+      "evidence_paragraph": "G",
+      "verbatim_quote": "A seed archive must keep material viable",
+      "explanation_vi": "Đáp án là material, phù hợp giới hạn ba từ.",
+      "source_question_id": "Q-AUTH-RD03-018"
+    }
+  }
+}

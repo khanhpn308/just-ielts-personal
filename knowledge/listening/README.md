@@ -1,5 +1,3 @@
-# Listening — availability gate
+# Listening availability
 
-[skills_index.json](../../indexes/skills_index.json) → Volume/Test/Section → learner_file + figures. Feedback/keys/transcript only after attempt, submission or explicit solution/transcript-study request.
-
-Release: 39 tests with questions; 0 playable audio tests. Verify current [availability](../../indexes/availability.json). Missing audio → [active listening strategy](strategies/LS-AUTH-001-active-listening-guide.md) / prompt, word-limit, distractor drill. Provided audio → exact Section only if accessible.
+This installation includes the [active listening strategy](strategies/LS-AUTH-001-active-listening-guide.md) and [LS-AUTH-002](units/LS-AUTH-002.json), a Part 4 practice unit with ten questions and no playable audio. Offer prediction, word-limit practice or separate transcript study. Defer answers and the transcript during an independent attempt. Do not report Listening accuracy or a band from this material.

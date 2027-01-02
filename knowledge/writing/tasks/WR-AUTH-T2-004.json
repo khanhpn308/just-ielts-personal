@@ -1,0 +1,15 @@
+{
+  "task_id": "WR-AUTH-T2-004",
+  "skill": "writing",
+  "module": "academic",
+  "part": "task-2",
+  "title": "Academic Writing Task 2 — Food Waste in Cities",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+  "recommended_minutes": 40,
+  "minimum_words": 250,
+  "prompt": "Large amounts of edible food are discarded by households, shops and restaurants in many cities.\n\nWhat problems does food waste cause, and what measures could individuals and governments take to reduce it?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+  "target_vocabulary_topics": ["food_and_lifestyle", "environment_and_climate", "government_and_politics"],
+  "evaluation_criteria": ["Task Response: Identifies significant problems and proposes feasible measures for both individual and government action.", "Coherence and Cohesion: Separates problem analysis from solution development while maintaining progression.", "Lexical Resource: Uses accurate language for waste, supply chains, incentives and regulation.", "Grammatical Range and Accuracy: Controls cause-effect, recommendation and relative-clause structures."]
+}

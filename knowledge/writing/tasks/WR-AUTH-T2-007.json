@@ -1,0 +1,23 @@
+{
+  "task_id": "WR-AUTH-T2-007",
+  "skill": "writing",
+  "module": "academic",
+  "part": "task-2",
+  "title": "Academic Writing Task 2 — School Uniforms",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+  "recommended_minutes": 40,
+  "minimum_words": 250,
+  "prompt": "Some people think that school students should be required to wear uniforms, while others believe that students should choose their own clothes. Discuss both views and give your own opinion.",
+  "target_vocabulary_topics": [
+    "education_and_learning",
+    "people_and_society"
+  ],
+  "evaluation_criteria": [
+    "Task Response: Explains both positions and gives a consistent opinion.",
+    "Coherence and Cohesion: Uses balanced comparison and clear progression.",
+    "Lexical Resource: Uses accurate language for identity, equality and school policy.",
+    "Grammatical Range and Accuracy: Controls concession and comparison clauses."
+  ]
+}

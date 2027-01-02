@@ -4,6 +4,7 @@ from datetime import date
 from collections import Counter
 from file_learning.identity import lexical_key
 from file_learning.indexes import priority
+from file_learning.routing import MATERIALS
 
 SKILLS=("reading","listening","writing","speaking")
 
@@ -101,12 +102,16 @@ def trends(before, after):
     return {"coverage":"complete","before":x,"after":y,"delta":delta}
 
 
+# Reuse the public task allowlist. Mock metadata, keys and support files
+# cannot establish a direct occurrence in a learner-facing task.
 AUTHORIZED_TASKS = {
-    "knowledge/writing/tasks/WR-AUTH-T1-001.json": "writing",
-    "knowledge/writing/tasks/WR-AUTH-T2-001.json": "writing",
-    "knowledge/speaking/tasks/SP-AUTH-001.json": "speaking",
-    "knowledge/reading/passages/PASSAGE-AUTH-RD01.json": "reading",
+    path: skill for skill in ("writing", "speaking")
+    for path in MATERIALS[skill]["task_catalog"].values()
 }
+AUTHORIZED_TASKS.update({
+    path: "reading" for entry in MATERIALS["reading"]["task_catalog"].values()
+    for path in entry["passages"]
+})
 
 
 def relevance(item_ref, task_ref, *, repository, commit, read, curriculum_ref=None):

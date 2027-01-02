@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+<title id="title">Instant coffee production process</title>
+<desc id="desc">Seven stages from harvesting coffee cherries to sealing instant coffee granules in jars.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#245b8f"/></marker></defs>
+<rect width="1200" height="260" fill="#f8fbff"/>
+<g font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#17324d" stroke="#245b8f" stroke-width="2">
+<g fill="#e6f0fa"><rect x="20" y="80" width="150" height="65" rx="10"/><rect x="190" y="80" width="150" height="65" rx="10"/><rect x="360" y="80" width="150" height="65" rx="10"/><rect x="530" y="80" width="150" height="65" rx="10"/><rect x="700" y="80" width="150" height="65" rx="10"/><rect x="870" y="80" width="150" height="65" rx="10"/><rect x="1040" y="80" width="140" height="65" rx="10"/></g>
+<g fill="none" marker-end="url(#arrow)"><path d="M170 112 H185"/><path d="M340 112 H355"/><path d="M510 112 H525"/><path d="M680 112 H695"/><path d="M850 112 H865"/><path d="M1020 112 H1035"/></g>
+<g stroke="none"><text x="95" y="108">1. Harvest</text><text x="95" y="130">cherries</text><text x="265" y="108">2. Remove fruit</text><text x="265" y="130">and wash beans</text><text x="435" y="108">3. Dry and</text><text x="435" y="130">roast beans</text><text x="605" y="108">4. Grind</text><text x="605" y="130">roasted beans</text><text x="775" y="108">5. Brew</text><text x="775" y="130">ground coffee</text><text x="945" y="108">6. Freeze-dry</text><text x="945" y="130">the liquid</text><text x="1110" y="108">7. Seal</text><text x="1110" y="130">granules</text></g>
+</g></svg>

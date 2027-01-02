@@ -1,7 +1,9 @@
 {
   "task_id": "WR-AUTH-T2-001",
   "skill": "writing",
+  "module": "academic",
   "part": "task-2",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
   "title": "Academic Writing Task 2 — Vocational Training vs University Degrees",
   "publication_permission": "authorized_original",
   "origin_type": "tutor_created",

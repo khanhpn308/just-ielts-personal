@@ -1,0 +1,45 @@
+{
+  "task_id": "WR-AUTH-T1-009",
+  "skill": "writing",
+  "module": "academic",
+  "part": "task-1",
+  "title": "Academic Writing Task 1 — Town Park Redevelopment",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+  "recommended_minutes": 20,
+  "minimum_words": 150,
+  "prompt": "The plans below show the layout of a town park in 1995 and the proposed layout after redevelopment.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+  "target_vocabulary_topics": [
+    "housing_and_urbanisation",
+    "environment_and_climate"
+  ],
+  "evaluation_criteria": [
+    "Task Achievement: Reports the principal spatial changes and preserves orientation.",
+    "Coherence and Cohesion: Organises the description by area or change type.",
+    "Lexical Resource: Uses precise location and change language.",
+    "Grammatical Range and Accuracy: Controls passive voice, prepositions and spatial clauses."
+  ],
+  "map": {
+    "asset_path": "knowledge/writing/assets/WR-AUTH-T1-009-town-park.svg",
+    "asset_type": "original_rendered_svg",
+    "alt_text": "Two north-up town park plans showing the 1995 layout and the proposed redevelopment."
+  },
+  "map_data": {
+    "orientation": "North is at the top of both plans.",
+    "existing_1995": [
+      "A rectangular lawn in the centre",
+      "A footpath around the western and southern edges",
+      "A pond in the north-east corner",
+      "A children's play area in the south-east corner",
+      "A small car park beside the western entrance"
+    ],
+    "proposed_redevelopment": [
+      "The lawn becomes a botanical garden with paths",
+      "The pond is enlarged and surrounded by seating",
+      "The play area is moved to the north-west corner",
+      "The car park is replaced by a cafe",
+      "A cycle path is added along the southern edge"
+    ]
+  }
+}

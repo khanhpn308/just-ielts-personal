@@ -1,0 +1,22 @@
+{
+  "task_id": "WR-AUTH-T1-003",
+  "skill": "writing",
+  "module": "academic",
+  "part": "task-1",
+  "title": "Academic Writing Task 1 — Glass Bottle Recycling Process",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "format_reference_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+  "recommended_minutes": 20,
+  "minimum_words": 150,
+  "prompt": "The diagram below shows how used glass bottles are recycled.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+  "diagram": {
+    "asset_path": "knowledge/writing/assets/WR-AUTH-T1-003-glass-recycling.svg",
+    "asset_type": "original_rendered_svg",
+    "alt_text": "Six-stage glass bottle recycling cycle from collection to distribution, returning to collection."
+  },
+  "diagram_steps": ["Collection of used bottles", "Sorting by colour and removal of unsuitable items", "Washing and crushing", "Melting crushed glass in a furnace", "Forming new bottles", "Filling and distributing bottles to retailers"],
+  "diagram_note": "The process is cyclical because distributed bottles can be collected again.",
+  "target_vocabulary_topics": ["environment_and_climate", "academic_language"],
+  "evaluation_criteria": ["Task Achievement: Covers the stages, sequence and cyclical feature without inventing causes.", "Coherence and Cohesion: Uses clear sequencing and paragraph progression.", "Lexical Resource: Uses accurate process and transformation vocabulary.", "Grammatical Range and Accuracy: Controls passive structures, sequencing clauses and articles."]
+}

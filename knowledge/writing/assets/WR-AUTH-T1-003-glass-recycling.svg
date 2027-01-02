@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+<title id="title">Glass bottle recycling process</title>
+<desc id="desc">Six stages from collection through sorting, washing and crushing, melting, forming new bottles, and filling and distribution. The final stage returns to collection.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#245b8f"/></marker></defs>
+<rect width="1200" height="260" fill="#f8fbff"/>
+<g font-family="Arial, sans-serif" font-size="17" text-anchor="middle">
+<g fill="#e6f0fa" stroke="#245b8f" stroke-width="2">
+<rect x="25" y="75" width="160" height="70" rx="10"/><rect x="215" y="75" width="160" height="70" rx="10"/><rect x="405" y="75" width="160" height="70" rx="10"/><rect x="595" y="75" width="160" height="70" rx="10"/><rect x="785" y="75" width="160" height="70" rx="10"/><rect x="975" y="75" width="200" height="70" rx="10"/>
+</g>
+<g fill="#17324d"><text x="105" y="103">1. Collect used</text><text x="105" y="126">bottles</text><text x="295" y="103">2. Sort by colour</text><text x="295" y="126">and remove waste</text><text x="485" y="103">3. Wash and</text><text x="485" y="126">crush glass</text><text x="675" y="103">4. Melt glass</text><text x="675" y="126">in a furnace</text><text x="865" y="103">5. Form new</text><text x="865" y="126">bottles</text><text x="1075" y="103">6. Fill and send</text><text x="1075" y="126">to retailers</text></g>
+<g stroke="#245b8f" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M185 110 H210"/><path d="M375 110 H400"/><path d="M565 110 H590"/><path d="M755 110 H780"/><path d="M945 110 H970"/><path d="M1125 150 C1125 220 75 220 75 150"/></g>
+<text x="600" y="245" fill="#245b8f">The cycle can begin again when distributed bottles are collected.</text>
+</g></svg>

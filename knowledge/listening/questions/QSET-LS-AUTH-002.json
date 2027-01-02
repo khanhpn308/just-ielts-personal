@@ -1,0 +1,105 @@
+{
+  "question_set_id": "QSET-LS-AUTH-002",
+  "unit_id": "LS-AUTH-002",
+  "skill": "listening",
+  "track": "academic",
+  "part": 4,
+  "title": "The Campus Repair Lab — Practice Questions",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "hidden_key": true,
+  "audio_required": true,
+  "transcript_only_allowed": true,
+  "question_groups": [
+    {
+      "group_id": "QG-LS-AUTH-002-G01",
+      "question_type": "note-completion",
+      "instructions": "Questions 1–5: Complete the notes below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the recording for each answer.",
+      "questions": [
+        {
+          "question_id": "Q-LS-AUTH-002-001",
+          "number": 1,
+          "prompt": "The campus repair lab pilot was organised over ______ Saturdays."
+        },
+        {
+          "question_id": "Q-LS-AUTH-002-002",
+          "number": 2,
+          "prompt": "The pilot took place in an old ______."
+        },
+        {
+          "question_id": "Q-LS-AUTH-002-003",
+          "number": 3,
+          "prompt": "Participants examined ______ objects during the pilot."
+        },
+        {
+          "question_id": "Q-LS-AUTH-002-004",
+          "number": 4,
+          "prompt": "Visitors completed a ______ at the entrance."
+        },
+        {
+          "question_id": "Q-LS-AUTH-002-005",
+          "number": 5,
+          "prompt": "The person who proposed a sequence of tests was called the ______."
+        }
+      ]
+    },
+    {
+      "group_id": "QG-LS-AUTH-002-G02",
+      "question_type": "multiple-choice",
+      "instructions": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "question_id": "Q-LS-AUTH-002-006",
+          "number": 6,
+          "prompt": "Why does the lecturer distinguish a repair lab from a recycling centre?",
+          "options": [
+            "A. A repair lab sells used objects.",
+            "B. A repair lab aims to keep objects in use and teach participants.",
+            "C. A repair lab accepts only electrical appliances."
+          ]
+        },
+        {
+          "question_id": "Q-LS-AUTH-002-007",
+          "number": 7,
+          "prompt": "Which information was deliberately left off the sign-in card?",
+          "options": [
+            "A. The object's category",
+            "B. The time spent on the object",
+            "C. The object's brand name"
+          ]
+        },
+        {
+          "question_id": "Q-LS-AUTH-002-008",
+          "number": 8,
+          "prompt": "What was the safety supervisor responsible for checking?",
+          "options": [
+            "A. Electrical isolation and protective equipment",
+            "B. The visitor's explanation of the fault",
+            "C. The wording in the learning notebook"
+          ]
+        },
+        {
+          "question_id": "Q-LS-AUTH-002-009",
+          "number": 9,
+          "prompt": "Why should the pilot's results not be treated as a scientific estimate?",
+          "options": [
+            "A. The project had no comparison group and a short follow-up period.",
+            "B. The organisers did not record successful repairs.",
+            "C. The workshop used too many different kinds of objects."
+          ]
+        },
+        {
+          "question_id": "Q-LS-AUTH-002-010",
+          "number": 10,
+          "prompt": "What did the organisers recommend for a second pilot?",
+          "options": [
+            "A. More sign-in cards and fewer volunteers",
+            "B. A second campus and a six-month follow-up",
+            "C. A permanent workshop in the engineering studio"
+          ]
+        }
+      ]
+    }
+  ],
+  "disclosure_vi": "Không có audio trong release này. Chỉ dùng phần transcript sau khi người học đã hoàn tất bước dự đoán."
+}

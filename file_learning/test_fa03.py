@@ -22,6 +22,8 @@ SYNTH_CATALOG={**ASSESSMENT_CATALOG,SYNTH_RID:{
     "prompt_path":"knowledge/reading/questions/QSET-SYNTHETIC-01.json",
     "path":"knowledge/reading/answer_keys/ANS-QSET-SYNTHETIC-01.json",
     "grading_scope":"OBJECTIVE_PRACTICE_ALLOWED","objective_score_allowed":True,
+    "key_status":"INTERNALLY_VERIFIED_PRACTICE","official_result_allowed":False,
+    "question_count":40,"question_ids":[f"fictional-{n}" for n in range(1,41)],
 }}
 
 def src(path, task, commit=COMMIT):
@@ -30,13 +32,15 @@ def src(path, task, commit=COMMIT):
 def fixture(skill="reading", task=None):
     task=task or (RID if skill=="reading" else LID)
     pp,kp=binding(skill,task)
-    ids=[f"fictional-{n}" for n in range(1,9 if skill=="reading" else 41)]
-    questions=[{"question_id":q} for q in ids]
+    ids=list(ASSESSMENT_CATALOG[RID]["question_ids"]) if task==RID else [f"fictional-{n}" for n in range(1,41)]
+    questions=[{"question_id":q,"number":i} for i,q in enumerate(ids,1)]
     if skill=="reading":
         prompt={"skill":"reading","question_set_id":task,"passage_id":"fixture",
-                "groups":[{"questions":questions}]}
-        key={"question_set_id":task,"passage_id":"fixture","verification_status":"verified",
-             "official_answer_authority":True,"answers":{q:{"target_value":"fixture"} for q in ids}}
+                "groups":[{"questions":questions}],"module":"academic","track":"academic",
+                "question_count":len(ids),"section_count":3,"duration_minutes":60}
+        key={"question_set_id":task,"passage_id":"fixture","verification_status":"internally_verified_practice",
+             "practice_answer_authority":True,"official_answer_authority":False,
+             "answers":{q:{"target_value":"fixture","number":i} for i,q in enumerate(ids,1)}}
     else:
         prompt={"test_id":task,"material_role":"learner_test_only","sections":[{"questions":questions}]}
         key={"test_id":task,"material_role":"answer_key_and_evidence",
@@ -47,7 +51,7 @@ def fixture(skill="reading", task=None):
          "source_refs":[src(pp,task)],"payload":dict(skill=skill,task_id=task,
             evidence=json.dumps({q:"fixture" for q in ids}),submitted_scope=ids,limitations=[],
             modality="text" if skill=="reading" else "audio",rubric_ref=src(kp,task),
-            score=dict(type="objective_practice",value=len(ids),maximum=len(ids),provenance="synthetic_verified_key_fixture"),
+            score=dict(type="objective_practice",value=len(ids),maximum=len(ids),provenance="pinned_answer_key"),
             topics=["fa03"])}
     return row,{pp:prompt,kp:key}
 
@@ -81,13 +85,16 @@ class FA03Tests(unittest.TestCase):
                 return docs[s["path"]]
             def route(**kw):
                 return plan(["SUBMIT_ANSWERS"],**dict(dict(skill=skill,exercise_id=p["task_id"],
-                            submitted_ids=ids,prompt_ref=ref,read_prompt=read),**kw))["answers"]
+                            submitted_ids=ids,submitted_answers=json.loads(p["evidence"]),
+                            prompt_ref=ref,read_prompt=read),**kw))["answers"]
             self.assertIn(key,route())
             for change in ({"skill":"writing"},{"skill":None},{"prompt_ref":None},
                            {"prompt_ref":{**ref,"path":key}},
                            {"prompt_ref":{**ref,"source_id":"unrelated"}},
                            {"prompt_ref":{**ref,"commit":"main"}},
-                           {"read_prompt":None},{"submitted_ids":ids[:4],"eligible_ids":ids[:4]},
+                           {"read_prompt":None},{"submitted_answers":None},
+                           {"submitted_answers":dict.fromkeys(ids," ")},
+                           {"submitted_ids":ids[:4],"eligible_ids":ids[:4]},
                            {"submitted_ids":ids+[ids[0]]},{"submitted_ids":ids[:-1]+["unrelated"]}):
                 with self.subTest(skill=skill,change=change):
                     self.assertNotIn(key,route(**change))
